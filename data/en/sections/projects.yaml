@@ -16,6 +16,17 @@ buttons:
 # problem / approach / result are shown as labeled rows; highlight is the one-line takeaway.
 # Keep lab work at the level already public: no unpublished data, numbers, findings or internal details.
 projects:
+- name: "AFW: An Automated Tool Factory"
+  role: Product automation
+  timeline: "2026 - present"
+  highlight: Finds demand, writes, tests and publishes small developer tools with no manual steps
+  problem: "Many useful open-source libraries are hard to use for people who do not want to install or host them, and turning each one into a maintained, paid service by hand takes far more time than the tool is worth."
+  approach: "A daily pipeline collects demand signals from the Apify Store, the official MCP registry ecosystem, GitHub and Hacker News, and scores each candidate with rules and Claude. For the best candidates Claude writes a small tool that wraps a permissively licensed library; automated gates check licenses, known vulnerabilities, reference input-output cases, malformed input and unit cost, and anything that fails is discarded. Tools that pass are published as pay-per-use APIs and MCP servers."
+  result: "Each tool is available as an API, as an MCP server for AI clients, and through public packages, with usage tracked daily and pricing adjusted by fixed rules."
+  links:
+  - name: Tools
+    url: "https://chunyunglo.github.io/afw-tools/"
+  tags: ["tools", "Claude", "MCP", "automation"]
 - name: "Behavior Decoded: An AI-Run Science Channel"
   role: Social media automation
   timeline: "2026 - present"

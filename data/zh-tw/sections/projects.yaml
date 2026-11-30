@@ -16,6 +16,17 @@ buttons:
 # problem / approach / result are shown as labeled rows; highlight is the one-line takeaway.
 # Keep lab work at the level already public: no unpublished data, numbers, findings or internal details.
 projects:
+- name: AFW：自動化工具工廠
+  role: 產品自動化
+  timeline: "2026 - 至今"
+  highlight: 從找需求、寫程式、測試到上架開發者小工具，全程自動完成
+  problem: "許多實用的開源套件，對不想自己安裝或架設的人來說並不好用；若以人工把每個套件包裝成可維護的付費服務，花費的時間往往超過工具本身的價值。"
+  approach: "每天自動從 Apify Store、官方 MCP 登錄生態、GitHub 與 Hacker News 收集需求訊號，以規則與 Claude 為候選評分。對最好的候選，由 Claude 撰寫包裝寬鬆授權開源套件的小工具，再經過自動閘門檢查授權、已知漏洞、參考輸入輸出、異常輸入與單次成本，任何一關未通過就捨棄。通過的工具以按次計費的 API 與 MCP 伺服器上架。"
+  result: "每個工具都能以 API、AI 用的 MCP 伺服器與公開套件使用；系統每日追蹤用量，並依固定規則調整定價。"
+  links:
+  - name: 工具列表
+    url: "https://chunyunglo.github.io/afw-tools/"
+  tags: ["tools", "Claude", "MCP", "自動化"]
 - name: 行為解碼 Behavior Decoded：AI 自動經營的科普頻道
   role: 社群媒體自動化
   timeline: "2026 - 至今"

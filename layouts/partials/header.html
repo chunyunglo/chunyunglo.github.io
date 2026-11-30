@@ -14,6 +14,7 @@
         {{- with site.GetPage "/blog" }}
         <li><a href="{{ .RelPermalink }}"{{ if or (eq $.Section "blog") (eq $.Type "tags") }} aria-current="page"{{ end }}>{{ i18n "blog" }}</a></li>
         {{- end }}
+        <li><a href="https://chunyunglo.github.io/afw-tools/">{{ i18n "tools" }}</a></li>
         {{- with site.GetPage "/album" }}
         <li><a href="{{ .RelPermalink }}"{{ if eq $.Section "album" }} aria-current="page"{{ end }}>{{ i18n "album" }}</a></li>
         {{- end }}
