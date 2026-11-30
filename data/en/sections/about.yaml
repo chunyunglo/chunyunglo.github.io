@@ -11,10 +11,10 @@ company:
   name: Department of Psychology, National Taiwan University
   url: "https://www.ntu.edu.tw"
 
-summary: 'I am a fourth-year psychology student at National Taiwan University and a research assistant in a computational psychology lab. I break research questions into analyzable steps, collect and prepare appropriate data, verify it carefully, and communicate conclusions clearly. My experience spans conversational interaction, group decision-making, and cross-lingual semantics. I also use AI tools to turn repetitive tasks into automated workflows.'
+summary: 'I am a fourth-year psychology student at National Taiwan University and a research assistant in a computational psychology lab. In research, I break questions into analyzable steps, collect and prepare appropriate data, verify it carefully, and communicate conclusions clearly; my experience spans conversational interaction, group decision-making, and cross-lingual semantics. I also design AI systems that run whole workflows on their own, such as a science channel that turns new papers into daily short videos and a tool factory that finds demand, writes and tests developer tools, and publishes them as APIs and MCP servers.'
 
 # Short line shown on the home page (the full summary is used for search results).
-interests: 'I break questions into analyzable steps and draw conclusions only after careful verification, with experience spanning conversational interaction, group decision-making, and cross-lingual semantics. I also build automated workflows with AI tools.'
+interests: 'I break questions into analyzable steps and draw conclusions only after careful verification, with experience spanning conversational interaction, group decision-making, and cross-lingual semantics. I also design AI systems that run complete workflows end to end.'
 
 socialLinks:
 - name: GitHub
