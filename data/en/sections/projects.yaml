@@ -25,7 +25,7 @@ projects:
   result: "Each tool is available as an API, as an MCP server for AI clients, and through public packages, with usage tracked daily and pricing adjusted by fixed rules."
   links:
   - name: Tools
-    url: "https://chunyunglo.github.io/afw-tools/"
+    url: "/en/tools/"
   tags: ["tools", "Claude", "MCP", "automation"]
 - name: "Behavior Decoded: An AI-Run Science Channel"
   role: Social media automation

@@ -25,7 +25,7 @@ projects:
   result: "每個工具都能以 API、AI 用的 MCP 伺服器與公開套件使用；系統每日追蹤用量，並依固定規則調整定價。"
   links:
   - name: 工具列表
-    url: "https://chunyunglo.github.io/afw-tools/"
+    url: "/tools/"
   tags: ["tools", "Claude", "MCP", "自動化"]
 - name: 行為解碼 Behavior Decoded：AI 自動經營的科普頻道
   role: 社群媒體自動化
