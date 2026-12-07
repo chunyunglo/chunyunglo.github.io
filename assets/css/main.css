@@ -552,3 +552,134 @@ html[lang="en"] .hero h1 { font-size: clamp(2.4rem, 4.8vw, 3.9rem); }
 .site-nav a.is-active { color: var(--accent); background: var(--accent-soft); }
 
 @media print { .progress { display: none; } }
+
+/* ---------- Interactive motion (2026-12) ----------
+   Kinetic, playful motion in the spirit of product films: items stack in with a spring,
+   rows of cards drift past a centred statement, cards fan open, photos float with the
+   pointer. Text always sits on a solid surface, never over a photograph. Everything here
+   becomes static for visitors who ask for reduced motion. */
+:root { --spring: cubic-bezier(.34, 1.56, .64, 1); --ease-out: cubic-bezier(.2, .7, .2, 1); }
+
+/* Focus stage: pinned while the research themes arrive one at a time. */
+.focus { position: relative; background: var(--surface-2); }
+.focus-stage { padding: clamp(3rem, 7vw, 5rem) 0; }
+.js .focus.is-live { height: 330vh; }
+.js .focus.is-live .focus-stage { position: sticky; top: 4rem; height: calc(100svh - 4rem); display: grid; align-items: center; padding: 0; overflow: hidden; }
+.focus-grid { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: clamp(2rem, 6vw, 5rem); align-items: center; }
+.focus-title { font-size: clamp(2.2rem, 5vw, 4rem); font-weight: 800; line-height: 1.08; letter-spacing: -.02em; margin: 0 0 1rem; }
+.focus-lead { color: var(--muted); max-width: 22rem; }
+.focus-dots { list-style: none; display: flex; gap: .5rem; padding: 0; margin: 1.5rem 0 0; }
+.focus-dots li { width: .55rem; height: .55rem; border-radius: 50%; background: var(--line); transition: background-color .3s ease, transform .5s var(--spring); }
+.focus-dots li.on { background: var(--accent); transform: scale(1.35); }
+.focus-list { list-style: none; margin: 0; padding: 0; display: grid; gap: clamp(.9rem, 2.2vh, 1.4rem); }
+.focus-item { display: grid; grid-template-columns: auto 1fr; gap: 1.1rem; align-items: center; }
+.focus-mark { width: clamp(3.2rem, 7vh, 4.4rem); aspect-ratio: 1; border-radius: 50%; display: grid; place-items: center; font-weight: 800; font-size: 1.15rem; color: #fffaf3; box-shadow: 0 10px 24px -12px rgba(48, 32, 18, .55); }
+.focus-item:nth-child(4n+1) .focus-mark { background: linear-gradient(135deg, #c98a4b, #8a5530); }
+.focus-item:nth-child(4n+2) .focus-mark { background: linear-gradient(135deg, #d9a86a, #a4683a); }
+.focus-item:nth-child(4n+3) .focus-mark { background: linear-gradient(135deg, #a7744a, #5e3a22); }
+.focus-item:nth-child(4n+4) .focus-mark { background: linear-gradient(135deg, #e0b07a, #b0702f); }
+.focus-text { display: grid; gap: .15rem; }
+.focus-text strong { font-size: clamp(1.35rem, 3vw, 2.1rem); line-height: 1.2; letter-spacing: -.01em; }
+.focus-text span { color: var(--ink-2); line-height: 1.6; }
+.js .focus.is-live .focus-item { opacity: .0; transform: translateY(42px) scale(.97); transition: opacity .5s ease, transform .8s var(--spring); }
+.js .focus.is-live .focus-item .focus-mark { transform: scale(0) rotate(-30deg); transition: transform .7s var(--spring) .08s; }
+.js .focus.is-live .focus-item.on { opacity: 1; transform: none; }
+.js .focus.is-live .focus-item.on .focus-mark { transform: none; }
+.js .focus.is-live .focus-item.on:not(.current) { opacity: .55; }
+.js .focus.is-live .focus-item.current .focus-mark { box-shadow: 0 0 0 6px var(--accent-soft), 0 10px 24px -12px rgba(48, 32, 18, .55); }
+@media (max-width: 52rem) {
+  .focus-grid { grid-template-columns: 1fr; gap: 1.25rem; }
+  .focus-lead { display: none; }
+  .focus-text span { font-size: .92rem; }
+  .focus-dots { display: none; }
+}
+
+/* Tile field: rows of cards drift sideways around a solid centre panel. */
+.tiles { position: relative; overflow: hidden; padding: clamp(2.5rem, 5vw, 4rem) 0; isolation: isolate; }
+.tiles-field { display: grid; gap: 1rem; -webkit-mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent); mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent); }
+.tiles-row { overflow: visible; translate: calc(var(--sp, 0) * var(--k, 1) * 120px + var(--mx, 0) * var(--k, 1) * 14px) calc(var(--my, 0) * 8px); transition: translate .6s var(--ease-out); }
+.tiles-row:nth-child(1) { --k: 1; } .tiles-row:nth-child(2) { --k: -1.4; } .tiles-row:nth-child(3) { --k: .8; }
+.tiles-track { display: flex; gap: 1rem; width: max-content; animation: marquee var(--d, 80s) linear infinite; }
+.tiles-row.rev .tiles-track { animation-direction: reverse; }
+.tiles:hover .tiles-track { animation-play-state: paused; }
+@keyframes marquee { to { transform: translateX(-50%); } }
+.tile { flex: none; width: 13.5rem; height: 9.5rem; display: flex; flex-direction: column; justify-content: flex-end; gap: .25rem; padding: .9rem 1rem; border-radius: 18px; background: var(--surface); border: 1px solid var(--line); color: var(--ink); text-decoration: none; box-shadow: var(--shadow); transition: transform .45s var(--spring), border-color .2s ease; overflow: hidden; }
+.tile:nth-child(3n+2) { background: var(--accent-soft); }
+.tile.has-img { padding: 0; justify-content: flex-start; }
+.tile.has-img img { width: 100%; height: 5.2rem; object-fit: cover; display: block; }
+.tile.has-img .tile-k, .tile.has-img .tile-t { padding: 0 .9rem; }
+.tile.has-img .tile-k { padding-top: .55rem; }
+.tile-k { font-size: .72rem; font-weight: 700; letter-spacing: .05em; color: var(--accent); }
+.tile-t { font-weight: 650; font-size: .92rem; line-height: 1.4; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.tile:hover { transform: translateY(-6px) scale(1.04); border-color: var(--accent); }
+.tiles-center { position: absolute; z-index: 2; left: 50%; top: 50%; translate: -50% -50%; width: min(92%, 34rem); text-align: center; background: var(--bg); border: 1px solid var(--line); border-radius: 28px; padding: clamp(1.4rem, 3vw, 2.2rem); box-shadow: 0 30px 60px -30px rgba(48, 32, 18, .45); }
+.tiles-title { font-size: clamp(1.5rem, 3.4vw, 2.3rem); font-weight: 800; line-height: 1.25; margin: 0 0 .6rem; }
+.tiles-center p { color: var(--muted); margin: 0; }
+.js .tiles .tiles-center { scale: .9; opacity: 0; transition: scale .9s var(--spring), opacity .5s ease; }
+.js .tiles.in .tiles-center { scale: 1; opacity: 1; }
+@media (max-width: 40rem) { .tile { width: 11rem; height: 8.5rem; } .tiles-center { position: relative; left: auto; top: auto; translate: none; margin: -2rem auto 0; } .tiles-field { gap: .7rem; } }
+
+/* Writing deck: on wide screens the four cards start as a fanned stack and spread out. */
+@media (min-width: 64.01rem) {
+  .js .deck li { transition: transform 1s var(--spring), opacity .4s ease; transition-delay: calc(var(--i) * 70ms); transform: translateX(calc((1.5 - var(--i)) * 104%)) rotate(calc((var(--i) - 1.5) * 7deg)) translateY(calc(var(--i) * -4px)); }
+  .js .deck:not(.open) li { opacity: .98; }
+  .js .deck.open li { transform: rotate(calc((var(--i) - 1.5) * 1.2deg)) translateY(calc((var(--i) - 1.5) * (var(--i) - 1.5) * 3px)); }
+  .js .deck.open li:hover { transform: translateY(-10px) rotate(0deg); transition-delay: 0s; z-index: 2; }
+  .js .deck li { position: relative; }
+  .js .deck a:hover { transform: none; }
+}
+
+/* Cards follow the pointer with a soft warm glow. */
+.card, .tile, .post-strip a { --gx: 50%; --gy: 50%; }
+@media (hover: hover) and (pointer: fine) {
+  .card { background-image: radial-gradient(28rem circle at var(--gx) var(--gy), color-mix(in srgb, var(--accent) 9%, transparent), transparent 60%); }
+}
+
+/* Content rises into place once, with a short stagger, as it scrolls into view. */
+.js .rv { opacity: 0; transform: translateY(26px); transition: opacity .7s ease, transform .9s var(--ease-out); transition-delay: calc(var(--rv, 0) * 80ms); }
+.js .rv.in { opacity: 1; transform: none; }
+.js .section-title::after { transform: scaleX(0); transform-origin: 0 50%; transition: transform .8s var(--spring) .15s; }
+.js .section-title.in::after, .js .section-title:not(.rv)::after { transform: none; }
+
+/* Magnetic buttons in the hero. */
+.hero-links .btn { translate: var(--bx, 0) var(--by, 0); transition: translate .35s var(--spring), transform .2s ease, border-color .2s ease; }
+
+/* Floating album band. */
+.float-band { position: relative; min-height: clamp(34rem, 90vh, 52rem); overflow: hidden; display: grid; place-items: center; background: var(--surface-2); isolation: isolate; }
+.float-field { position: absolute; inset: 0; z-index: 0; }
+.float-photo { --z: .6; --r: 0deg; position: absolute; left: var(--x); top: var(--y); width: calc(var(--z) * 13rem); display: block; border-radius: 14px; overflow: hidden; background: var(--surface); padding: 5px; box-shadow: 0 calc(var(--z) * 30px) calc(var(--z) * 50px) -20px rgba(48, 32, 18, .5); rotate: var(--r); z-index: calc(var(--z) * 10); translate: calc(var(--mx, 0) * var(--z) * 40px) calc(var(--my, 0) * var(--z) * 30px + var(--sy, 0) * var(--z) * -120px); transition: translate .7s var(--ease-out), scale 1.1s var(--spring), opacity .6s ease, rotate .5s var(--spring); transition-delay: 0s, calc(var(--i) * 45ms), calc(var(--i) * 45ms), 0s; }
+.float-photo img { display: block; width: 100%; height: auto; border-radius: 10px; animation: drift calc(7s + var(--i) * .37s) ease-in-out infinite alternate; }
+@keyframes drift { from { transform: translateY(-6px) rotate(-1deg); } to { transform: translateY(8px) rotate(1.2deg); } }
+.float-photo:hover { rotate: 0deg; scale: 1.08; z-index: 20; }
+.js .float-band:not(.in) .float-photo { scale: .2; opacity: 0; }
+.float-photo:nth-child(1) { --x: 4%; --y: 8%; --z: .9; --r: -6deg; }
+.float-photo:nth-child(2) { --x: 22%; --y: 3%; --z: .55; --r: 4deg; }
+.float-photo:nth-child(3) { --x: 70%; --y: 6%; --z: .8; --r: 5deg; }
+.float-photo:nth-child(4) { --x: 86%; --y: 22%; --z: .6; --r: -4deg; }
+.float-photo:nth-child(5) { --x: 8%; --y: 52%; --z: .7; --r: 3deg; }
+.float-photo:nth-child(6) { --x: 2%; --y: 78%; --z: .5; --r: -3deg; }
+.float-photo:nth-child(7) { --x: 24%; --y: 72%; --z: 1; --r: -5deg; }
+.float-photo:nth-child(8) { --x: 64%; --y: 74%; --z: .85; --r: 6deg; }
+.float-photo:nth-child(9) { --x: 84%; --y: 62%; --z: .95; --r: -2deg; }
+.float-photo:nth-child(10) { --x: 46%; --y: 84%; --z: .45; --r: 2deg; }
+.float-photo:nth-child(11) { --x: 46%; --y: 0%; --z: .5; --r: -3deg; }
+.float-photo:nth-child(12) { --x: 16%; --y: 32%; --z: .4; --r: 7deg; }
+.float-photo:nth-child(13) { --x: 78%; --y: 44%; --z: .45; --r: -6deg; }
+.float-photo:nth-child(14) { --x: 92%; --y: 84%; --z: .4; --r: 4deg; }
+.float-center { position: relative; z-index: 30; text-align: center; background: var(--bg); border: 1px solid var(--line); border-radius: 28px; padding: clamp(1.4rem, 3vw, 2.2rem) clamp(1.4rem, 3vw, 2.6rem); width: min(90%, 30rem); box-shadow: 0 30px 60px -30px rgba(48, 32, 18, .5); }
+.float-center h2 { font-size: clamp(1.6rem, 3.6vw, 2.4rem); font-weight: 800; margin: 0 0 .5rem; }
+.float-center p { color: var(--muted); }
+@media (max-width: 40rem) { .float-photo { width: calc(var(--z) * 8.5rem); } .float-photo:nth-child(n+11) { display: none; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .js .focus.is-live { height: auto; }
+  .js .focus.is-live .focus-stage { position: static; height: auto; padding: clamp(3rem, 7vw, 5rem) 0; }
+  .js .focus.is-live .focus-item, .js .focus.is-live .focus-item .focus-mark { opacity: 1; transform: none; }
+  .tiles-track { animation: none; }
+  .tiles-row, .float-photo { translate: none; }
+  .js .tiles .tiles-center, .js .float-band:not(.in) .float-photo { scale: 1; opacity: 1; }
+  .js .deck li, .js .deck.open li { transform: none; }
+  .js .rv { opacity: 1; transform: none; }
+  .js .section-title::after { transform: none; }
+  .float-photo img { animation: none; }
+}

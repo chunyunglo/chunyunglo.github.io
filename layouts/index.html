@@ -63,6 +63,31 @@
   <a class="scroll-cue" href="#h-writing" aria-label="{{ i18n "recentPosts" }}"><svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
 </section>
 
+
+{{- with $author.focus }}
+{{- /* Focus: a scroll-driven stage. The section is tall; its inner stage stays pinned while the
+   research themes stack in one by one, each with its round mark popping in. */}}
+<section class="focus" aria-labelledby="h-focus" data-focus>
+  <div class="focus-stage">
+    <div class="wrap focus-grid">
+      <div class="focus-head">
+        <h2 class="focus-title" id="h-focus">{{ .title }}</h2>
+        <p class="focus-lead">{{ .lead }}</p>
+        <ol class="focus-dots" aria-hidden="true">{{ range .items }}<li></li>{{ end }}</ol>
+      </div>
+      <ol class="focus-list">
+        {{- range $i, $f := .items }}
+        <li class="focus-item" style="--i: {{ $i }}">
+          <span class="focus-mark" aria-hidden="true">{{ $f.mark }}</span>
+          <span class="focus-text"><strong>{{ $f.name }}</strong><span>{{ $f.text }}</span></span>
+        </li>
+        {{- end }}
+      </ol>
+    </div>
+  </div>
+</section>
+{{- end }}
+
 {{- with $posts }}
 <section class="section writing-strip" aria-labelledby="h-writing">
   <div class="wrap">
@@ -70,7 +95,7 @@
       <h2 class="section-title" id="h-writing">{{ i18n "recentPosts" }}</h2>
       {{- with site.GetPage "/blog" }}<a class="more" href="{{ .RelPermalink }}">{{ i18n "allPosts" }} {{ partial "icon.html" "arrow" }}</a>{{ end }}
     </div>
-    <ol class="post-strip">
+    <ol class="post-strip deck" data-deck>
       {{- range $i, $p := first 4 . }}
       <li style="--i: {{ $i }}">
         <a href="{{ $p.RelPermalink }}">
@@ -83,6 +108,35 @@
       </li>
       {{- end }}
     </ol>
+  </div>
+</section>
+{{- end }}
+
+
+{{- with $author.focus }}
+{{- /* Tile field: writing, projects and tools drift past in rows around one centred statement. */}}
+{{- $items := slice -}}
+{{- range first 8 $posts }}{{ $img := "" }}{{ with partial "cover.html" . }}{{ $img = (.Fill "360x240 webp Center q74").RelPermalink }}{{ end }}{{ $items = $items | append (dict "t" .Title "u" .RelPermalink "img" $img "k" (i18n "blog")) }}{{ end -}}
+{{- range $s.projects.projects }}{{ $u := printf "#%s" $s.projects.section.id }}{{ with .links }}{{ with index . 0 }}{{ $u = .url }}{{ end }}{{ end }}{{ $items = $items | append (dict "t" .name "u" $u "img" "" "k" $s.projects.section.name) }}{{ end -}}
+{{- with site.GetPage "/tools" }}{{ range .RegularPages }}{{ $items = $items | append (dict "t" .Title "u" .RelPermalink "img" "" "k" .Parent.Title) }}{{ end }}{{ end -}}
+{{- $n := len $items -}}
+{{- $per := math.Ceil (div (float $n) 3) | int -}}
+<section class="tiles" aria-labelledby="h-tiles" data-tiles>
+  <div class="tiles-field" aria-hidden="true">
+    {{- range $r := seq 0 2 }}
+    {{- $row := after (mul $r $per) $items | first $per }}
+    <div class="tiles-row{{ if eq (mod $r 2) 1 }} rev{{ end }}" style="--d: {{ add 70 (mul $r 12) }}s">
+      <div class="tiles-track">
+        {{- range $copy := seq 2 }}{{ range $row }}
+        <a class="tile{{ if .img }} has-img{{ end }}" href="{{ .u }}" tabindex="-1">{{ with .img }}<img src="{{ . }}" alt="" width="180" height="120" loading="lazy" decoding="async">{{ end }}<span class="tile-k">{{ .k }}</span><span class="tile-t">{{ .t }}</span></a>
+        {{- end }}{{ end }}
+      </div>
+    </div>
+    {{- end }}
+  </div>
+  <div class="tiles-center">
+    <h2 class="tiles-title" id="h-tiles">{{ .tiles }}</h2>
+    <p>{{ .tilesSub }}</p>
   </div>
 </section>
 {{- end }}
@@ -222,6 +276,27 @@
       </li>
       {{- end }}
     </ol>
+  </div>
+</section>
+{{- end }}{{ end }}
+
+
+{{- with $author.focus }}{{ with site.GetPage "/album" }}
+{{- /* Album band: photos float at different depths and drift with the pointer and the scroll. */}}
+{{- $alb := . -}}
+{{- $photos := slice -}}
+{{- range .RegularPages }}{{ range first 3 (.Resources.ByType "image") }}{{ $photos = $photos | append . }}{{ end }}{{ end -}}
+<section class="float-band" aria-labelledby="h-float" data-float>
+  <div class="float-field">
+    {{- range $i, $p := first 14 $photos }}
+    {{- $t := $p.Fit "320x320 webp q72" }}
+    <a class="float-photo" href="{{ $alb.RelPermalink }}" style="--i: {{ $i }}" tabindex="-1" aria-hidden="true"><img src="{{ $t.RelPermalink }}" width="{{ div $t.Width 2 }}" height="{{ div $t.Height 2 }}" alt="" loading="lazy" decoding="async"></a>
+    {{- end }}
+  </div>
+  <div class="float-center">
+    <h2 id="h-float">{{ $author.focus.album }}</h2>
+    <p>{{ $author.focus.albumSub }}</p>
+    <a class="btn btn-primary" href="{{ .RelPermalink }}">{{ i18n "album" }} {{ partial "icon.html" "arrow" }}</a>
   </div>
 </section>
 {{- end }}{{ end }}

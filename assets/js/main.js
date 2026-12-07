@@ -202,3 +202,98 @@ document.querySelectorAll('[data-filter-group]').forEach((group) => {
     targets.forEach((t) => spy.observe(t))
   }
 }
+
+// ---------- Interactive motion (home page) ----------
+if (!reduceMotion) {
+  const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches
+  const clamp = (v, a, b) => Math.min(b, Math.max(a, v))
+
+  // Focus stage: as the tall section scrolls under its pinned stage, themes stack in one by one.
+  const focus = document.querySelector('[data-focus]')
+  const focusItems = focus ? [...focus.querySelectorAll('.focus-item')] : []
+  const focusDots = focus ? [...focus.querySelectorAll('.focus-dots li')] : []
+  if (focus && focusItems.length) focus.classList.add('is-live')
+
+  // Rows of tiles and the floating photos respond to scroll and pointer.
+  const tiles = document.querySelector('[data-tiles]')
+  const float = document.querySelector('[data-float]')
+  const deck = document.querySelector('[data-deck]')
+
+  let ticking = false
+  const update = () => {
+    ticking = false
+    const vh = window.innerHeight
+    if (focus && focusItems.length) {
+      const r = focus.getBoundingClientRect()
+      const p = clamp(-r.top / Math.max(1, r.height - vh), 0, 1)
+      const n = Math.min(focusItems.length, Math.floor(p * focusItems.length * 1.15 + 1))
+      focusItems.forEach((li, i) => { li.classList.toggle('on', i < n); li.classList.toggle('current', i === n - 1) })
+      focusDots.forEach((d, i) => d.classList.toggle('on', i < n))
+    }
+    if (tiles) {
+      const r = tiles.getBoundingClientRect()
+      tiles.style.setProperty('--sp', clamp((vh / 2 - (r.top + r.height / 2)) / vh, -1, 1).toFixed(3))
+    }
+    if (float) {
+      const r = float.getBoundingClientRect()
+      float.style.setProperty('--sy', clamp(((r.top + r.height / 2) - vh / 2) / vh, -1, 1).toFixed(3))
+    }
+  }
+  const onScroll = () => { if (!ticking) { ticking = true; requestAnimationFrame(update) } }
+  window.addEventListener('scroll', onScroll, { passive: true })
+  window.addEventListener('resize', onScroll)
+  update()
+
+  // Pointer parallax on the tile field and the photo band.
+  if (finePointer) {
+    ;[tiles, float].forEach((el) => {
+      if (!el) return
+      el.addEventListener('pointermove', (e) => {
+        const r = el.getBoundingClientRect()
+        el.style.setProperty('--mx', (((e.clientX - r.left) / r.width) * 2 - 1).toFixed(3))
+        el.style.setProperty('--my', (((e.clientY - r.top) / r.height) * 2 - 1).toFixed(3))
+      })
+      el.addEventListener('pointerleave', () => { el.style.setProperty('--mx', 0); el.style.setProperty('--my', 0) })
+    })
+
+    // Cards carry a soft glow that follows the pointer.
+    document.addEventListener('pointermove', (e) => {
+      const c = e.target.closest && e.target.closest('.card')
+      if (!c) return
+      const r = c.getBoundingClientRect()
+      c.style.setProperty('--gx', `${e.clientX - r.left}px`)
+      c.style.setProperty('--gy', `${e.clientY - r.top}px`)
+    }, { passive: true })
+
+    // Hero buttons lean gently towards the pointer.
+    document.querySelectorAll('.hero-links .btn').forEach((b) => {
+      b.addEventListener('pointermove', (e) => {
+        const r = b.getBoundingClientRect()
+        b.style.setProperty('--bx', `${((e.clientX - r.left) / r.width - 0.5) * 10}px`)
+        b.style.setProperty('--by', `${((e.clientY - r.top) / r.height - 0.5) * 8}px`)
+      })
+      b.addEventListener('pointerleave', () => { b.style.setProperty('--bx', '0px'); b.style.setProperty('--by', '0px') })
+    })
+  }
+
+  // One-time entrances: the deck fans open, panels and photos arrive, content rises in.
+  if ('IntersectionObserver' in window) {
+    const once = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        if (!e.isIntersecting) return
+        e.target.classList.add(e.target === deck ? 'open' : 'in')
+        once.unobserve(e.target)
+      })
+    }, { threshold: 0.2, rootMargin: '0px 0px -8% 0px' })
+    ;[tiles, float, deck].forEach((el) => el && once.observe(el))
+
+    const groups = ['.projects-grid .card', '.timeline-item', '.skills > div', '.section .cards:not(.projects-grid) > .card', '.pub']
+    groups.forEach((sel) => {
+      document.querySelectorAll(sel).forEach((el, i) => { el.classList.add('rv'); el.style.setProperty('--rv', i % 3); once.observe(el) })
+    })
+    document.querySelectorAll('main .section-title').forEach((el) => { el.classList.add('rv'); once.observe(el) })
+  } else {
+    if (deck) deck.classList.add('open')
+    ;[tiles, float].forEach((el) => el && el.classList.add('in'))
+  }
+}

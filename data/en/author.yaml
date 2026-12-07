@@ -10,3 +10,23 @@ summary:
   - Applying data analysis to questions across domains
   - Designing AI systems that run complete workflows end to end
   - Committed to careful verification and rigorous analysis
+focus:
+  title: "Questions I work on"
+  lead: "Scroll on to see the research and building directions I am currently pursuing."
+  items:
+    - name: "Conversation dynamics"
+      mark: "Co"
+      text: "Describing how people influence each other in conversation, using transcripts and time series."
+    - name: "Group decision-making"
+      mark: "Gr"
+      text: "Using computational models to analyse how power and incentives change choices within groups."
+    - name: "Cross-language semantics"
+      mark: "Se"
+      text: "Comparing word associations and semantic structure across languages."
+    - name: "AI automation systems"
+      mark: "AI"
+      text: "Designing workflows that find a need, build, test and publish a tool on their own."
+  tiles: "From research questions to tools that run on their own"
+  tilesSub: "Writing, projects and tools are all here; select any card to open it."
+  album: "Photos from the road"
+  albumSub: "Move the pointer or scroll and the photos drift with you; select one to open the albums."
