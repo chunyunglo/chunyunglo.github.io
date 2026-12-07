@@ -49,3 +49,12 @@ nowProject: 最新作品
 nowPub: 最新發表
 nowStudy: 學業
 tools: 工具
+viewWall: 照片牆
+viewTable: 桌面
+viewFilm: 放映
+viewModes: 瀏覽方式
+shuffle: 重新洗牌
+tableHint: 拖曳照片可以移動，點一下可放大。
+filmHint: 左右滑動或使用方向鍵切換照片。
+zoomHint: 點擊照片可放大細看。
+streamHint: 滑鼠移上去會暫停，點照片即可進入那本相簿。

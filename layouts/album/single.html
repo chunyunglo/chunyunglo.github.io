@@ -3,15 +3,16 @@
 {{- $cover := partial "cover.html" . -}}
 {{- if and (not $cover) $photos }}{{ $cover = (index $photos 0).img }}{{ end -}}
 <article class="exhibition">
+  {{- /* Hero: the cover is shown whole in a frame beside the title, never behind the text. */}}
   <header class="ex-hero">
-    {{- with $cover }}{{ $l := .Resize "2400x webp q82" }}{{ $m := .Resize "1200x webp q80" }}
-    <img class="ex-hero-img" style="view-transition-name: album-{{ $.File.ContentBaseName | urlize }}" src="{{ $l.RelPermalink }}" srcset="{{ $m.RelPermalink }} 1200w, {{ $l.RelPermalink }} 2400w" sizes="100vw" alt="" fetchpriority="high">
-    {{- end }}
-    <div class="ex-hero-text wrap">
+    <div class="ex-hero-text">
       <p class="g-kicker"><a href="{{ (site.GetPage "/album").RelPermalink }}">{{ i18n "album" }}</a></p>
       <h1 class="g-display">{{ .Title }}</h1>
       <p class="g-meta">{{ with .Params.location }}{{ . }} · {{ end }}{{ .Date.Format "2006.01" }} · {{ i18n "photos" (dict "Count" (len $photos)) }}</p>
     </div>
+    {{- with $cover }}{{ $l := .Resize "1800x webp q82" }}{{ $m := .Resize "1000x webp q80" }}
+    <figure class="ex-hero-frame"><img class="ex-hero-img" style="view-transition-name: album-{{ $.File.ContentBaseName | urlize }}" src="{{ $l.RelPermalink }}" srcset="{{ $m.RelPermalink }} 1000w, {{ $l.RelPermalink }} 1800w" sizes="(max-width: 52rem) 100vw, 60vw" width="{{ $l.Width }}" height="{{ $l.Height }}" alt="" fetchpriority="high"></figure>
+    {{- end }}
   </header>
 
   {{- if or .Description .Content }}
@@ -26,7 +27,16 @@
   {{- range $all }}{{ if $found }}{{ if not $next }}{{ $next = . }}{{ end }}{{ end }}{{ if eq .RelPermalink $.RelPermalink }}{{ $found = true }}{{ end }}{{ end -}}
   {{- /* Justified rows: every photo keeps its full frame (no cropping), and each row fills the
          width by letting wider photos take proportionally more space. */}}
-  <section class="ex-wall" aria-label="{{ i18n "works" }}">
+  <div class="ex-bar" data-viewbar hidden>
+    <div class="ex-modes" role="group" aria-label="{{ i18n "viewModes" }}">
+      <button type="button" data-mode="wall" aria-pressed="true">{{ i18n "viewWall" }}</button>
+      <button type="button" data-mode="table" aria-pressed="false">{{ i18n "viewTable" }}</button>
+      <button type="button" data-mode="film" aria-pressed="false">{{ i18n "viewFilm" }}</button>
+    </div>
+    <p class="ex-hint" aria-live="polite" data-hint-wall="{{ i18n "zoomHint" }}" data-hint-table="{{ i18n "tableHint" }}" data-hint-film="{{ i18n "filmHint" }}">{{ i18n "zoomHint" }}</p>
+    <button type="button" class="ex-shuffle" data-shuffle hidden>{{ i18n "shuffle" }}</button>
+  </div>
+  <section class="ex-wall" aria-label="{{ i18n "works" }}" data-mode="wall">
     <ol class="jg">
       {{- range $i, $p := $photos }}
       {{- $img := $p.img -}}
@@ -35,7 +45,7 @@
       {{- $ar := div (float $s.Width) $s.Height }}
       <li class="jg-item" style="--ar: {{ $ar }}">
         <a class="photo" href="{{ $full.RelPermalink }}" data-full="{{ $full.RelPermalink }}" data-caption="{{ $p.caption }}" data-index="{{ $i }}">
-          <img src="{{ $s.RelPermalink }}" srcset="{{ $s.RelPermalink }} {{ $s.Width }}w, {{ $l.RelPermalink }} {{ $l.Width }}w" sizes="(max-width: 600px) 100vw, {{ math.Min 100 (math.Round (mul $ar 30)) }}vw" width="{{ $s.Width }}" height="{{ $s.Height }}" alt="{{ $p.caption | default (printf "%s %d" $.Title (add $i 1)) }}" loading="{{ if lt $i 6 }}eager{{ else }}lazy{{ end }}" decoding="async">
+          <img draggable="false" src="{{ $s.RelPermalink }}" srcset="{{ $s.RelPermalink }} {{ $s.Width }}w, {{ $l.RelPermalink }} {{ $l.Width }}w" sizes="(max-width: 600px) 100vw, {{ math.Min 100 (math.Round (mul $ar 30)) }}vw" width="{{ $s.Width }}" height="{{ $s.Height }}" alt="{{ $p.caption | default (printf "%s %d" $.Title (add $i 1)) }}" loading="{{ if lt $i 6 }}eager{{ else }}lazy{{ end }}" decoding="async">
         </a>
         <p class="placard"><span class="placard-no">{{ printf "%02d" (add $i 1) }}</span>{{ with $p.caption }}<span class="placard-title">{{ . }}</span>{{ end }}</p>
       </li>
@@ -63,6 +73,7 @@
     <figcaption></figcaption>
   </figure>
   <p class="lb-count" aria-live="polite"></p>
+  <div class="lb-strip" aria-hidden="true"></div>
   <button class="lb-btn lb-close" type="button" aria-label="{{ i18n "close" }}">✕</button>
   <button class="lb-btn lb-prev" type="button" aria-label="{{ i18n "prevPhoto" }}">‹</button>
   <button class="lb-btn lb-next" type="button" aria-label="{{ i18n "nextPhoto" }}">›</button>

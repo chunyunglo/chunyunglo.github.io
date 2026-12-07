@@ -49,3 +49,12 @@ nowProject: Latest project
 nowPub: Latest presentation
 nowStudy: Studies
 tools: Tools
+viewWall: Wall
+viewTable: Table
+viewFilm: Screening
+viewModes: View
+shuffle: Shuffle
+tableHint: Drag a photo to move it; select it to view it large.
+filmHint: Swipe sideways or use the arrow keys to move between photos.
+zoomHint: Select the photo to zoom in.
+streamHint: Hover to pause; select a photo to open its album.

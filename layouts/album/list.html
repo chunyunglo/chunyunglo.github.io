@@ -7,6 +7,22 @@
     {{- with .Content }}<div class="g-statement">{{ . }}</div>{{ end }}
   </header>
   {{- with $albums }}
+  {{- /* Photo stream: two rows of uncropped prints drift in opposite directions. */}}
+  {{- $stream := slice -}}
+  {{- range $albums }}{{ $a := . }}{{ range first 6 (partial "album-photos.html" .) }}{{ $stream = $stream | append (dict "img" .img "a" $a) }}{{ end }}{{ end -}}
+  {{- $half := div (len $stream) 2 -}}
+  <div class="g-stream" aria-hidden="true" data-stream>
+    {{- range $r := seq 0 1 }}
+    {{- $row := cond (eq $r 0) (first $half $stream) (after $half $stream) }}
+    <div class="g-stream-row{{ if eq $r 1 }} rev{{ end }}">
+      <div class="g-stream-track">
+        {{- range $copy := seq 2 }}{{ range $row }}{{ $t := .img.Resize "x300 webp q72" }}
+        <a class="g-print" href="{{ .a.RelPermalink }}" tabindex="-1" aria-hidden="true"><img src="{{ $t.RelPermalink }}" width="{{ div $t.Width 2 }}" height="{{ div $t.Height 2 }}" alt="" loading="lazy" decoding="async" draggable="false"></a>
+        {{- end }}{{ end }}
+      </div>
+    </div>
+    {{- end }}
+  </div>
   <ol class="g-catalogue">
     {{- range $i, $a := . }}
     {{- $photos := partial "album-photos.html" $a -}}
@@ -14,9 +30,13 @@
     {{- if and (not $cover) $photos }}{{ $cover = (index $photos 0).img }}{{ end -}}
     <li class="g-entry reveal">
       <a href="{{ $a.RelPermalink }}">
-        <figure class="g-entry-image" style="--vt: album-{{ $a.File.ContentBaseName | urlize }}">
-          {{- with $cover }}{{ $s := .Fill "1600x1000 webp Center q80" }}{{ $m := .Fill "900x560 webp Center q78" }}
-          <img src="{{ $s.RelPermalink }}" srcset="{{ $m.RelPermalink }} 900w, {{ $s.RelPermalink }} 1600w" sizes="(max-width: 900px) 100vw, 70vw" width="{{ $s.Width }}" height="{{ $s.Height }}" alt="" loading="lazy" decoding="async">
+        <figure class="g-entry-image g-stack" style="--vt: album-{{ $a.File.ContentBaseName | urlize }}">
+          {{- $extra := slice }}{{ range $photos }}{{ if and (ne .img $cover) (lt (len $extra) 3) }}{{ $extra = $extra | append .img }}{{ end }}{{ end }}
+          {{- range $k, $e := $extra }}{{ $t := $e.Resize "640x webp q74" }}
+          <img class="g-back" style="--k: {{ $k }}" src="{{ $t.RelPermalink }}" width="{{ $t.Width }}" height="{{ $t.Height }}" alt="" loading="lazy" decoding="async" draggable="false">
+          {{- end }}
+          {{- with $cover }}{{ $s := .Resize "1600x webp q80" }}{{ $m := .Resize "900x webp q78" }}
+          <img class="g-front" src="{{ $s.RelPermalink }}" srcset="{{ $m.RelPermalink }} 900w, {{ $s.RelPermalink }} 1600w" sizes="(max-width: 900px) 100vw, 60vw" width="{{ $s.Width }}" height="{{ $s.Height }}" alt="" loading="lazy" decoding="async" draggable="false">
           {{- end }}
         </figure>
         <div class="g-entry-text">
