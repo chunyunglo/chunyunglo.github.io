@@ -1,5 +1,5 @@
 ---
-title: "EU Digital Product Passport (DPP) Compliance Checker"
+title: "Digital Product Passport (DPP) Checker: EU Battery"
 date: 2026-12-09T01:33:43.653Z
 description: "Check battery and electronics Digital Product Passport data against a field-level checklist inspired by the EU Battery Regulation and ESPR. Get a per-field report with status, GTIN check digits and GS1 Digital Link checks."
 slug: "eu-dpp-compliance-checker"

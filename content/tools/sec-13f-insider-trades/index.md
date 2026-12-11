@@ -1,5 +1,5 @@
 ---
-title: "SEC 13F Holdings & Form 4 Insider Trades"
+title: "SEC 13F Holdings & Insider Trades Scraper (Form 4)"
 date: 2026-12-10T01:29:13.690Z
 description: "Get SEC EDGAR 13F institutional holdings or Form 4 insider trades as clean JSON rows with links to the original filing. Look up by CIK or paste filing XML."
 slug: "sec-13f-insider-trades"

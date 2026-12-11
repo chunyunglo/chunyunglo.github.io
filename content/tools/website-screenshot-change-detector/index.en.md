@@ -1,5 +1,5 @@
 ---
-title: "Website Screenshot API with Change Detection"
+title: "Website Screenshot API & Change Detection"
 date: 2026-12-01T09:54:46.874Z
 description: "Capture a PNG or JPEG screenshot of any public web page URL (or raw HTML) and get an image hash to detect visual changes between scheduled runs."
 slug: "website-screenshot-change-detector"

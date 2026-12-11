@@ -1,5 +1,5 @@
 ---
-title: "JSON CSV XML YAML TOML Data Format Converter"
+title: "JSON to YAML, XML, TOML & CSV Converter"
 date: 2026-11-28T22:49:57.835Z
 description: "Convert text between JSON, JSON Lines, CSV, XML, YAML and TOML in one call. Paste the data, pick the source and target format, get the converted text. Also works as an MCP tool for AI agents."
 slug: "json-csv-xml-yaml-toml-converter"

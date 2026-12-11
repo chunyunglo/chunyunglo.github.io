@@ -1,5 +1,5 @@
 ---
-title: "Domain DNS Lookup & Trust Risk Checker"
+title: "DNS Lookup & Domain Risk Checker (MX, SPF, DMARC)"
 date: 2026-12-03T01:28:14.016Z
 description: "Resolve A, AAAA, MX, NS, TXT, SPF, DMARC and CAA records for up to 25 domains and get a transparent 0-100 risk score with named reasons. Built for AI agents and automation."
 slug: "domain-dns-trust-checker"

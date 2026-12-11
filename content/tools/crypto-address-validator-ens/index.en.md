@@ -1,5 +1,5 @@
 ---
-title: "Crypto Address Validator (Bitcoin, Ethereum, ENS)"
+title: "Crypto Address Validator: Bitcoin, Ethereum & ENS"
 date: 2026-11-29T08:57:42.064Z
 description: "Validate Bitcoin and Ethereum addresses offline in bulk. Detects address type and network, fixes EIP-55 checksums and computes ENS namehashes. No API key needed."
 slug: "crypto-address-validator-ens"

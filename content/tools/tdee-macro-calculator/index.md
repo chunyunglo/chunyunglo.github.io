@@ -1,5 +1,5 @@
 ---
-title: "TDEE & Macro Calculator"
+title: "Calorie & Macro Calculator (TDEE, BMR, BMI)"
 date: 2026-12-01T09:57:28.165Z
 description: "Calculate BMR, TDEE, a goal-based calorie target and daily and per-meal protein, carb and fat grams from age, sex, weight, height and activity level. Deterministic and instant."
 slug: "tdee-macro-calculator"

@@ -1,5 +1,5 @@
 ---
-title: "Rental Property Deal Analyzer (Section 8 FMR & Cash Flow)"
+title: "Rental Property Calculator: Cash Flow & Section 8"
 date: 2026-11-30T06:00:20.731Z
 description: "Analyze a rental property deal in seconds. Get monthly cash flow, cap rate, cash-on-cash return, DSCR and a PASS / NEAR-MISS / FAIL verdict against your own criteria, with market rent vs Section 8 FMR scenarios."
 slug: "rental-property-deal-analyzer"

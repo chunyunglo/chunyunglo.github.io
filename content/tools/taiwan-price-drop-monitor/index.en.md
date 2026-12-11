@@ -1,5 +1,5 @@
 ---
-title: "Taiwan Price Drop Monitor (PChome 24h)"
+title: "PChome Price Tracker: Taiwan Price Drop Alerts"
 date: 2026-11-30T07:09:14.611Z
 description: "Watch PChome 24h products for price drops, restocks and target prices, and get new listings for keywords. Schedule it and send the changed rows to email, Slack or a webhook. Built for people and AI agents (MCP)."
 slug: "taiwan-price-drop-monitor"

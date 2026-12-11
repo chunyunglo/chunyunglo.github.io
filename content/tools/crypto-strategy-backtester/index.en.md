@@ -1,5 +1,5 @@
 ---
-title: "Crypto Strategy Backtester with Deflated Sharpe"
+title: "Crypto Backtester: Trading Strategy & Sharpe Ratio"
 date: 2026-12-10T01:32:44.882Z
 description: "Backtest SMA-cross, momentum or buy-and-hold on a crypto price series you supply. Look-ahead-safe, fees included, returns drawdown, Sharpe, Probabilistic and Deflated Sharpe Ratio."
 slug: "crypto-strategy-backtester"

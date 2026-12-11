@@ -1,5 +1,5 @@
 ---
-title: "Math & Statistics Calculator API for AI Agents"
+title: "Calculator API: Math Expressions & Statistics"
 date: 2026-11-30T05:57:18.004Z
 description: "Exact arithmetic and statistics for AI agents and apps. Evaluate math expressions safely and get count, sum, mean, median, mode, variance and standard deviation for a list of numbers, so your LLM stops guessing the numbers."
 slug: "math-statistics-calculator-api"

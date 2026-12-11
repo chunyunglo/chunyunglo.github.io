@@ -1,5 +1,5 @@
 ---
-title: "PubMed Search & Abstract Extractor"
+title: "PubMed Scraper: Search Articles & Abstracts"
 date: 2026-12-09T01:29:09.465Z
 description: "Search PubMed or look up PMIDs and get clean rows with title, abstract, authors, journal, DOI, MeSH terms and related articles. Uses the official free NCBI E-utilities API."
 slug: "pubmed-search-abstract-extractor"

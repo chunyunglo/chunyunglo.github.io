@@ -1,5 +1,5 @@
 ---
-title: "Company Verification, VAT (VIES) & LEI (GLEIF) Checker"
+title: "VAT Number Validator (VIES) & LEI Company Lookup"
 date: 2026-12-05T01:28:31.460Z
 description: "Verify companies before doing business. Validate EU VAT numbers against VIES, look up LEI records in GLEIF, or search companies by name. Batch up to 50 checks per call, with a status field on every row."
 slug: "vat-lei-company-verification"
