@@ -131,11 +131,8 @@ AI 時代遠比「誰的模型最強」複雜而充滿活力，壟斷和分散�
 
 - Broadcom FY26 Q4 財報與法說會：[Motley Fool 法說會逐字稿](https://www.fool.com/earnings/call-transcripts/2026/12/10/broadcom-avgo-q4-2026-earnings-call-transcript/)；[財報數字整理](https://explainx.ai/blog/broadcom-q4-fiscal-2026-ai-semiconductor-22-3-billion-q1-guide-26-billion-december-2026)
 - Broadcom Barclays 大會發言：[TradingView/Stocktwits 報導](https://www.tradingview.com/news/stocktwits:c6599723f094b:0-crwv-nbis-iren-in-focus-broadcom-says-it-won-t-pursue-standalone-neocloud-deals-unless-top-5-chip-customers-are-behind-demand/)；[大會逐字稿](https://stockanalysis.com/stocks/avgo/transcripts/830203-barclays-24th-annual-global-technology-conference/)
-
 - MacBook Neo 規格與漲價：[MacRumors](https://www.macrumors.com/2026/06/25/apple-just-raised-macbook-neo-prices/)
 - 記憶體短缺與 PC 市場：[Windows Forum 整理 IDC/TrendForce 數據](https://windowsforum.com/news/2026-laptop-prices-surge-as-ai-drives-memory-shortage-what-windows-buyers-should-know.455883/)
-
 - 邊緣 AI 市場：[Koreon Research 彙整](https://koreon.ai/insights/research/edge-ai-market-2026/)；[裝置端 AI 統計](https://axiobench.com/on-device-ai-industry-statistics/)
 - EmbeddingGemma 2 與 Foresight：[explainx.ai](https://explainx.ai/blog/google-ai-edge-foresight-mac-local-meeting-notes-embeddinggemma-2-2026)
-
 - Meta Muse 時間線：[AgentBuildLog](https://agentbuildlog.com/blog/meta-ai-news-2026/)；[Meta 產品矩陣整理](https://matrix.zhudong.net/en/meta.html)
