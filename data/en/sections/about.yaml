@@ -6,15 +6,15 @@ section:
   showOnNavbar: true
   template: sections/about.html
 
-designation: Psychology Student & Computational Research Assistant
+designation: Psychology Student, Quantitative Researcher & Independent Builder
 company:
   name: Department of Psychology, National Taiwan University
   url: "https://www.ntu.edu.tw"
 
-summary: 'I am a fourth-year psychology student at National Taiwan University and a research assistant in a computational psychology lab. In research, I break questions into analyzable steps, collect and prepare appropriate data, verify it carefully, and communicate conclusions clearly; my experience spans conversational interaction, group decision-making, and cross-lingual semantics. I also design AI systems that run whole workflows on their own, such as a science channel that turns new papers into daily short videos and a tool factory that finds demand, writes and tests developer tools, and publishes them as APIs and MCP servers.'
+summary: 'I am a fourth-year psychology student at National Taiwan University and a research assistant in a computational psychology lab, and I will continue to the graduate program in psychology at National Taiwan University. My research studies human interaction with mathematical models and quantitative methods, with experience spanning conversational interaction, group decision-making, and cross-lingual semantics. As a builder, I start from real needs, test ideas with data, and iterate quickly. I have built and launched two AI automation products from scratch: a science channel that turns new papers into daily short videos, and a tool factory that discovers developer needs, writes and tests tools, and publishes them as APIs and MCP servers.'
 
 # Short line shown on the home page (the full summary is used for search results).
-interests: 'I break questions into analyzable steps and draw conclusions only after careful verification, with experience spanning conversational interaction, group decision-making, and cross-lingual semantics. I also design AI systems that run complete workflows end to end.'
+interests: 'I study human interaction with mathematical models and quantitative methods, with experience spanning conversational interaction, group decision-making, and cross-lingual semantics. I also start from real needs, test ideas with data, iterate quickly, and have built AI automation products that run on their own from launch onward.'
 
 socialLinks:
 - name: GitHub
