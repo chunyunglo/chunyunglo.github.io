@@ -25,11 +25,13 @@ degrees:
     - name: Psychological Statistics
     - name: Mathematical Methods in Psychology
     - name: Experimental Methods
+    - name: Design of Experiment
     - name: Psychometrics
     - name: Cognitive Psychology
     - name: Physiological Psychology
     - name: Social Robotics
     - name: Computational Interactive Mind Science
+    - name: Database Management System
   customSections:
   - name: Honors & Research Funding
     content: |

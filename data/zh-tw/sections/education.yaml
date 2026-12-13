@@ -25,11 +25,13 @@ degrees:
     - name: 心理統計
     - name: 心理學數理方法
     - name: 心理實驗法
+    - name: 實驗設計
     - name: 心理測驗
     - name: 認知心理學
     - name: 生理心理學
     - name: 社會機器人
     - name: 計算互動心智科學
+    - name: 資料庫管理系統
   customSections:
   - name: 榮譽與研究計畫
     content: |
