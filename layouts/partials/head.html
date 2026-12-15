@@ -66,3 +66,7 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id={{ site.Params.googleAnalytics }}"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());gtag("config","{{ site.Params.googleAnalytics }}");</script>
 {{- end }}
+{{- if and hugo.IsProduction site.Params.googleTagManager }}
+<script>window.dataLayer=window.dataLayer||[];window.dataLayer.push({"gtm.start":new Date().getTime(),event:"gtm.js"});</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id={{ site.Params.googleTagManager }}"></script>
+{{- end }}

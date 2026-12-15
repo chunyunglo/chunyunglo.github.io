@@ -53,4 +53,6 @@ params:
   github: chunyunglo
   linkedin: chun-yung-yong-lo
   # Google Analytics 4; remove to disable tracking entirely.
-  googleAnalytics: G-H4LBG7NDFZ
+  googleAnalytics: G-EGE2LT03JY
+  # Google Tag Manager container (production builds only).
+  googleTagManager: GTM-5WMKLW85
