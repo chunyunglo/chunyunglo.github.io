@@ -49,6 +49,18 @@ projects:
   approach: "串接 LINE、Google 試算表與 Gmail：參與者加入 LINE 好友後，系統自動對應其報名資料，並依實驗排程在實驗前自動發送提醒；僅在出現例外狀況時寄信通知負責人員。"
   result: "提醒流程不再需要人工逐筆處理；新增實驗時只需在設定表加入一列，無須修改程式。"
   tags: ["tools", "LINE", "Google 試算表", "流程自動化"]
+- name: 臺大心理系地圖：非官方系所資訊網站
+  role: 獨立建置與維護
+  timeline: "2026 - 至今"
+  highlight: 每日自動彙整臺大心理系官網、課程與校園資訊的非官方網站
+  problem: "臺大心理系的師資、課程、公告與校園資訊分散在系網、課程查詢與學校各單位網站，學生與申請者需要在多個網站之間來回查找，才能拼湊出完整的資訊。"
+  approach: "以 Python 爬蟲每日自動擷取系網、課程查詢與校內公告，經過測試後產生中英雙語的靜態網站，並以 GitHub Actions 排程更新、部署到 Cloudflare Pages。網站依研究領域整理師資，並依課程資料規劃修課路線。"
+  result: "網站每日自動更新，不需人工維護；使用者不必進入官方網站，即可在同一處查到師資、課程、公告與校園資訊。本站為學生自主製作，並非系所官方網站。"
+  links:
+  - name: 網站
+    url: "https://ntu-psych-atlas.pages.dev/"
+  repo: "https://github.com/chunyunglo/ntu-psych-atlas"
+  tags: ["tools", "網站開發", "爬蟲", "自動化"]
 - name: 個人網站與內容編輯器
   role: 獨立建置與維護
   timeline: "2025 - 至今"
