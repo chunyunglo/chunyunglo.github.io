@@ -57,8 +57,10 @@ projects:
   approach: "Python crawlers collect the department site, course listings, and campus announcements every day; after automated tests, the data is built into a bilingual static site that GitHub Actions deploys to Cloudflare Pages on a schedule. Faculty are organized by research area, and course data is used to lay out study paths."
   result: "The site updates itself daily without manual maintenance, letting visitors find faculty, courses, announcements, and campus information in one place without visiting the official sites. It is a student-made project and not an official department website."
   links:
+  - name: Details
+    url: "/en/projects/ntu-psych-atlas/"
   - name: Website
-    url: "https://ntu-psych-atlas.pages.dev/"
+    url: "https://ntu-psych-atlas.pages.dev/en/"
   repo: "https://github.com/chunyunglo/ntu-psych-atlas"
   tags: ["tools", "web development", "web scraping", "automation"]
 - name: Personal Website and Content Editor

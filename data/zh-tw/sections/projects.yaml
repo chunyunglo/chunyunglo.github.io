@@ -57,6 +57,8 @@ projects:
   approach: "以 Python 爬蟲每日自動擷取系網、課程查詢與校內公告，經過測試後產生中英雙語的靜態網站，並以 GitHub Actions 排程更新、部署到 Cloudflare Pages。網站依研究領域整理師資，並依課程資料規劃修課路線。"
   result: "網站每日自動更新，不需人工維護；使用者不必進入官方網站，即可在同一處查到師資、課程、公告與校園資訊。本站為學生自主製作，並非系所官方網站。"
   links:
+  - name: 專案介紹
+    url: "/projects/ntu-psych-atlas/"
   - name: 網站
     url: "https://ntu-psych-atlas.pages.dev/"
   repo: "https://github.com/chunyunglo/ntu-psych-atlas"
