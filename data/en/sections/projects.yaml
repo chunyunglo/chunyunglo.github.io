@@ -25,7 +25,7 @@ projects:
   result: "Every link comes with checkable evidence, and researchers' mentors, co-authors and careers can be explored on a map. The installer is signed with a Developer ID and notarized by Apple."
   links:
   - name: Details and download
-    url: "/en/apps/#labmap"
+    url: "/en/apps/labmap/"
   tags: ["tools", "macOS", "OpenAlex", "network analysis"]
 - name: "Wealth Ledger: A Personal Finance Mac App"
   role: Independently developed and published
@@ -36,7 +36,7 @@ projects:
   result: "Shows total assets and allocation in New Taiwan dollars at a glance and estimates income over the next 12 months. The installer is signed with a Developer ID and notarized by Apple."
   links:
   - name: Details and download
-    url: "/en/apps/#wealth-ledger"
+    url: "/en/apps/wealth-ledger/"
   tags: ["tools", "macOS", "Electron", "personal finance"]
 - name: "Botlingo: Learning to Code by Talking"
   role: Independently developed
@@ -47,7 +47,7 @@ projects:
   result: "Includes 13 chapters and 100 levels of lessons that can be played on an on-screen mat without a robot."
   links:
   - name: Details
-    url: "/en/apps/#botlingo"
+    url: "/en/apps/botlingo/"
   tags: ["tools", "macOS", "education", "on-device AI"]
 - name: "Slatenote: Typing and Handwriting in One Note"
   role: Independently developed
@@ -60,7 +60,7 @@ projects:
   - name: Website
     url: "https://slatenote.pages.dev/en/waitlist"
   - name: Details
-    url: "/en/apps/#slatenote"
+    url: "/en/apps/slatenote/"
   tags: ["tools", "iOS", "Swift", "note-taking"]
 - name: "Slatemeet: A Companion for Meetings and Classes"
   role: Independently developed
@@ -71,7 +71,7 @@ projects:
   result: "In internal testing and not yet released."
   links:
   - name: Details
-    url: "/en/apps/#slatemeet"
+    url: "/en/apps/slatemeet/"
   tags: ["tools", "macOS", "on-device AI", "speech-to-text"]
 - name: "AFW: An Automated Tool Factory"
   role: Product automation

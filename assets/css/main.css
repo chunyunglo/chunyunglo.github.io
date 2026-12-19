@@ -838,3 +838,28 @@ html[lang="en"] .hero h1 { font-size: clamp(2.4rem, 4.8vw, 3.9rem); }
 }
 .app-links { list-style: none; padding: 0; margin: .75rem 0 0; display: grid; gap: .5rem; }
 .app-links .btn { width: 100%; justify-content: center; }
+.apps-grid { display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr)); }
+.app-tile { padding: 0; }
+.app-tile-link { display: flex; flex-direction: column; height: 100%; padding: 1.5rem; color: inherit; text-decoration: none; }
+.app-tile .app-head { gap: 1rem; }
+.app-icon.sm { width: 4.5rem; }
+.app-tile h2 { font-size: 1.35rem; margin: .2rem 0 0; }
+.app-tile .app-tagline { margin-top: 1rem; }
+.app-tile-req { color: var(--muted); font-size: .85rem; line-height: 1.6; margin: .75rem 0 1.25rem; }
+.app-tile .more { margin-top: auto; color: var(--accent); font-size: .93rem; }
+.app-tile:hover { transform: translateY(-2px); }
+.app-page > .eyebrow { margin-bottom: 1.25rem; }
+.app-page .app-title h1 { margin: .15rem 0 .35rem; font-size: clamp(1.7rem, 4vw, 2.4rem); }
+.app-page .app-text h2 { font-size: 1rem; margin: 1.5rem 0 .6rem; }
+.apps-install .apps-chip-note { margin: 0 0 .5rem; }
+.apps-hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(18rem, 24rem); gap: clamp(1.5rem, 5vw, 4rem); align-items: center; margin-bottom: 2.5rem; }
+.apps-hero .lede { max-width: 38rem; }
+.apps-hero-side { padding: 1.5rem; }
+.apps-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 0; }
+.apps-stats dt { color: var(--muted); font-size: .82rem; font-weight: 600; }
+.apps-stats dd { margin: 0; font-size: 2.2rem; font-weight: 700; line-height: 1.2; color: var(--ink); }
+.apps-hero-icons { list-style: none; padding: 0; margin: 1.1rem 0; display: flex; gap: .35rem; flex-wrap: wrap; }
+.apps-hero-icons img { width: 2.75rem; height: 2.75rem; display: block; }
+.apps-hero-note { display: flex; align-items: flex-start; gap: .5rem; margin: 0; padding-top: 1rem; border-top: 1px solid var(--line); color: var(--ink-2); font-size: .88rem; line-height: 1.65; }
+.apps-hero-note svg { flex: none; margin-top: .2rem; color: var(--ink); }
+@media (max-width: 760px) { .apps-hero { grid-template-columns: 1fr; } }

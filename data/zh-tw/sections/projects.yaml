@@ -25,7 +25,7 @@ projects:
   result: "每一段連結都附有可查核的證據，並能在地圖上檢視研究者的師承、合著與經歷；安裝檔以 Developer ID 簽署並通過 Apple 公證。"
   links:
   - name: 介紹與下載
-    url: "/apps/#labmap"
+    url: "/apps/labmap/"
   tags: ["tools", "macOS", "OpenAlex", "網路分析"]
 - name: 資產帳本：個人資產管理 Mac App
   role: 獨立開發與發布
@@ -36,7 +36,7 @@ projects:
   result: "可一眼看到以新臺幣換算的總資產與配置，並估算未來 12 個月的配息與利息收入；安裝檔以 Developer ID 簽署並通過 Apple 公證。"
   links:
   - name: 介紹與下載
-    url: "/apps/#wealth-ledger"
+    url: "/apps/wealth-ledger/"
   tags: ["tools", "macOS", "Electron", "個人理財"]
 - name: Botlingo：用說話學寫程式的 Mac App
   role: 獨立開發
@@ -47,7 +47,7 @@ projects:
   result: "設計了 13 章共 100 關的闖關課程，沒有機器人也能在畫面上的場地練習。"
   links:
   - name: 介紹
-    url: "/apps/#botlingo"
+    url: "/apps/botlingo/"
   tags: ["tools", "macOS", "教育", "本機 AI"]
 - name: Slatenote：打字與手寫並存的筆記 App
   role: 獨立開發
@@ -60,7 +60,7 @@ projects:
   - name: 官方網站
     url: "https://slatenote.pages.dev"
   - name: 介紹
-    url: "/apps/#slatenote"
+    url: "/apps/slatenote/"
   tags: ["tools", "iOS", "Swift", "筆記"]
 - name: Slatemeet：會議與上課輔助 Mac App
   role: 獨立開發
@@ -71,7 +71,7 @@ projects:
   result: "目前在內部測試，尚未公開。"
   links:
   - name: 介紹
-    url: "/apps/#slatemeet"
+    url: "/apps/slatemeet/"
   tags: ["tools", "macOS", "本機 AI", "語音轉文字"]
 - name: AFW：自動化工具工廠
   role: 產品自動化
