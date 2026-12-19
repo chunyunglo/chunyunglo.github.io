@@ -16,6 +16,63 @@ buttons:
 # problem / approach / result are shown as labeled rows; highlight is the one-line takeaway.
 # Keep lab work at the level already public: no unpublished data, numbers, findings or internal details.
 projects:
+- name: Labmap：研究人脈路線規劃 Mac App
+  role: 獨立開發與發布
+  timeline: "2026 - 至今"
+  highlight: 已發布，可在 Apple 晶片 Mac 上下載使用
+  problem: "申請研究所或尋找指導教授時，學生往往不知道該透過誰認識目標實驗室，也難以判斷哪些教授之間真的有合作或師承關係。"
+  approach: "結合 OpenAlex 的論文合著紀錄與 Academic Family Tree 的師承資料建立關係網路，從一位認識的教授出發，依序經過想去的研究主題、機構或地區規劃引薦路線，並以路線中最弱的一段評估整條路線的強度。"
+  result: "每一段連結都附有可查核的證據，並能在地圖上檢視研究者的師承、合著與經歷；安裝檔以 Developer ID 簽署並通過 Apple 公證。"
+  links:
+  - name: 介紹與下載
+    url: "/apps/#labmap"
+  tags: ["tools", "macOS", "OpenAlex", "網路分析"]
+- name: 資產帳本：個人資產管理 Mac App
+  role: 獨立開發與發布
+  timeline: "2026 - 至今"
+  highlight: 已發布，可在 Apple 晶片 Mac 上下載使用
+  problem: "台股、美股、ETF、外幣與定存分散在不同帳戶，配息與日常收支也各自記錄，很難隨時掌握整體財務狀況。"
+  approach: "以 Electron 開發桌面 App，自動更新台股、美股報價與匯率，並把持有資產、配息行事曆與每月記帳整合在同一個介面；所有資料只存在使用者的 Mac 上。"
+  result: "可一眼看到以新臺幣換算的總資產與配置，並估算未來 12 個月的配息與利息收入；安裝檔以 Developer ID 簽署並通過 Apple 公證。"
+  links:
+  - name: 介紹與下載
+    url: "/apps/#wealth-ledger"
+  tags: ["tools", "macOS", "Electron", "個人理財"]
+- name: Botlingo：用說話學寫程式的 Mac App
+  role: 獨立開發
+  timeline: "2026 - 至今"
+  highlight: 開發中，讓孩子用聊天把想法變成機器人程式
+  problem: "孩子學寫程式時，往往要先學會語法與介面，才能開始練習拆解問題與排列步驟等運算思維。"
+  approach: "孩子用中文或英文說出想讓機器人做的事，App 引導他們拆解問題、找出規律，轉成積木程式並以 Python 對照，再透過藍牙或 USB 讓 LEGO MINDSTORMS EV3 執行；AI 模型完全在 Mac 上執行。"
+  result: "設計了 13 章共 100 關的闖關課程，沒有機器人也能在畫面上的場地練習。"
+  links:
+  - name: 介紹
+    url: "/apps/#botlingo"
+  tags: ["tools", "macOS", "教育", "本機 AI"]
+- name: Slatenote：打字與手寫並存的筆記 App
+  role: 獨立開發
+  timeline: "2026 - 至今"
+  highlight: 開發中，正在等待 App Store 審查
+  problem: "多數筆記 App 不是專注打字就是專注手寫，兩者混用時常互相干擾，筆記也被鎖在特定格式裡。"
+  approach: "在 iPhone、iPad 與 Mac 上，讓同一份文件同時容納文字與 Apple Pencil 手寫，並加入白板、心智圖、PDF 標註、公式鍵盤、閃卡與錄音逐字稿；筆記以一般 Markdown 檔儲存，透過 iCloud 同步。"
+  result: "已送交 App Store 審查，官網開放搶先登記。"
+  links:
+  - name: 官方網站
+    url: "https://slatenote.pages.dev"
+  - name: 介紹
+    url: "/apps/#slatenote"
+  tags: ["tools", "iOS", "Swift", "筆記"]
+- name: Slatemeet：會議與上課輔助 Mac App
+  role: 獨立開發
+  timeline: "2026 - 至今"
+  highlight: 內部測試中，與 Slatenote 屬於同一個設計家族
+  problem: "開會或上課提到過去做過的分析或結果時，往往需要中斷討論去翻找檔案。"
+  approach: "依照當下討論的內容，自動從使用者自己過去的檔案、結果與分析方法中找出相關資料，並以卡片呈現；所有處理都在 Mac 上執行，不上傳雲端，也不讓 AI 自行編造內容。"
+  result: "目前在內部測試，尚未公開。"
+  links:
+  - name: 介紹
+    url: "/apps/#slatemeet"
+  tags: ["tools", "macOS", "本機 AI", "語音轉文字"]
 - name: AFW：自動化工具工廠
   role: 產品自動化
   timeline: "2026 - 至今"

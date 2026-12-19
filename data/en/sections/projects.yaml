@@ -16,6 +16,63 @@ buttons:
 # problem / approach / result are shown as labeled rows; highlight is the one-line takeaway.
 # Keep lab work at the level already public: no unpublished data, numbers, findings or internal details.
 projects:
+- name: "Labmap: A Mac App for Planning Academic Introductions"
+  role: Independently developed and published
+  timeline: "2026 - present"
+  highlight: Released and available to download for Apple silicon Macs
+  problem: "Students applying to graduate school or looking for an advisor often do not know who could introduce them to a target lab, or which professors actually collaborate or share a mentoring lineage."
+  approach: "Builds a relationship network from OpenAlex co-authorship records and Academic Family Tree mentorship data. Starting from a professor the student knows, it plans introduction routes through chosen topics, institutions or regions and rates each route by its weakest link."
+  result: "Every link comes with checkable evidence, and researchers' mentors, co-authors and careers can be explored on a map. The installer is signed with a Developer ID and notarized by Apple."
+  links:
+  - name: Details and download
+    url: "/en/apps/#labmap"
+  tags: ["tools", "macOS", "OpenAlex", "network analysis"]
+- name: "Wealth Ledger: A Personal Finance Mac App"
+  role: Independently developed and published
+  timeline: "2026 - present"
+  highlight: Released and available to download for Apple silicon Macs
+  problem: "Taiwanese and US stocks, ETFs, foreign currencies and time deposits sit in separate accounts, and dividends and daily spending are tracked elsewhere, which makes the overall picture hard to see."
+  approach: "An Electron desktop app that refreshes Taiwanese and US quotes and exchange rates automatically and brings holdings, a dividend calendar and a monthly ledger into one interface. All data stays on the user's Mac."
+  result: "Shows total assets and allocation in New Taiwan dollars at a glance and estimates income over the next 12 months. The installer is signed with a Developer ID and notarized by Apple."
+  links:
+  - name: Details and download
+    url: "/en/apps/#wealth-ledger"
+  tags: ["tools", "macOS", "Electron", "personal finance"]
+- name: "Botlingo: Learning to Code by Talking"
+  role: Independently developed
+  timeline: "2026 - present"
+  highlight: In development; children turn ideas into robot programs by chatting
+  problem: "Children learning to code usually have to master syntax and tools before they can practice computational thinking, such as breaking problems down and ordering steps."
+  approach: "Children describe what the robot should do in Chinese or English. The app guides them to break the problem down and find patterns, turns the idea into a block program shown alongside Python, and runs it on a LEGO MINDSTORMS EV3 over Bluetooth or USB. The AI model runs entirely on the Mac."
+  result: "Includes 13 chapters and 100 levels of lessons that can be played on an on-screen mat without a robot."
+  links:
+  - name: Details
+    url: "/en/apps/#botlingo"
+  tags: ["tools", "macOS", "education", "on-device AI"]
+- name: "Slatenote: Typing and Handwriting in One Note"
+  role: Independently developed
+  timeline: "2026 - present"
+  highlight: In development and awaiting App Store review
+  problem: "Most note apps focus on either typing or handwriting, the two get in each other's way when mixed, and notes end up locked in proprietary formats."
+  approach: "On iPhone, iPad and Mac, one document holds both text and Apple Pencil ink, with whiteboards, mind maps, PDF markup, a math keyboard, flashcards and transcribed recordings. Notes are saved as ordinary Markdown files and synced through iCloud."
+  result: "Submitted for App Store review, with a waitlist open on the website."
+  links:
+  - name: Website
+    url: "https://slatenote.pages.dev/en/waitlist"
+  - name: Details
+    url: "/en/apps/#slatenote"
+  tags: ["tools", "iOS", "Swift", "note-taking"]
+- name: "Slatemeet: A Companion for Meetings and Classes"
+  role: Independently developed
+  timeline: "2026 - present"
+  highlight: In internal testing; part of the same design family as Slatenote
+  problem: "When a past analysis or result comes up in a meeting or class, finding the file usually means interrupting the discussion."
+  approach: "Follows the discussion and brings up related material from the user's own past files, results and analysis methods as cards. Everything runs on the Mac, nothing is uploaded to the cloud, and the AI is not allowed to invent content."
+  result: "In internal testing and not yet released."
+  links:
+  - name: Details
+    url: "/en/apps/#slatemeet"
+  tags: ["tools", "macOS", "on-device AI", "speech-to-text"]
 - name: "AFW: An Automated Tool Factory"
   role: Product automation
   timeline: "2026 - present"
