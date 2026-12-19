@@ -1,9 +1,9 @@
 {{ define "main" }}
 {{- $p := .Params -}}
 {{- $l := $p.labels -}}
-<div class="wrap page apps-page">
+<div class="apps-page">
   {{- $all := .Pages }}{{ $avail := where $all "Params.status" "available" }}
-  <header class="apps-hero">
+  <header class="apps-hero page-band tone-dark"><div class="wrap apps-hero-inner">
     <div class="apps-hero-text">
       <p class="eyebrow">{{ $p.eyebrow }}</p>
       <h1>{{ .Title }}</h1>
@@ -19,7 +19,8 @@
       </ul>
       {{- with $p.requirementNote }}<p class="apps-hero-note">{{ partial "apple-mark.html" }}<span>{{ . }}</span></p>{{ end }}
     </aside>
-  </header>
+  </div></header>
+  <div class="page-body tone-gray"><div class="wrap">
 
   <div class="apps-grid">
   {{- range .Pages.ByWeight }}
@@ -41,5 +42,6 @@
   {{- end }}
   </div>
   {{ partial "apps-contact.html" .Params }}
+  </div></div>
 </div>
 {{ end }}

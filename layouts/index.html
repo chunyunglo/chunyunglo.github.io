@@ -5,8 +5,8 @@
 {{- $about := $s.about -}}
 
 {{- $posts := partial "blog-pages.html" . -}}
-<section class="hero" id="{{ $about.section.id }}" aria-labelledby="hero-title">
-  <div class="wrap hero-grid">
+<section class="hero tone-dark" id="{{ $about.section.id }}" aria-labelledby="hero-title">
+  <div class="wrap hero-stack">
     <div class="intro">
       {{- with resources.Get (strings.TrimPrefix "/" $author.image) }}
       {{- $av := .Fill "320x320 webp Center q82" }}
@@ -19,9 +19,9 @@
       {{- end }}
       <p class="lede">{{ $about.interests | default $about.summary }}</p>
       <ul class="hero-links">
-        <li><a class="btn btn-primary" href="#{{ $s.projects.section.id }}">{{ i18n "explore" }} {{ partial "icon.html" "arrow" }}</a></li>
-        <li><a class="btn" href="https://github.com/{{ site.Params.github }}" rel="me">{{ partial "icon.html" "github" }}<span class="btn-label"> GitHub</span></a></li>
-        <li><a class="btn" href="https://www.linkedin.com/in/{{ site.Params.linkedin }}/" rel="me">{{ partial "icon.html" "linkedin" }}<span class="btn-label"> LinkedIn</span></a></li>
+        <li><a class="btn btn-primary" href="#{{ $s.projects.section.id }}">{{ i18n "explore" }}</a></li>
+        <li><a class="btn btn-ghost" href="https://github.com/{{ site.Params.github }}" rel="me">GitHub {{ partial "icon.html" "chevron" }}</a></li>
+        <li><a class="btn btn-ghost" href="https://www.linkedin.com/in/{{ site.Params.linkedin }}/" rel="me">LinkedIn {{ partial "icon.html" "chevron" }}</a></li>
       </ul>
     </div>
     {{- /* "Now": what is current, taken from the section data files. */}}
@@ -67,7 +67,7 @@
 {{- with $author.focus }}
 {{- /* Focus: a scroll-driven stage. The section is tall; its inner stage stays pinned while the
    research themes stack in one by one, each with its round mark popping in. */}}
-<section class="focus" aria-labelledby="h-focus" data-focus>
+<section class="focus tone-gray" aria-labelledby="h-focus" data-focus>
   <div class="focus-stage">
     <div class="wrap focus-grid">
       <div class="focus-head">
@@ -89,13 +89,13 @@
 {{- end }}
 
 {{- with $posts }}
-<section class="section writing-strip" aria-labelledby="h-writing">
+<section class="section writing-strip tone-light" aria-labelledby="h-writing">
   <div class="wrap">
     <div class="section-head">
       <h2 class="section-title" id="h-writing">{{ i18n "recentPosts" }}</h2>
       {{- with site.GetPage "/blog" }}<a class="more" href="{{ .RelPermalink }}">{{ i18n "allPosts" }} {{ partial "icon.html" "arrow" }}</a>{{ end }}
     </div>
-    <ol class="post-strip deck" data-deck>
+    <ol class="post-strip">
       {{- range $i, $p := first 4 . }}
       <li style="--i: {{ $i }}">
         <a href="{{ $p.RelPermalink }}">
@@ -121,7 +121,7 @@
 {{- with site.GetPage "/tools" }}{{ range .RegularPages }}{{ $items = $items | append (dict "t" .Title "u" .RelPermalink "img" "" "k" .Parent.Title) }}{{ end }}{{ end -}}
 {{- $n := len $items -}}
 {{- $per := math.Ceil (div (float $n) 3) | int -}}
-<section class="tiles" aria-labelledby="h-tiles" data-tiles>
+<section class="tiles tone-dark" aria-labelledby="h-tiles" data-tiles>
   <div class="tiles-field" aria-hidden="true">
     {{- range $r := seq 0 2 }}
     {{- $row := after (mul $r $per) $items | first $per }}
@@ -142,7 +142,7 @@
 {{- end }}
 
 {{- with $s.projects }}{{ if .section.enable }}
-<section class="section" id="{{ .section.id }}" aria-labelledby="h-{{ .section.id }}">
+<section class="section tone-gray" id="{{ .section.id }}" aria-labelledby="h-{{ .section.id }}">
   <div class="wrap">
     <h2 class="section-title" id="h-{{ .section.id }}">{{ .section.name }}</h2>
     {{- with .buttons }}
@@ -180,7 +180,7 @@
 {{- end }}{{ end }}
 
 {{- with $s.experiences }}{{ if .section.enable }}
-<section class="section alt" id="{{ .section.id }}" aria-labelledby="h-{{ .section.id }}">
+<section class="section tone-light" id="{{ .section.id }}" aria-labelledby="h-{{ .section.id }}">
   <div class="wrap">
     <h2 class="section-title" id="h-{{ .section.id }}">{{ .section.name }}</h2>
     <ol class="timeline draw-line">
@@ -208,7 +208,7 @@
 {{- end }}{{ end }}
 
 {{- with $s.skills }}{{ if .section.enable }}
-<section class="section" id="{{ .section.id }}" aria-labelledby="h-{{ .section.id }}">
+<section class="section tone-dark" id="{{ .section.id }}" aria-labelledby="h-{{ .section.id }}">
   <div class="wrap">
     <h2 class="section-title" id="h-{{ .section.id }}">{{ .section.name }}</h2>
     <dl class="skills">
@@ -221,7 +221,7 @@
 {{- end }}{{ end }}
 
 {{- with $s.education }}{{ if .section.enable }}
-<section class="section alt" id="{{ .section.id }}" aria-labelledby="h-{{ .section.id }}">
+<section class="section tone-gray" id="{{ .section.id }}" aria-labelledby="h-{{ .section.id }}">
   <div class="wrap">
     <h2 class="section-title" id="h-{{ .section.id }}">{{ .section.name }}</h2>
     <div class="cards two">
@@ -254,7 +254,7 @@
 {{- end }}{{ end }}
 
 {{- with $s.publications }}{{ if .section.enable }}
-<section class="section" id="{{ .section.id }}" aria-labelledby="h-{{ .section.id }}">
+<section class="section tone-light" id="{{ .section.id }}" aria-labelledby="h-{{ .section.id }}">
   <div class="wrap">
     <h2 class="section-title" id="h-{{ .section.id }}">{{ .section.name }}</h2>
     <ol class="pubs">
@@ -286,7 +286,7 @@
 {{- $alb := . -}}
 {{- $photos := slice -}}
 {{- range .RegularPages }}{{ range first 3 (.Resources.ByType "image") }}{{ $photos = $photos | append . }}{{ end }}{{ end -}}
-<section class="float-band" aria-labelledby="h-float" data-float>
+<section class="float-band tone-dark" aria-labelledby="h-float" data-float>
   <div class="float-field">
     {{- range $i, $p := first 14 $photos }}
     {{- $t := $p.Fit "320x320 webp q72" }}

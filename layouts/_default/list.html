@@ -1,14 +1,17 @@
 {{ define "main" }}
 {{- $pages := .RegularPages -}}
 {{- if eq .Section "blog" }}{{ $pages = partial "blog-pages.html" . }}{{ end -}}
-<div class="wrap page">
-  <header class="page-head">
+<header class="page-band tone-dark">
+  <div class="wrap">
     <p class="eyebrow">{{ if eq .Kind "term" }}{{ i18n "taggedWith" }}{{ else }}{{ site.Title }}{{ end }}</p>
     <h1>{{ if eq .Kind "term" }}#{{ end }}{{ .Title }}</h1>
     {{- with .Content }}<div class="lede">{{ . }}</div>{{ end }}
     {{- $mixed := false }}{{ range $pages }}{{ if ne .Language.Lang site.Language.Lang }}{{ $mixed = true }}{{ end }}{{ end }}
     {{- if and $mixed (i18n "langNote") }}<p class="note">{{ i18n "langNote" }}</p>{{ end }}
-  </header>
+  </div>
+</header>
+<div class="page-body tone-gray">
+  <div class="wrap">
   {{- if eq .Kind "taxonomy" }}
   <ul class="chips">
     {{- range .Data.Terms.ByCount }}<li><a href="{{ .Page.RelPermalink }}">{{ .Page.Title }} <span>{{ .Count }}</span></a></li>{{ end }}
@@ -28,5 +31,6 @@
   </nav>
   {{- end }}{{ end }}
   {{- end }}
+  </div>
 </div>
 {{ end }}

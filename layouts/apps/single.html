@@ -3,7 +3,7 @@
 {{- $l := $s.Params.labels -}}
 {{- $p := .Params -}}
 {{- $icon := .Resources.Get "icon.png" }}
-<div class="wrap page apps-page app-page">
+<div class="page-body tone-gray apps-page app-page"><div class="wrap">
   <p class="eyebrow"><a href="{{ $s.RelPermalink }}">← {{ i18n "appsBack" }}</a></p>
   <article class="app-card card">
     <div class="app-head">
@@ -62,5 +62,5 @@
   </section>
   {{- end }}
   {{ partial "apps-contact.html" $s.Params }}
-</div>
+</div></div>
 {{ end }}

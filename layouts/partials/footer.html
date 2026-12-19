@@ -1,10 +1,39 @@
 {{- $data := partial "data.html" . -}}
+{{- $s := $data.sections -}}
+{{- $home := site.Home.RelPermalink -}}
 <footer class="site-footer">
-  <div class="wrap footer-inner">
-    <p>{{ $data.site.copyright }}</p>
-    <ul class="social">
-      <li><a href="https://github.com/{{ site.Params.github }}" aria-label="GitHub" rel="me">{{ partial "icon.html" "github" }}</a></li>
-      <li><a href="https://www.linkedin.com/in/{{ site.Params.linkedin }}/" aria-label="LinkedIn" rel="me">{{ partial "icon.html" "linkedin" }}</a></li>
-    </ul>
+  <div class="wrap">
+    <nav class="footer-dir" aria-label="{{ i18n "primaryNav" }}">
+      <div>
+        <h2>{{ $data.author.name }}</h2>
+        <ul>
+          {{- range where (slice $s.about $s.projects $s.experiences $s.skills $s.education $s.publications) "section.enable" true }}
+          <li><a href="{{ $home }}#{{ .section.id }}">{{ .section.name }}</a></li>
+          {{- end }}
+        </ul>
+      </div>
+      <div>
+        <h2>{{ i18n "footerMore" }}</h2>
+        <ul>
+          {{- range slice "/blog" "/tools" "/apps" "/projects" "/album" }}{{ with site.GetPage . }}
+          <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+          {{- end }}{{ end }}
+        </ul>
+      </div>
+      <div>
+        <h2>{{ i18n "contact" }}</h2>
+        <ul>
+          <li><a href="https://github.com/{{ site.Params.github }}" rel="me">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/{{ site.Params.linkedin }}/" rel="me">LinkedIn</a></li>
+        </ul>
+      </div>
+    </nav>
+    <div class="footer-inner">
+      <p>{{ $data.site.copyright }}</p>
+      <ul class="social">
+        <li><a href="https://github.com/{{ site.Params.github }}" aria-label="GitHub" rel="me">{{ partial "icon.html" "github" }}</a></li>
+        <li><a href="https://www.linkedin.com/in/{{ site.Params.linkedin }}/" aria-label="LinkedIn" rel="me">{{ partial "icon.html" "linkedin" }}</a></li>
+      </ul>
+    </div>
   </div>
 </footer>
