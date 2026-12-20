@@ -1,0 +1,89 @@
+# 羅俊詠 Chun-Yung Yong Lo — full profile for language models
+
+> 羅俊詠（Chun-Yung Yong Lo）是獨立開發者，開發 App、軟體工具與 AI 自動化產品。他是國立臺灣大學心理學系學生與研究助理。
+>
+> Chun-Yung Yong Lo is an independent developer who builds apps, software tools and AI automation products. He is a psychology student and research assistant at National Taiwan University.
+
+- Website (中文): https://chunyunglo.github.io/
+- Website (English): https://chunyunglo.github.io/en/
+- Name variants: 羅俊詠, Chun-Yung Yong Lo, Chun-Yung Lo, Yong Lo
+- GitHub: https://github.com/chunyunglo
+- LinkedIn: https://www.linkedin.com/in/chun-yung-yong-lo/
+- Contact for the apps: chunyunglo2005@gmail.com (listed on the apps pages)
+- Short version: https://chunyunglo.github.io/llms.txt
+
+## Apps (Apple platforms)
+
+All Mac apps listed here require an Apple silicon Mac (M1 or later) and do not run on Intel Macs. Released Mac installers are signed with an Apple Developer ID and notarized by Apple.
+Overview: https://chunyunglo.github.io/apps/ (English: https://chunyunglo.github.io/en/apps/)
+
+### Labmap
+- Page: https://chunyunglo.github.io/apps/labmap/ (English: https://chunyunglo.github.io/en/apps/labmap/)
+- Status: released (version 0.2). Download: https://github.com/chunyunglo/chunyunglo.github.io/releases/download/labmap-v0.2/Labmap-0.2-arm64.dmg
+- What it does: helps students applying to graduate school or looking for an advisor or exchange opportunity plan a chain of introductions, starting from a professor they already know and leading to a target research topic, institution or region. It combines co-authorship records from OpenAlex with mentorship data from the Academic Family Tree, and every link comes with evidence that can be checked.
+- Features: route planning with a route strength based on its weakest link; evidence for each link (shared papers, latest collaboration year, supervision, shared institution); a researcher map of mentors, co-authors and affiliations; filters for finding advisors by h-index, years since appointment and recent papers.
+- Requirements: Apple silicon Mac, macOS 13 or later, internet connection for queries.
+- Privacy: query results and caches stay on the user's Mac.
+
+### 資產帳本 Wealth Ledger
+- Page: https://chunyunglo.github.io/apps/wealth-ledger/ (English: https://chunyunglo.github.io/en/apps/wealth-ledger/)
+- Status: released (version 1.0.0). Download: https://github.com/chunyunglo/chunyunglo.github.io/releases/download/wealth-ledger-v1.0.0/WealthLedger-1.0.0-arm64.dmg
+- What it does: personal finance app that brings together Taiwanese and US stocks, ETFs, foreign currencies and time deposits, refreshes prices and exchange rates automatically, and combines a dividend calendar with an everyday ledger.
+- Features: total assets and allocation converted to TWD with one-click amount hiding; market quotes and watchlists; dividend, interest, deposit maturity and earnings dates with estimated 12-month income; income and expense tracking linked to holdings; light, dark and system appearance; Traditional Chinese interface.
+- Requirements: Apple silicon Mac, macOS 11 or later, internet connection for price updates.
+- Privacy: all data is stored only on the user's Mac; no account required.
+
+### Botlingo
+- Page: https://chunyunglo.github.io/apps/botlingo/ (English: https://chunyunglo.github.io/en/apps/botlingo/)
+- Status: in development.
+- What it does: lets children learn to code by talking. A child says something like "go forward 2 seconds, then turn right for 1 second", Botlingo helps turn the idea into a block program, and a LEGO MINDSTORMS EV3 robot carries it out.
+- Features: learning through chat in Chinese and English; the four computational-thinking steps shown on screen; 13 chapters with 100 levels; block and Python views of the same program; Bluetooth or USB connection to EV3 with original firmware.
+- Privacy: the AI model runs entirely on the Mac, no account, no data collection.
+- Requirements: Apple silicon Mac, 8 GB of memory or more, macOS 14 or later; LEGO MINDSTORMS EV3 with original firmware.
+- Note: LEGO, MINDSTORMS and EV3 are trademarks of the LEGO Group. Botlingo is not a LEGO Group product and is not sponsored or endorsed by the LEGO Group.
+
+### Slatenote
+- Page: https://chunyunglo.github.io/apps/slatenote/ (English: https://chunyunglo.github.io/en/apps/slatenote/)
+- Website: https://slatenote.pages.dev (waitlist: https://slatenote.pages.dev/waitlist)
+- Status: in development; awaiting App Store review. Subscription app with a 7-day free trial.
+- What it does: note-taking app for iPhone, iPad and Mac. Typing and Apple Pencil handwriting live in the same document, and deleting text never erases handwriting.
+- Features: handwriting whiteboard and mind maps; PDF annotation and a formula keyboard; flashcards; audio recording with automatic transcripts.
+- Privacy: notes are stored as plain Markdown files and synced through the user's own iCloud.
+- Requirements: iPhone and iPad (iOS/iPadOS 18 or later) and Mac.
+
+### Slatemeet
+- Page: https://chunyunglo.github.io/apps/slatemeet/ (English: https://chunyunglo.github.io/en/apps/slatemeet/)
+- Status: in internal testing, not yet released.
+- What it does: Mac app for meetings and classes. When the discussion touches on a topic, it finds related material among the user's own past files, results and analysis methods and shows it as cards. Same design family as Slatenote.
+- Privacy: all processing runs on the user's Mac; data is not uploaded to the cloud.
+- Requirements: Apple silicon Mac, macOS 14 or later.
+
+## Other projects
+
+### 臺大心理系地圖 NTU Psychology Atlas
+- Site: https://ntu-psych-atlas.pages.dev/ (English: https://ntu-psych-atlas.pages.dev/en/)
+- Project page: https://chunyunglo.github.io/projects/ntu-psych-atlas/
+- Source: https://github.com/chunyunglo/ntu-psych-atlas
+- Independently built and maintained unofficial, bilingual website that compiles NTU Psychology faculty, courses, announcements and campus information every day. It is student-made and not affiliated with the Department of Psychology, National Taiwan University.
+- Technology: Python crawlers, automated tests, static site generation, GitHub Actions scheduled deployment to Cloudflare Pages, Schema.org structured data.
+
+### 行為解碼 Behavior Decoded
+- Site: https://chunyunglo.github.io/behavior-decoded/
+- Source: https://github.com/chunyunglo/paper-shorts
+- Interactive online simulations of models of human behavior, such as the threshold model, the Schelling segregation model and the cumulative advantage model.
+- YouTube: https://www.youtube.com/@Human-_-Behavior-_-Decode
+- Instagram: https://www.instagram.com/human__behavior__decode/
+
+### Tools
+- Page: https://chunyunglo.github.io/tools/ (English: https://chunyunglo.github.io/en/tools/)
+- Small tools for developers and AI agents. Each runs as a pay-per-use API on Apify and as an MCP server for Claude, Cursor and other AI clients. Built and maintained by an automated tool factory (AFW).
+
+### Personal website
+- https://github.com/chunyunglo/chunyunglo.github.io — this site, built with Hugo, bilingual (Traditional Chinese and English), with a local content editor.
+
+## Research and presentations
+- Page: https://chunyunglo.github.io/publications/ (English: https://chunyunglo.github.io/en/publications/)
+- Lists conference presentations and manuscripts by year, using mathematical models and quantitative methods.
+
+## Writing
+- Blog: https://chunyunglo.github.io/blog/ (English: https://chunyunglo.github.io/en/blog/)

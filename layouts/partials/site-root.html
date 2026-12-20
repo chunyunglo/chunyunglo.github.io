@@ -1,0 +1,4 @@
+{{- /* Absolute URL of the default-language (zh-tw) home page, used for entity @ids shared by both languages. */ -}}
+{{- $root := site.Home.Permalink -}}
+{{- range hugo.Sites -}}{{ if eq .Language.Lang "zh-tw" }}{{ $root = .Home.Permalink }}{{ end }}{{- end -}}
+{{- return $root -}}

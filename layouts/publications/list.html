@@ -45,6 +45,6 @@
 {{- with .paper.summary }}{{ $w = merge $w (dict "abstract" .) }}{{ end -}}
 {{- $parts = $parts | append $w }}
 {{- end -}}
-{{- dict "@context" "https://schema.org" "@type" "CollectionPage" "name" .Title "url" .Permalink "description" .Description "about" (dict "@id" (printf "%s#person" site.Home.Permalink)) "hasPart" $parts | jsonify | safeJS -}}
+{{- dict "@context" "https://schema.org" "@type" "CollectionPage" "name" .Title "url" .Permalink "description" .Description "about" (dict "@id" (printf "%s#person" (partial "site-root.html" .))) "hasPart" $parts | jsonify | safeJS -}}
 </script>
 {{ end }}

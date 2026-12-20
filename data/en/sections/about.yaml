@@ -6,7 +6,7 @@ section:
   showOnNavbar: true
   template: sections/about.html
 
-designation: Psychology Student, Quantitative Researcher & Independent Builder
+designation: Independent App & Software Developer
 company:
   name: Department of Psychology, National Taiwan University
   url: "https://www.ntu.edu.tw"
@@ -14,7 +14,7 @@ company:
 summary: 'I am a fourth-year psychology student at National Taiwan University and a research assistant in a computational psychology lab, and I will continue to the graduate program in psychology at National Taiwan University. My research studies human interaction with mathematical models and quantitative methods, with experience spanning conversational interaction, group decision-making, and cross-lingual semantics. As a builder, I start from real needs, test ideas with data, and iterate quickly. I have built and launched two AI automation products from scratch: a science channel that turns new papers into daily short videos, and a tool factory that discovers developer needs, writes and tests tools, and publishes them as APIs and MCP servers.'
 
 # Short line shown on the home page (the full summary is used for search results).
-interests: 'I study human interaction with mathematical models and quantitative methods, with experience spanning conversational interaction, group decision-making, and cross-lingual semantics. I also start from real needs, test ideas with data, iterate quickly, and have built AI automation products that run on their own from launch onward.'
+interests: 'I am an independent developer who builds apps, software tools, and AI automation products that run on their own. I start from real needs, test ideas with data, and iterate quickly, and I also work with mathematical models and quantitative methods.'
 
 socialLinks:
 - name: GitHub

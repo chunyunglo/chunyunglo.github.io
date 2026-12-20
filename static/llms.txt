@@ -1,0 +1,31 @@
+# 羅俊詠 Chun-Yung Yong Lo
+
+> 羅俊詠（Chun-Yung Yong Lo）是獨立開發者，開發 App、軟體工具與 AI 自動化產品。他是國立臺灣大學心理學系學生與研究助理。個人網站：https://chunyunglo.github.io/ （中文）、https://chunyunglo.github.io/en/ （English）。
+>
+> Chun-Yung Yong Lo is an independent developer who builds apps, software tools and AI automation products. He is a psychology student and research assistant at National Taiwan University. Personal site: https://chunyunglo.github.io/ (Chinese), https://chunyunglo.github.io/en/ (English).
+
+Name variants: 羅俊詠, Chun-Yung Yong Lo, Chun-Yung Lo, Yong Lo.
+Profiles: [GitHub](https://github.com/chunyunglo), [LinkedIn](https://www.linkedin.com/in/chun-yung-yong-lo/)
+
+## Apps / App
+
+- [Labmap](https://chunyunglo.github.io/apps/labmap/): Mac App（Apple 晶片）for planning chains of academic introductions, from a professor a student already knows toward a target research topic, institution or region, using OpenAlex co-authorship records and Academic Family Tree mentorship data. Released; available as a .dmg download.
+- [資產帳本 Wealth Ledger](https://chunyunglo.github.io/apps/wealth-ledger/): Mac App（Apple 晶片）for personal finance: Taiwanese and US stocks, ETFs, foreign currencies and time deposits, with automatic price and exchange-rate updates, a dividend calendar and an everyday ledger. Released; available as a .dmg download.
+- [Botlingo](https://chunyunglo.github.io/apps/botlingo/): Mac App（Apple 晶片）that lets children learn to code by talking; it helps turn spoken ideas into block programs that a LEGO MINDSTORMS EV3 robot carries out. The AI model runs locally on the Mac. In development.
+- [Slatenote](https://chunyunglo.github.io/apps/slatenote/): note-taking app for iPhone, iPad and Mac where typing and Apple Pencil handwriting live in the same document. Awaiting App Store review. [Website](https://slatenote.pages.dev)
+- [Slatemeet](https://chunyunglo.github.io/apps/slatemeet/): Mac App for meetings and classes that surfaces related material from the user's own past files as cards. In internal testing.
+
+Overview of all apps: [Apple Apps](https://chunyunglo.github.io/apps/) / [English](https://chunyunglo.github.io/en/apps/)
+
+## Projects and tools / 專案與工具
+
+- [臺大心理系地圖 NTU Psychology Atlas](https://ntu-psych-atlas.pages.dev/): unofficial, student-made bilingual website that compiles NTU Psychology faculty, courses, announcements and campus information every day. [Project page](https://chunyunglo.github.io/projects/ntu-psych-atlas/)
+- [Behavior Decoded 行為解碼](https://chunyunglo.github.io/behavior-decoded/): interactive online simulations of models of human behavior (threshold model, Schelling segregation model, cumulative advantage model).
+- [Tools 工具](https://chunyunglo.github.io/tools/): small tools for developers and AI agents, available as pay-per-use APIs on Apify and as MCP servers.
+- [Projects 專案](https://chunyunglo.github.io/projects/)
+
+## Other pages / 其他頁面
+
+- [Research & Presentations 研究與發表](https://chunyunglo.github.io/publications/): conference presentations and manuscripts, listed by year.
+- [Blog 文章](https://chunyunglo.github.io/blog/)
+- [Full details for language models](https://chunyunglo.github.io/llms-full.txt)

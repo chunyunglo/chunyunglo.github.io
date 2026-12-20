@@ -6,7 +6,7 @@
 {{- if eq .Kind "404" }}{{ $title = printf "%s｜%s" (i18n "notFound") site.Title }}{{ else if .IsHome }}{{ with $data.site.metaTitle }}{{ $title = . }}{{ end }}{{ else }}{{ $title = printf "%s｜%s" (.Params.metaTitle | default .Title) site.Title }}{{ end }}
 <title>{{ $title }}</title>
 {{- $desc := "" -}}
-{{- if .IsHome }}{{ $desc = $data.site.description }}{{ else }}{{ $desc = .Description | default (.Summary | plainify | htmlUnescape | truncate 150) | default $data.site.description }}{{ end }}
+{{- if .IsHome }}{{ $desc = $data.site.description }}{{ else if and (eq .Kind "term") (not .Description) }}{{ $desc = printf (i18n "tagDescription") .Title }}{{ else }}{{ $desc = .Description | default (.Summary | plainify | htmlUnescape | truncate 150) | default $data.site.description }}{{ end }}
 <meta name="description" content="{{ $desc }}">
 <meta name="author" content="{{ site.Params.author }}">
 {{- if eq .Kind "404" }}
@@ -14,9 +14,14 @@
 {{- else }}
 <link rel="canonical" href="{{ .Permalink }}">
 {{- end }}
+{{- if ne .Kind "404" }}
 {{- range .AllTranslations }}
 <link rel="alternate" hreflang="{{ (partial "lang.html" .Language.Lang).code }}" href="{{ .Permalink }}">
 {{- end }}
+{{- $xd := .Permalink }}{{ range .AllTranslations }}{{ if eq .Language.Lang "zh-tw" }}{{ $xd = .Permalink }}{{ end }}{{ end }}
+<link rel="alternate" hreflang="x-default" href="{{ $xd }}">
+{{- end }}
+<link rel="describedby" type="text/plain" href="{{ "llms.txt" | absURL }}" title="llms.txt">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
@@ -63,20 +68,34 @@
 {{- $css := resources.Get "css/main.css" | minify | fingerprint }}
 <link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
 
-{{- /* Structured data: Person + WebSite on the home page, BlogPosting on blog posts. */}}
+{{- /* Structured data.
+   Home: Person (#person) + WebSite + the apps and projects as SoftwareApplication / WebApplication.
+   App and project pages: the matching software entry. Blog posts: BlogPosting.
+   Every @id is anchored on the default-language home URL so both languages describe one entity. */}}
+{{- $root := partial "site-root.html" . -}}
+{{- $personID := printf "%s#person" $root -}}
 {{- $sameAs := slice (printf "https://github.com/%s" site.Params.github) (printf "https://www.linkedin.com/in/%s/" site.Params.linkedin) -}}
 {{- $avatar := "" }}{{ with resources.Get "images/author/avatar.jpg" }}{{ $avatar = (.Resize "400x jpg q85").Permalink }}{{ end -}}
 {{- $org := dict "@type" "CollegeOrUniversity" "name" $data.sections.about.company.name -}}
-{{- $person := dict "@type" "Person" "@id" (printf "%s#person" site.Home.Permalink) "name" $author.name "alternateName" (slice "Chun-Yung Yong Lo" "羅俊詠" "Yong Lo") "url" site.Home.Permalink "jobTitle" $data.sections.about.designation "affiliation" $org "alumniOf" $org "sameAs" $sameAs -}}
+{{- $person := dict "@type" "Person" "@id" $personID "name" $author.name "alternateName" (slice "Chun-Yung Yong Lo" "羅俊詠" "Yong Lo") "url" $root "jobTitle" $data.sections.about.designation "affiliation" $org "alumniOf" $org "sameAs" $sameAs -}}
 {{- with $avatar }}{{ $person = merge $person (dict "image" .) }}{{ end -}}
 {{- with $data.site.knowsAbout }}{{ $person = merge $person (dict "knowsAbout" .) }}{{ end -}}
 {{- if .IsHome }}
+{{- $software := partial "software-items.html" . -}}
+{{- $website := dict "@type" "WebSite" "@id" (printf "%s#website" $root) "url" $root "name" site.Title "inLanguage" (slice "zh-Hant-TW" "en") "publisher" (dict "@id" $personID) "about" (dict "@id" $personID) -}}
 <script type="application/ld+json">
-{{- dict "@context" "https://schema.org" "@graph" (slice (merge $person (dict "description" $desc)) (dict "@type" "WebSite" "@id" (printf "%s#website" site.Home.Permalink) "url" site.Home.Permalink "name" site.Title "inLanguage" (partial "lang.html" site.Language.Lang).code "publisher" (dict "@id" (printf "%s#person" site.Home.Permalink)))) | jsonify | safeJS -}}
+{{- dict "@context" "https://schema.org" "@graph" (append (slice (merge $person (dict "description" $desc )) $website) $software) | jsonify | safeJS -}}
 </script>
+{{- else if and .IsPage (or (eq .Section "apps") (eq .Section "projects")) }}
+{{- $mine := slice }}{{ range (partial "software-items.html" .) }}{{ if or (eq (index . "@id") (printf "%s#software" $.Permalink)) (eq .mainEntityOfPage $.Permalink) }}{{ $mine = $mine | append . }}{{ end }}{{ end -}}
+{{- with $mine }}
+<script type="application/ld+json">
+{{- dict "@context" "https://schema.org" "@graph" (append (slice (dict "@type" "Person" "@id" $personID "name" $author.name "url" $root)) .) | jsonify | safeJS -}}
+</script>
+{{- end }}
 {{- else if and .IsPage (eq .Section "blog") }}
 <script type="application/ld+json">
-{{- $post := dict "@context" "https://schema.org" "@type" "BlogPosting" "headline" .Title "description" $desc "url" .Permalink "mainEntityOfPage" .Permalink "datePublished" (.Date.Format "2006-01-02T15:04:05Z07:00") "dateModified" (.Lastmod.Format "2006-01-02T15:04:05Z07:00") "inLanguage" (partial "lang.html" .Language.Lang).code "author" (dict "@type" "Person" "name" $author.name "url" site.Home.Permalink) -}}
+{{- $post := dict "@context" "https://schema.org" "@type" "BlogPosting" "headline" .Title "description" $desc "url" .Permalink "mainEntityOfPage" .Permalink "datePublished" (.Date.Format "2006-01-02T15:04:05Z07:00") "dateModified" (.Lastmod.Format "2006-01-02T15:04:05Z07:00") "inLanguage" (partial "lang.html" .Language.Lang).code "author" (dict "@type" "Person" "@id" $personID "name" $author.name "url" $root) -}}
 {{- with $ogImg }}{{ $post = merge $post (dict "image" .) }}{{ end -}}
 {{- with .Params.tags }}{{ $post = merge $post (dict "keywords" (delimit . ", ")) }}{{ end -}}
 {{- $post | jsonify | safeJS -}}

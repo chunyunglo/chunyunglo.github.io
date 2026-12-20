@@ -5,12 +5,12 @@ section:
   weight: 1
   showOnNavbar: true
   template: sections/about.html
-designation: 心理學系學生、量化研究者與獨立開發者
+designation: 獨立開發者（App 與軟體開發）
 company:
   name: 國立臺灣大學心理學系
   url: https://www.ntu.edu.tw
 summary: 我是國立臺灣大學心理學系四年級學生，並於實驗室擔任研究助理，畢業後將進入臺大心理學研究所。我的研究以數學模型與量化方法探討人際互動，研究經驗涵蓋對話互動、群體決策與跨語言語意。在實作上，我習慣從真實需求出發，以資料檢驗想法並快速迭代，已從零打造並上線兩套 AI 自動化產品：一個每天將新論文轉為短影音的科普頻道，以及一座能自行發掘開發者需求、撰寫並測試工具，再以 API 與 MCP 伺服器上架的工具工廠。
-interests: 我以數學模型與量化方法探討人際互動，研究經驗涵蓋對話互動、群體決策與跨語言語意；同時習慣從真實需求出發、以資料驗證想法並快速迭代，獨立打造從零到上線、能自行運作的 AI 自動化產品。
+interests: 我是獨立開發者，開發 App、軟體工具與能自行運作的 AI 自動化產品，習慣從真實需求出發、以資料驗證想法並快速迭代；同時以數學模型與量化方法探討人際互動。
 socialLinks:
   - name: GitHub
     icon: fab fa-github
