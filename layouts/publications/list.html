@@ -1,0 +1,50 @@
+{{ define "main" }}
+{{- $data := partial "data.html" . -}}
+{{- $pubs := sort $data.sections.publications.publications "publishedIn.date" "desc" -}}
+<header class="page-band tone-dark">
+  <div class="wrap">
+    <h1>{{ .Title }}</h1>
+    {{- with .Content }}<div class="lede">{{ . }}</div>{{ end }}
+  </div>
+</header>
+<div class="page-body tone-light">
+  <div class="wrap">
+    {{- $years := slice }}{{ range $pubs }}{{ $years = $years | append .publishedIn.date }}{{ end }}
+    {{- range sort ($years | uniq) "value" "desc" }}
+    {{- $y := . }}
+    <section class="pub-group" aria-labelledby="y-{{ $y }}">
+      <h2 class="pub-group-year" id="y-{{ $y }}">{{ $y }}</h2>
+      <ol class="pubs">
+        {{- range where $pubs "publishedIn.date" $y }}
+        <li class="pub">
+          <p class="pub-year">{{ .publishedIn.date }}</p>
+          <div>
+            <h3>{{ .title }}</h3>
+            <p class="authors">
+              {{- $n := len .authors -}}
+              {{- range $i, $a := .authors -}}
+              {{- if eq $a.name site.Params.highlightAuthor }}<strong>{{ $a.name }}</strong>{{ else }}{{ $a.name }}{{ end }}{{ if lt (add $i 1) $n }}, {{ end }}
+              {{- end -}}
+            </p>
+            <p class="venue">{{ with .publishedIn.url }}<a href="{{ . }}">{{ end }}{{ .publishedIn.name }}{{ with .publishedIn.url }}</a>{{ end }}</p>
+            {{- with .paper.summary }}<p class="pub-summary">{{ . }}</p>{{ end }}
+            {{- with .tags }}<ul class="chips small">{{ range . }}<li>{{ . }}</li>{{ end }}</ul>{{ end }}
+          </div>
+        </li>
+        {{- end }}
+      </ol>
+    </section>
+    {{- end }}
+  </div>
+</div>
+<script type="application/ld+json">
+{{- $parts := slice -}}
+{{- range $pubs }}
+{{- $authors := slice }}{{ range .authors }}{{ $authors = $authors | append (dict "@type" "Person" "name" .name) }}{{ end -}}
+{{- $w := dict "@type" "ScholarlyArticle" "headline" .title "datePublished" (string .publishedIn.date) "author" $authors "publisher" (dict "@type" "Organization" "name" .publishedIn.name) -}}
+{{- with .paper.summary }}{{ $w = merge $w (dict "abstract" .) }}{{ end -}}
+{{- $parts = $parts | append $w }}
+{{- end -}}
+{{- dict "@context" "https://schema.org" "@type" "CollectionPage" "name" .Title "url" .Permalink "description" .Description "about" (dict "@id" (printf "%s#person" site.Home.Permalink)) "hasPart" $parts | jsonify | safeJS -}}
+</script>
+{{ end }}

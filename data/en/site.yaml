@@ -1,7 +1,8 @@
 copyright: "© 2026 Chun-Yung Yong Lo"
-description: "Portfolio of Chun-Yung Yong Lo, a psychology student and computational research assistant."
+metaTitle: "Chun-Yung Yong Lo | NTU Psychology, Quantitative Research & Software"
+description: "Chun-Yung Yong Lo is a psychology student at National Taiwan University who studies conversation and interpersonal interaction with mathematical models and quantitative methods, and builds AI automation products and software tools."
 openGraph:
-  title: "Chun-Yung Yong Lo | Portfolio"
+  title: "Chun-Yung Yong Lo | NTU Psychology, Quantitative Research & Software"
   type: website
   description: "Portfolio of Chun-Yung Yong Lo: data analysis, AI workflow automation, and psychology research."
   image: images/site/og-home-en.jpg

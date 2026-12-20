@@ -1229,3 +1229,11 @@ html[lang="en"] :is(.page-band h1, .post-head h1, .focus-title) { line-height: 1
 .focus-head { padding-top: .25rem; }
 .par div { grid-template-columns: 3rem 1fr; }
 .par dd { font-size: .9375rem; line-height: 1.75; }
+
+/* Research & presentations page */
+.pub-group + .pub-group { margin-top: 3rem; }
+.pub-group-year { font-size: clamp(1.6rem, 3vw, 2.2rem); font-weight: 700; margin: 0 0 .5rem; }
+.pub-group .pub { grid-template-columns: 1fr; }
+.pub-group .pub-year { display: none; }
+.pub .chips.small { margin-top: .75rem; }
+.pubs-more { margin-top: 2rem; }

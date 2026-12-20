@@ -1,7 +1,8 @@
 copyright: "© 2026 羅俊詠"
-description: "羅俊詠的個人作品集與研究網站。"
+metaTitle: "羅俊詠｜臺大心理系・人際互動量化研究與軟體開發"
+description: "羅俊詠，國立臺灣大學心理學系學生，以數學模型與量化方法研究對話與人際互動，並獨立開發 AI 自動化產品與軟體工具。這裡整理我的研究發表、作品與文章。"
 openGraph:
-  title: "羅俊詠｜個人網站"
+  title: "羅俊詠｜臺大心理系・人際互動量化研究與軟體開發"
   type: website
   description: "羅俊詠的個人網站：資料分析、AI 流程自動化與心理學研究作品集。"
   image: images/site/og-home.jpg

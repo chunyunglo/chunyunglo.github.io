@@ -2,6 +2,7 @@ skip: 跳到主要內容
 home: 首頁
 blog: 文章
 allPosts: 所有文章
+allPublications: 完整研究與發表
 recentPosts: 最新文章
 readMore: 閱讀全文
 minRead: "{{ .Count }} 分鐘閱讀"

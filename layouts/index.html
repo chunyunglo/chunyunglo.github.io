@@ -276,6 +276,7 @@
       </li>
       {{- end }}
     </ol>
+    {{- with site.GetPage "/publications" }}<a class="more pubs-more" href="{{ .RelPermalink }}">{{ i18n "allPublications" }} {{ partial "icon.html" "arrow" }}</a>{{ end }}
   </div>
 </section>
 {{- end }}{{ end }}

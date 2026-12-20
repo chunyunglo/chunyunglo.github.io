@@ -2,6 +2,7 @@ skip: Skip to content
 home: Home
 blog: Blog
 allPosts: All posts
+allPublications: All research & presentations
 recentPosts: Recent writing
 readMore: Read more
 minRead: "{{ .Count }} min read"
