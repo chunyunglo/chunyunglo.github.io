@@ -14,9 +14,9 @@ privacy: 查詢結果與快取都儲存在你的 Mac 上；關鍵字翻譯使用
 note: 查詢結果是線索而非保證，同名同姓、過時的機構資料與師承資料的涵蓋範圍都可能影響準確度。未設定 OpenAlex API key 時，同一網路每日共用有限的查詢額度，可至 openalex.org 免費申請。
 requires: Apple 晶片 Mac、macOS 13 以上，查詢時需連接網路
 version: '0.2'
-size: 106 MB
+size: 105 MB
 downloadUrl: https://github.com/chunyunglo/chunyunglo.github.io/releases/download/labmap-v0.2/Labmap-0.2-arm64.dmg
 file: Labmap-0.2-arm64.dmg
-sha256: b1adbafdef7c94d4271c804d81ae30649b703ba7fed3617e30af943b58e48b0d
+sha256: 60c6a11fb3cf16707ac05fae227ec58e5a262a5897370892ba89cc8dd53f81f8
 anchor: labmap
 ---

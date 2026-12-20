@@ -14,9 +14,9 @@ privacy: Results and cached data stay on your Mac. Keyword translation runs on A
 note: 'Results are leads, not guarantees: shared names, outdated affiliations and gaps in mentorship data can all affect accuracy. Without an OpenAlex API key, everyone on the same network shares a limited daily query quota; a free key is available at openalex.org.'
 requires: Apple silicon Mac, macOS 13 or later, internet connection for queries
 version: '0.2'
-size: 106 MB
+size: 105 MB
 downloadUrl: https://github.com/chunyunglo/chunyunglo.github.io/releases/download/labmap-v0.2/Labmap-0.2-arm64.dmg
 file: Labmap-0.2-arm64.dmg
-sha256: b1adbafdef7c94d4271c804d81ae30649b703ba7fed3617e30af943b58e48b0d
+sha256: 60c6a11fb3cf16707ac05fae227ec58e5a262a5897370892ba89cc8dd53f81f8
 anchor: labmap
 ---
