@@ -4,5 +4,8 @@ openGraph:
   title: "羅俊詠｜個人網站"
   type: website
   description: "羅俊詠的個人網站：資料分析、AI 流程自動化與心理學研究作品集。"
-  image: images/author/avatar.jpg
+  image: images/site/og-home.jpg
   url: https://chunyunglo.github.io/
+knowsAbout: ["心理學", "量化研究", "人際互動與對話", "計算建模", "軟體開發", "AI 流程自動化"]
+# Pages on this host published from other repositories; listed in the zh-tw sitemap.
+extraSitemapUrls: ["/behavior-decoded/"]

@@ -92,6 +92,8 @@ projects:
   approach: "Each day the system selects a new paper on computational studies of human behavior from arXiv and journal feeds. Claude reads the full text and writes Chinese and English scripts, which are then voiced, animated, and rendered as vertical short videos for YouTube Shorts, Instagram Reels, and Threads. Before publishing, a second Claude pass checks every line against the paper and sampled frames are reviewed for errors; if any check fails, nothing is posted."
   result: "The channel updates daily. The system also replies to comments, reads channel analytics, and adjusts its topic selection and strategy every week based on performance."
   links:
+  - name: Interactive simulations
+    url: "/behavior-decoded/"
   - name: YouTube
     url: "https://www.youtube.com/@Human-_-Behavior-_-Decode"
   - name: Instagram

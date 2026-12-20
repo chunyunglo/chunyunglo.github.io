@@ -3,7 +3,8 @@ title: "Monash 課程心得：ATS2267/ATS3327 True Happiness、ATS2292 AI 倫理
 date: 2026-07-02T10:00:00+08:00
 tags: ["交換學生", "澳洲交換", "澳洲留學", "Monash", "墨爾本", "研究"]
 series: monash-2026
-description: "澳洲 Monash University 交換的上課方式與評分、修過的三門課心得（ATS1254 Culture, Power and Difference、ATS2267/ATS3327 True Happiness、ATS2292 The Ethics of AI），以及在墨爾本大學 Complex Human Data Hub 的研究實習經驗。"
+metaTitle: "ATS2292、ATS2267、ATS3327 修課心得與評分：Monash 交換"
+description: "Monash 交換修課心得：ATS2292 The Ethics of AI、ATS2267/ATS3327 True Happiness 與 ATS1254 的上課內容、作業與評分方式，以及澳洲七分制成績怎麼看。"
 coverAlt: "Monash Learning & Teaching Building 的教室"
 slug: monash-exchange-2
 lang: zh

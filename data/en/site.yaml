@@ -4,5 +4,6 @@ openGraph:
   title: "Chun-Yung Yong Lo | Portfolio"
   type: website
   description: "Portfolio of Chun-Yung Yong Lo: data analysis, AI workflow automation, and psychology research."
-  image: images/author/avatar.jpg
+  image: images/site/og-home-en.jpg
   url: https://chunyunglo.github.io/
+knowsAbout: ["Psychology", "Quantitative research", "Interpersonal interaction and conversation", "Computational modeling", "Software development", "AI workflow automation"]

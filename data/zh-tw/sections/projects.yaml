@@ -92,6 +92,8 @@ projects:
   approach: "每天自動從 arXiv 與期刊挑選一篇以計算方法研究人類行為的新論文，由 Claude 閱讀全文並撰寫中英文腳本，再自動配音、生成畫面並輸出直式短影音，發布到 YouTube Shorts、Instagram Reels 與 Threads。上片前由另一個 Claude 逐句對照論文查核內容，並抽取畫面檢查字幕與數字，任何一關未通過就不發布。"
   result: "頻道每日自動更新；系統也會自動回覆留言、讀取後台數據，並每週依成效調整選題與經營策略。"
   links:
+  - name: 互動模擬
+    url: "/behavior-decoded/"
   - name: YouTube
     url: "https://www.youtube.com/@Human-_-Behavior-_-Decode"
   - name: Instagram
