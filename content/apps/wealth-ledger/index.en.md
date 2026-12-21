@@ -19,4 +19,20 @@ downloadUrl: https://github.com/chunyunglo/chunyunglo.github.io/releases/downloa
 file: WealthLedger-1.0.0-arm64.dmg
 sha256: c976075fd78f8dadd58fb2c8810362d44ac01218b391cf9929f9dedcc4ea9dcd
 anchor: wealth-ledger
+competition:
+  need: Taiwanese and US stocks, ETFs, foreign currencies and time deposits are often scattered across brokers, banks and spreadsheets. It is hard to see the whole asset allocation, upcoming dividend cash flow and monthly spending in one place, and prices and exchange rates must be updated by hand.
+  alternatives:
+  - name: Brokerage holdings pages
+    strength: Holdings, profit and loss and trade records are accurate and synced with the account.
+    gap: They show only the positions held at that broker, so consolidating across brokers and markets is left to the user.
+  - name: General expense-tracking apps
+    strength: Mature ledger and budgeting features that are simple to use.
+    gap: They usually do not link share counts, cost basis and dividends to holdings.
+  - name: International portfolio trackers (for example, Sharesight, Portfolio Performance)
+    strength: Thorough return and dividend calculations.
+    gap: Built mainly around international markets and tax reporting; Taiwan stock codes and New Taiwan dollar bookkeeping usually need extra setup.
+  - name: Excel or Google Sheets
+    strength: The most flexible, with every formula under the user's control.
+    gap: Prices and exchange rates must be updated manually and go stale, and a dividend calendar is hard to maintain.
+  edge: Wealth Ledger keeps holdings, a dividend calendar and everyday spending in one app. It updates Taiwanese and US prices and exchange rates automatically, and is designed around New Taiwan dollar totals and the way Taiwanese investors watch the market. All data stays on the user's Mac.
 ---

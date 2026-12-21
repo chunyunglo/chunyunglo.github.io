@@ -19,4 +19,17 @@ downloadUrl: https://github.com/chunyunglo/chunyunglo.github.io/releases/downloa
 file: Labmap-0.2-arm64.dmg
 sha256: 60c6a11fb3cf16707ac05fae227ec58e5a262a5897370892ba89cc8dd53f81f8
 anchor: labmap
+competition:
+  need: When applying to graduate school, looking for an advisor or seeking an exchange, students usually know only one or two professors, and it is hard to see how to reach a target lab through people they already know. Most existing tools answer "where is this person or paper?" but not "which chain of introductions leads from someone I know?"
+  alternatives:
+  - name: Google Scholar, Semantic Scholar, OpenAlex
+    strength: Complete paper and author records, with convenient search and citation analysis.
+    gap: Joint publications can be found, but mentorship, co-authorship and institutions are not combined into comparable introduction routes.
+  - name: ResearchRabbit, Connected Papers
+    strength: Visual networks of related literature that suit exploring a field.
+    gap: The focus is finding papers, not planning the path of contact between people.
+  - name: Academic Family Tree (formerly Neurotree)
+    strength: A volunteer-maintained mentorship database that shows a researcher's academic lineage.
+    gap: Built around single-person lineage lookups; it cannot assess the strength of a whole route.
+  edge: Labmap places mentorship, co-authorship and institutional data on one map. Starting from a professor you know, it plans routes toward a target topic, institution or region, rates each route by its weakest link, and shows the evidence behind every connection.
 ---

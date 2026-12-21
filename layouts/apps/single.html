@@ -51,6 +51,17 @@
     </div>
   </article>
 
+  {{- with $p.competition }}
+  <section class="apps-compete card" aria-labelledby="compete">
+    <h2 id="compete">{{ $l.competitionTitle }}</h2>
+    <h3>{{ $l.needTitle }}</h3>
+    <p>{{ .need }}</p>
+    <h3>{{ $l.alternativesTitle }}</h3>
+    <ul class="compete-list">{{ range .alternatives }}<li><strong>{{ .name }}</strong><br>{{ .strength }} <span class="compete-gap">{{ $l.gapLabel }}{{ .gap }}</span></li>{{ end }}</ul>
+    <h3>{{ $l.edgeTitle }}</h3>
+    <p>{{ .edge }}</p>
+  </section>
+  {{- end }}
   {{- if eq $p.status "available" }}
   <section class="apps-install card" aria-labelledby="install">
     <h2 id="install">{{ $l.installTitle }}</h2>

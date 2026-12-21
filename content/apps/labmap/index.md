@@ -19,4 +19,17 @@ downloadUrl: https://github.com/chunyunglo/chunyunglo.github.io/releases/downloa
 file: Labmap-0.2-arm64.dmg
 sha256: 60c6a11fb3cf16707ac05fae227ec58e5a262a5897370892ba89cc8dd53f81f8
 anchor: labmap
+competition:
+  need: 申請研究所、尋找指導教授或交換機會時，學生通常只認識一兩位教授，很難判斷如何透過人脈接觸到目標實驗室。既有工具大多回答「某個人或某篇論文在哪裡」，卻沒有回答「從我認識的人出發，可以走哪一條引薦路線」。
+  alternatives:
+  - name: Google Scholar、Semantic Scholar、OpenAlex
+    strength: 論文與作者資料完整，查詢與引用分析都很方便。
+    gap: 能查到合著紀錄，但不會把師承、合著與機構串成可比較的引薦路線。
+  - name: ResearchRabbit、Connected Papers
+    strength: 以視覺化網絡呈現相關文獻，適合探索研究領域。
+    gap: 核心是找文獻，而不是規劃人與人之間的接觸路徑。
+  - name: Academic Family Tree（前身為 Neurotree）
+    strength: 由志工維護的師承資料庫，能查看一位研究者的指導脈絡。
+    gap: 以單一人物的師承查詢為主，無法評估整條路線的強度。
+  edge: Labmap 把師承、合著與機構資料放在同一張圖上，從一位教授出發規劃通往目標主題或機構的路線，並以路線中最弱的一段評估整條路線，每一段連結都附上可查核的依據。
 ---

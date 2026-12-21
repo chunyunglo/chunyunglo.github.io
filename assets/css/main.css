@@ -836,6 +836,12 @@ html[lang="en"] .hero h1 { font-size: clamp(2.4rem, 4.8vw, 3.9rem); }
 .apps-install { margin-top: 1.5rem; padding: clamp(1.25rem, 3vw, 2.25rem); }
 .apps-install h2 { margin-top: 0; font-size: 1.35rem; }
 .apps-install h3 { font-size: 1rem; margin: 1.5rem 0 .5rem; }
+.apps-compete { margin-top: 1.5rem; padding: clamp(1.25rem, 3vw, 2.25rem); }
+.apps-compete h2 { margin-top: 0; font-size: 1.35rem; }
+.apps-compete h3 { font-size: 1rem; margin: 1.5rem 0 .5rem; }
+.compete-list { padding-left: 1.2rem; }
+.compete-list li { margin-bottom: 1rem; }
+.compete-gap { opacity: .8; }
 .apps-install ol { color: var(--ink-2); line-height: 1.85; padding-left: 1.3rem; }
 .apps-install p { color: var(--ink-2); line-height: 1.8; }
 .apps-install pre { background: var(--surface-2); border-radius: 10px; padding: .85rem 1rem; overflow-x: auto; font-size: .85rem; margin: 0; }

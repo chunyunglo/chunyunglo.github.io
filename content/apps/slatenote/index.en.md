@@ -18,4 +18,17 @@ links:
 - name: Website and waitlist
   url: https://slatenote.pages.dev/en/waitlist
 anchor: slatenote
+competition:
+  need: Notes in science and psychology often mix text, handwritten derivations, figures and formulas. Most apps lean toward either handwriting or typing, so the two interfere with each other, and notes are often locked inside one app that is hard to migrate away from.
+  alternatives:
+  - name: GoodNotes, Notability
+    strength: Mature Apple Pencil handwriting and PDF annotation, with flashcards and audio recording.
+    gap: Documents mostly live in the app's own format, so export and long-term portability are limited.
+  - name: Obsidian, Notion
+    strength: Markdown or database-centred, with strong linking and knowledge management.
+    gap: Handwriting and Apple Pencil are not the core experience, so handwritten derivations feel weaker.
+  - name: Anki and other spaced-repetition tools
+    strength: Mature spacing algorithms suited to long-term memory.
+    gap: Cards must be made separately; review material is not generated directly from notes.
+  edge: Slatenote lets typed text and handwriting be edited separately within one document, so deleting text never erases handwriting. Notes are saved as ordinary Markdown files in the user's own iCloud, so they remain readable with other tools.
 ---

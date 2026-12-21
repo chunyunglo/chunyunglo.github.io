@@ -17,6 +17,11 @@ labels:
   links: 相關連結
   installTitle: 安裝方式
   verifyTitle: 核對檔案
+  competitionTitle: 競品分析
+  needTitle: 要補足的需求
+  alternativesTitle: 既有做法與替代方案
+  gapLabel: 缺口：
+  edgeTitle: 本 App 的做法
 install:
 - 按下「下載」取得 .dmg 安裝檔。
 - 打開下載的 .dmg，將 App 圖示拖進「應用程式」資料夾。

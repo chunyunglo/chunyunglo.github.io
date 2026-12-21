@@ -16,4 +16,17 @@ note: LEGO、MINDSTORMS 與 EV3 是 LEGO 集團的商標。Botlingo 並非 LEGO 
 requires: Apple 晶片 Mac、8 GB 以上記憶體、macOS 14 以上；LEGO MINDSTORMS EV3（原廠韌體）
 version: 1.0.0
 anchor: botlingo
+competition:
+  need: 孩子學程式時，常在語法與拖拉積木的操作上卡住，而且很難把自己的想法變成指令。機器人課也常需要老師先教完指令格式，孩子才能開始動手。
+  alternatives:
+  - name: LEGO SPIKE App
+    strength: 由積木過渡到 Python，與原廠教具搭配完整，適合課堂使用。
+    gap: 學習的起點仍是積木與語法，孩子需要先熟悉操作方式。
+  - name: Scratch、Code.org
+    strength: 圖形化程式的經典入口，學習資源豐富。
+    gap: 主要在螢幕上練習，不直接控制實體機器人。
+  - name: EV3 原廠積木程式工具
+    strength: 能直接控制 EV3，操作穩定。
+    gap: 需要先理解指令結構與參數，口語想法無法直接轉換。
+  edge: Botlingo 讓孩子先用口語描述想法，例如「往前走 2 秒然後右轉 1 秒」，再一步步拆解成積木與 Python，並直接驅動 EV3。AI 模型在 Mac 上本機執行，不需要帳號，也不收集資料。
 ---

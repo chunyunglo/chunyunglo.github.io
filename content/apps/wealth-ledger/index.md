@@ -19,4 +19,20 @@ downloadUrl: https://github.com/chunyunglo/chunyunglo.github.io/releases/downloa
 file: WealthLedger-1.0.0-arm64.dmg
 sha256: c976075fd78f8dadd58fb2c8810362d44ac01218b391cf9929f9dedcc4ea9dcd
 anchor: wealth-ledger
+competition:
+  need: 台股、美股、ETF、外幣與定存常分散在不同券商、銀行與試算表中。個人很難在同一個地方看到整體資產配置、未來的配息現金流與每月收支，而且報價與匯率需要反覆手動更新。
+  alternatives:
+  - name: 券商 App 的庫存頁
+    strength: 持股、損益與交易紀錄準確，且與帳戶直接同步。
+    gap: 只顯示自己開戶的部位，跨券商與跨市場的整合要自己完成。
+  - name: 一般記帳 App
+    strength: 收支紀錄與預算功能成熟，操作簡單。
+    gap: 通常不處理股數、成本、配息與持股的連動。
+  - name: 國際投資組合追蹤服務（例如 Sharesight、Portfolio Performance）
+    strength: 報酬率與配息計算完整，功能深入。
+    gap: 以國際市場與報稅流程為主，台股代號與新臺幣記帳習慣通常需要額外設定。
+  - name: Excel 或 Google 試算表
+    strength: 彈性最高，所有公式都由自己掌握。
+    gap: 報價與匯率需要手動更新，容易過時，也難以形成配息行事曆。
+  edge: 資產帳本把持股、配息行事曆與日常記帳放在同一個 App 中，自動更新台股、美股與匯率，並針對新臺幣換算與台股的看盤習慣設計。所有資料只存在使用者的 Mac 上。
 ---

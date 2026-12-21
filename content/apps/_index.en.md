@@ -17,6 +17,11 @@ labels:
   links: Links
   installTitle: How to install
   verifyTitle: Verify the download
+  competitionTitle: Competitive analysis
+  needTitle: The need it addresses
+  alternativesTitle: Existing options
+  gapLabel: "Gap: "
+  edgeTitle: How this app is different
 install:
 - Click Download to get the .dmg installer.
 - Open the .dmg and drag the app icon into the Applications folder.
