@@ -29,7 +29,7 @@
 
       <aside class="app-get">
         {{- if eq $p.status "available" }}
-        <a class="btn btn-primary app-download" href="{{ $p.downloadUrl }}" download>
+        <a class="btn btn-primary app-download" href="{{ $p.downloadUrl }}" data-app="{{ $p.file }}" download>
           <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg>
           {{ $l.download }} .dmg
         </a>

@@ -510,3 +510,14 @@ if (!reduceMotion) {
     list.addEventListener('pointercancel', end)
   }
 }
+
+// Record app download clicks as GA4 events (gtag exists only on production builds).
+document.addEventListener('click', function (e) {
+  var a = e.target && e.target.closest ? e.target.closest('a.app-download') : null;
+  if (a && typeof window.gtag === 'function') {
+    window.gtag('event', 'app_download', {
+      app_file: a.getAttribute('data-app') || '',
+      link_url: a.href
+    });
+  }
+});
