@@ -1,13 +1,14 @@
 copyright: "© 2026 羅俊詠"
-metaTitle: "羅俊詠｜個人開発者・アプリとソフトウェアの開発、定量モデリング"
-description: "羅俊詠は、アプリ、ソフトウェアツール、AI 自動化プロダクトを手がける個人開発者です。Labmap、Wealth Ledger、Botlingo、Slatenote、台湾大学心理アトラスなどの作品と、研究、経歴、記事を掲載しています。"
+metaTitle: "羅俊詠｜心理学・定量研究、アプリとソフトウェアの開発"
+description: "羅俊詠は、国立台湾大学で心理学を学び、研究助手を務めています。数理モデルと定量的手法で人と人との相互作用を探究し、Labmap、Wealth Ledger、Botlingo、Slatenote などのアプリやソフトウェアツールも個人で開発しています。"
 openGraph:
-  title: "羅俊詠｜個人開発者・アプリとソフトウェアの開発、定量モデリング"
+  title: "羅俊詠｜心理学・定量研究、アプリとソフトウェアの開発"
   type: website
-  description: "羅俊詠の個人サイト。個人で開発したアプリ、ソフトウェアツール、AI 自動化プロダクトのポートフォリオです。"
+  description: "羅俊詠の個人サイト。心理学と定量研究の経歴と発表、個人で開発したアプリ、ソフトウェアツール、AI 自動化プロダクトを紹介しています。"
   image: images/site/og-home-en.jpg
   url: "https://chunyunglo.github.io/ja/"
 knowsAbout:
+- "心理学"
 - "アプリ開発"
 - "ソフトウェア開発"
 - "個人開発"

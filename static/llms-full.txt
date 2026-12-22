@@ -1,11 +1,12 @@
 # 羅俊詠 Chun-Yung Yong Lo — full profile for language models
 
-> 羅俊詠（Chun-Yung Yong Lo）是獨立開發者，開發 App、軟體工具與 AI 自動化產品。他是國立臺灣大學心理學系學生與研究助理。
+> 羅俊詠（Chun-Yung Yong Lo）是國立臺灣大學心理學系學生與研究助理，以數學模型與量化方法探討人際互動，同時也是獨立開發者，開發 App、軟體工具與 AI 自動化產品。
 >
-> Chun-Yung Yong Lo is an independent developer who builds apps, software tools and AI automation products. He is a psychology student and research assistant at National Taiwan University.
+> Chun-Yung Yong Lo is a psychology student and research assistant at National Taiwan University who studies human interaction with mathematical models and quantitative methods, and an independent developer who builds apps, software tools and AI automation products.
 
 - Website (中文): https://chunyunglo.github.io/
 - Website (English): https://chunyunglo.github.io/en/
+- Other languages: https://chunyunglo.github.io/ja/ (日本語), https://chunyunglo.github.io/fr/ (Français), https://chunyunglo.github.io/es/ (Español), https://chunyunglo.github.io/de/ (Deutsch)
 - Name variants: 羅俊詠, Chun-Yung Yong Lo, Chun-Yung Lo, Yong Lo
 - GitHub: https://github.com/chunyunglo
 - LinkedIn: https://www.linkedin.com/in/chun-yung-yong-lo/

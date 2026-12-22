@@ -1,13 +1,14 @@
 copyright: "© 2026 Chun-Yung Yong Lo"
-metaTitle: "Chun-Yung Yong Lo | Unabhängige App- und Softwareentwicklung"
-description: "Chun-Yung Yong Lo entwickelt eigenständig Apps, Softwarewerkzeuge und KI-Automatisierungen, darunter Labmap, Wealth Ledger, Botlingo und Slatenote. Werdegang, Forschung, Projekte und Artikel."
+metaTitle: "Chun-Yung Yong Lo | Psychologie, quantitative Forschung und App-Entwicklung"
+description: "Chun-Yung Yong Lo studiert Psychologie an der Nationaluniversität Taiwan, erforscht menschliche Interaktion mit quantitativen Methoden und entwickelt eigenständig Apps wie Labmap, Wealth Ledger, Botlingo und Slatenote."
 openGraph:
-  title: "Chun-Yung Yong Lo | Unabhängige App- und Softwareentwicklung"
+  title: "Chun-Yung Yong Lo | Psychologie, quantitative Forschung und App-Entwicklung"
   type: website
-  description: "Portfolio von Chun-Yung Yong Lo: eigenständig entwickelte Apps, Softwarewerkzeuge und KI-Automatisierungen."
+  description: "Persönliche Website von Chun-Yung Yong Lo: Psychologie und quantitative Forschung sowie eigenständig entwickelte Apps, Softwarewerkzeuge und KI-Automatisierungen."
   image: images/site/og-home-en.jpg
   url: "https://chunyunglo.github.io/de/"
 knowsAbout:
+- "Psychologie"
 - App-Entwicklung
 - Softwareentwicklung
 - "Unabhängige Entwicklung"
