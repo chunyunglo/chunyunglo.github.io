@@ -1,12 +1,12 @@
 ---
-title: "Rental Property Calculator: Cash Flow & Section 8"
+title: "出租物業計算機：現金流與 Section 8（Rental Property Calculator）"
 date: 2026-11-30T06:00:20.731Z
-description: "Analyze a rental property deal in seconds. Get monthly cash flow, cap rate, cash-on-cash return, DSCR and a PASS / NEAR-MISS / FAIL verdict against your own criteria, with market rent vs Section 8 FMR scenarios."
+description: "幾秒內分析一筆出租物業交易。取得每月現金流、資本化率、現金報酬率與 DSCR，並依你自己的標準給出通過、接近門檻或未通過的判定，同時比較市場租金與 Section 8 公平市場租金（FMR）情境。"
 slug: "rental-property-deal-analyzer"
 keywords: ["rental","property","deal","analyzer"]
 ---
 
-Analyze a rental property deal in seconds. Get monthly cash flow, cap rate, cash-on-cash return, DSCR and a PASS / NEAR-MISS / FAIL verdict against your own criteria, with market rent vs Section 8 FMR scenarios.
+幾秒內分析一筆出租物業交易。取得每月現金流、資本化率、現金報酬率與 DSCR，並依你自己的標準給出通過、接近門檻或未通過的判定，同時比較市場租金與 Section 8 公平市場租金（FMR）情境。
 
 [在 Apify 上使用](https://apify.com/chun_yung_lo/rental-property-deal-analyzer) · [GitHub 原始碼](https://github.com/chunyunglo/rental-property-deal-analyzer)
 
@@ -16,7 +16,7 @@ US$0.01 每次 deal analyzed. 透過你的 Apify 帳號按次計費，新帳號�
 
 ## 範例
 
-輸入:
+輸入：
 
 ```json
 {
@@ -34,7 +34,7 @@ US$0.01 每次 deal analyzed. 透過你的 Apify 帳號按次計費，新帳號�
 }
 ```
 
-輸出:
+輸出：
 
 ```json
 {

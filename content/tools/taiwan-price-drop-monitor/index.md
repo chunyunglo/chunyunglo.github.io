@@ -1,12 +1,12 @@
 ---
-title: "PChome Price Tracker: Taiwan Price Drop Alerts"
+title: "PChome 降價追蹤：台灣降價提醒（PChome Price Tracker）"
 date: 2026-11-30T07:09:14.611Z
-description: "Watch PChome 24h products for price drops, restocks and target prices, and get new listings for keywords. Schedule it and send the changed rows to email, Slack or a webhook. Built for people and AI agents (MCP)."
+description: "追蹤 PChome 24h 商品的降價、回補貨與目標價，並取得關鍵字的新上架商品。可排程執行，把變動的資料列寄到電子郵件、Slack 或 webhook。為人與 AI 代理（MCP）設計。"
 slug: "taiwan-price-drop-monitor"
 keywords: ["taiwan","price","drop","monitor"]
 ---
 
-Watch PChome 24h products for price drops, restocks and target prices, and get new listings for keywords. Schedule it and send the changed rows to email, Slack or a webhook. Built for people and AI agents (MCP).
+追蹤 PChome 24h 商品的降價、回補貨與目標價，並取得關鍵字的新上架商品。可排程執行，把變動的資料列寄到電子郵件、Slack 或 webhook。為人與 AI 代理（MCP）設計。
 
 [在 Apify 上使用](https://apify.com/chun_yung_lo/taiwan-price-drop-monitor)
 

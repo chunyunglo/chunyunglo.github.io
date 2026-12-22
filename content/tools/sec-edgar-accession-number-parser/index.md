@@ -1,12 +1,12 @@
 ---
-title: "SEC EDGAR Accession Number Parser & Link Builder"
+title: "SEC EDGAR 申報編號解析與連結產生器（SEC EDGAR Accession Number Parser）"
 date: 2026-12-12T01:26:08.243Z
-description: "Parse SEC EDGAR accession numbers or filing URLs into filer ID, year and sequence, and build the EDGAR filing index, folder and data.sec.gov API links. Offline, no API key."
+description: "把 SEC EDGAR 申報編號或申報網址解析為申報人 ID、年份與序號，並產生 EDGAR 申報索引、資料夾與 data.sec.gov API 連結。離線運作，不需要 API 金鑰。"
 slug: "sec-edgar-accession-number-parser"
 keywords: ["sec","edgar","accession","number"]
 ---
 
-Parse SEC EDGAR accession numbers or filing URLs into filer ID, year and sequence, and build the EDGAR filing index, folder and data.sec.gov API links. Offline, no API key.
+把 SEC EDGAR 申報編號或申報網址解析為申報人 ID、年份與序號，並產生 EDGAR 申報索引、資料夾與 data.sec.gov API 連結。離線運作，不需要 API 金鑰。
 
 [在 Apify 上使用](https://apify.com/chun_yung_lo/sec-edgar-accession-number-parser) · [GitHub 原始碼](https://github.com/chunyunglo/sec-edgar-accession-number-parser)
 
@@ -16,7 +16,7 @@ US$0.002 每次 parse call (up to 500 items). 透過你的 Apify 帳號按次計
 
 ## 範例
 
-輸入:
+輸入：
 
 ```json
 {
@@ -27,7 +27,7 @@ US$0.002 每次 parse call (up to 500 items). 透過你的 Apify 帳號按次計
 }
 ```
 
-輸出:
+輸出：
 
 ```json
 {

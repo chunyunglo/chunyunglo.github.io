@@ -1,12 +1,12 @@
 ---
-title: "DNS Lookup & Domain Risk Checker (MX, SPF, DMARC)"
+title: "DNS 查詢與網域風險檢查（DNS Lookup & Domain Risk Checker）"
 date: 2026-12-03T01:28:14.016Z
-description: "Resolve A, AAAA, MX, NS, TXT, SPF, DMARC and CAA records for up to 25 domains and get a transparent 0-100 risk score with named reasons. Built for AI agents and automation."
+description: "一次解析最多 25 個網域的 A、AAAA、MX、NS、TXT、SPF、DMARC 與 CAA 紀錄，並給出 0 到 100 分的風險評分，附上具體原因。為 AI 代理與自動化流程設計。"
 slug: "domain-dns-trust-checker"
 keywords: ["domain","dns","trust","checker"]
 ---
 
-Resolve A, AAAA, MX, NS, TXT, SPF, DMARC and CAA records for up to 25 domains and get a transparent 0-100 risk score with named reasons. Built for AI agents and automation.
+一次解析最多 25 個網域的 A、AAAA、MX、NS、TXT、SPF、DMARC 與 CAA 紀錄，並給出 0 到 100 分的風險評分，附上具體原因。為 AI 代理與自動化流程設計。
 
 [在 Apify 上使用](https://apify.com/chun_yung_lo/domain-dns-trust-checker) · [GitHub 原始碼](https://github.com/chunyunglo/domain-dns-trust-checker)
 
@@ -16,7 +16,7 @@ Resolve A, AAAA, MX, NS, TXT, SPF, DMARC and CAA records for up to 25 domains an
 
 ## 範例
 
-輸入:
+輸入：
 
 ```json
 {
@@ -27,7 +27,7 @@ Resolve A, AAAA, MX, NS, TXT, SPF, DMARC and CAA records for up to 25 domains an
 }
 ```
 
-輸出:
+輸出：
 
 ```json
 {

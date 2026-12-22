@@ -1,12 +1,12 @@
 ---
-title: "Website SEO Audit & Accessibility Checker"
+title: "網站 SEO 與無障礙檢查（Website SEO Audit & Accessibility Checker）"
 date: 2026-12-11T01:32:11.298Z
-description: "Audit one web page (URL or pasted HTML) for SEO, accessibility, performance and security issues and get a prioritized list of fixes with a 0-100 page score."
+description: "檢查單一網頁（網址或貼上的 HTML）的 SEO、無障礙、效能與安全性問題，取得依優先順序排列的修正清單，以及 0 到 100 分的頁面評分。"
 slug: "website-seo-audit-accessibility-checker"
 keywords: ["website","seo","audit","accessibility"]
 ---
 
-Audit one web page (URL or pasted HTML) for SEO, accessibility, performance and security issues and get a prioritized list of fixes with a 0-100 page score.
+檢查單一網頁（網址或貼上的 HTML）的 SEO、無障礙、效能與安全性問題，取得依優先順序排列的修正清單，以及 0 到 100 分的頁面評分。
 
 [在 Apify 上使用](https://apify.com/chun_yung_lo/website-seo-audit-accessibility-checker) · [GitHub 原始碼](https://github.com/chunyunglo/website-seo-audit-accessibility-checker)
 
@@ -16,7 +16,7 @@ US$0.01 每次 page audited. 透過你的 Apify 帳號按次計費，新帳號�
 
 ## 範例
 
-輸入:
+輸入：
 
 ```json
 {
@@ -24,7 +24,7 @@ US$0.01 每次 page audited. 透過你的 Apify 帳號按次計費，新帳號�
 }
 ```
 
-輸出:
+輸出：
 
 ```json
 {

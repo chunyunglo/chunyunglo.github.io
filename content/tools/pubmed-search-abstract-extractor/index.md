@@ -1,12 +1,12 @@
 ---
-title: "PubMed Scraper: Search Articles & Abstracts"
+title: "PubMed 爬蟲：搜尋文獻與摘要（PubMed Scraper）"
 date: 2026-12-09T01:29:09.465Z
-description: "Search PubMed or look up PMIDs and get clean rows with title, abstract, authors, journal, DOI, MeSH terms and related articles. Uses the official free NCBI E-utilities API."
+description: "搜尋 PubMed 或查詢 PMID，取得乾淨的資料列，包含標題、摘要、作者、期刊、DOI、MeSH 主題詞與相關文獻。使用官方免費的 NCBI E-utilities API。"
 slug: "pubmed-search-abstract-extractor"
 keywords: ["pubmed","search","abstract","extractor"]
 ---
 
-Search PubMed or look up PMIDs and get clean rows with title, abstract, authors, journal, DOI, MeSH terms and related articles. Uses the official free NCBI E-utilities API.
+搜尋 PubMed 或查詢 PMID，取得乾淨的資料列，包含標題、摘要、作者、期刊、DOI、MeSH 主題詞與相關文獻。使用官方免費的 NCBI E-utilities API。
 
 [在 Apify 上使用](https://apify.com/chun_yung_lo/pubmed-search-abstract-extractor) · [GitHub 原始碼](https://github.com/chunyunglo/pubmed-search-abstract-extractor)
 
@@ -16,7 +16,7 @@ US$0.02 每次 pubmed search or lookup (up to 200 articles). 透過你的 Apify 
 
 ## 範例
 
-輸入:
+輸入：
 
 ```json
 {
@@ -24,7 +24,7 @@ US$0.02 每次 pubmed search or lookup (up to 200 articles). 透過你的 Apify 
 }
 ```
 
-輸出:
+輸出：
 
 ```json
 {

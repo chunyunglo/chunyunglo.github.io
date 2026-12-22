@@ -1,12 +1,12 @@
 ---
-title: "Telegram Channel Scraper - Public Posts, Views & Links"
+title: "Telegram 頻道爬蟲：公開貼文、觀看數與連結（Telegram Channel Scraper）"
 date: 2026-12-15T01:33:54.002Z
-description: "Telegram channel scraper that exports public posts, view counts, links and channel info (title, bio, subscribers) from t.me public previews. No login needed."
+description: "匯出 Telegram 頻道的公開貼文、觀看數、連結與頻道資訊（名稱、簡介、訂閱數），資料來自 t.me 公開預覽。不需要登入。"
 slug: "telegram-channel-scraper"
 keywords: ["telegram","channel","scraper"]
 ---
 
-Telegram channel scraper that exports public posts, view counts, links and channel info (title, bio, subscribers) from t.me public previews. No login needed.
+匯出 Telegram 頻道的公開貼文、觀看數、連結與頻道資訊（名稱、簡介、訂閱數），資料來自 t.me 公開預覽。不需要登入。
 
 [在 Apify 上使用](https://apify.com/chun_yung_lo/telegram-channel-scraper) · [GitHub 原始碼](https://github.com/chunyunglo/telegram-channel-scraper)
 
@@ -16,7 +16,7 @@ Telegram channel scraper that exports public posts, view counts, links and chann
 
 ## 範例
 
-輸入:
+輸入：
 
 ```json
 {
@@ -26,7 +26,7 @@ Telegram channel scraper that exports public posts, view counts, links and chann
 }
 ```
 
-輸出:
+輸出：
 
 ```json
 {

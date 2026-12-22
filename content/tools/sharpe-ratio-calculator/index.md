@@ -1,12 +1,12 @@
 ---
-title: "Sharpe Ratio Calculator (Drawdown, Sortino, Kelly)"
+title: "夏普比率計算機（回撤、索提諾、凱利）（Sharpe Ratio Calculator）"
 date: 2026-12-11T01:26:44.676Z
-description: "Sharpe ratio calculator and max drawdown calculator. Paste periodic returns or prices and get Sharpe, Sortino, Calmar, CAGR, volatility, max drawdown, win rate and Kelly criterion in one call."
+description: "夏普比率與最大回撤計算機。貼上定期報酬或價格，一次取得夏普比率、索提諾比率、卡瑪比率、年化報酬（CAGR）、波動度、最大回撤、勝率與凱利準則。"
 slug: "sharpe-ratio-calculator"
 keywords: ["sharpe","ratio","calculator"]
 ---
 
-Sharpe ratio calculator and max drawdown calculator. Paste periodic returns or prices and get Sharpe, Sortino, Calmar, CAGR, volatility, max drawdown, win rate and Kelly criterion in one call.
+夏普比率與最大回撤計算機。貼上定期報酬或價格，一次取得夏普比率、索提諾比率、卡瑪比率、年化報酬（CAGR）、波動度、最大回撤、勝率與凱利準則。
 
 [在 Apify 上使用](https://apify.com/chun_yung_lo/sharpe-ratio-calculator) · [GitHub 原始碼](https://github.com/chunyunglo/sharpe-ratio-calculator)
 
@@ -16,7 +16,7 @@ US$0.002 每次 metrics calculated. 透過你的 Apify 帳號按次計費，新�
 
 ## 範例
 
-輸入:
+輸入：
 
 ```json
 {
@@ -30,7 +30,7 @@ US$0.002 每次 metrics calculated. 透過你的 Apify 帳號按次計費，新�
 }
 ```
 
-輸出:
+輸出：
 
 ```json
 {
