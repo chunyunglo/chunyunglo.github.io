@@ -20,7 +20,7 @@ Overview: https://chunyunglo.github.io/apps/ (English: https://chunyunglo.github
 
 ### Labmap
 - Page: https://chunyunglo.github.io/apps/labmap/ (English: https://chunyunglo.github.io/en/apps/labmap/)
-- Status: released (version 0.2). Download: https://github.com/chunyunglo/chunyunglo.github.io/releases/download/labmap-v0.2/Labmap-0.2-arm64.dmg
+- Status: released (version 0.3). Download: https://github.com/chunyunglo/chunyunglo.github.io/releases/download/labmap-v0.3/Labmap-0.3-arm64.dmg
 - What it does: helps students applying to graduate school or looking for an advisor or exchange opportunity plan a chain of introductions, starting from a professor they already know and leading to a target research topic, institution or region. It combines co-authorship records from OpenAlex with mentorship data from the Academic Family Tree, and every link comes with evidence that can be checked.
 - Features: route planning with a route strength based on its weakest link; evidence for each link (shared papers, latest collaboration year, supervision, shared institution); a researcher map of mentors, co-authors and affiliations; filters for finding advisors by h-index, years since appointment and recent papers.
 - Requirements: Apple silicon Mac, macOS 13 or later, internet connection for queries.

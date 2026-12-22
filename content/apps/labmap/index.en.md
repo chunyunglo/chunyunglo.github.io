@@ -12,12 +12,12 @@ features:
 - "**Finding an advisor**: filter by h-index, years at the current institution and recent output to find new faculty who may be recruiting their first students."
 privacy: Results and cached data stay on your Mac. Keyword translation runs on Apple's on-device model or a local Ollama model and is never sent to an outside service.
 note: 'Results are leads, not guarantees: shared names, outdated affiliations and gaps in mentorship data can all affect accuracy. Without an OpenAlex API key, everyone on the same network shares a limited daily query quota; a free key is available at openalex.org.'
-requires: Apple silicon Mac, macOS 13 or later, internet connection for queries
-version: '0.2'
-size: 105 MB
-downloadUrl: https://github.com/chunyunglo/chunyunglo.github.io/releases/download/labmap-v0.2/Labmap-0.2-arm64.dmg
-file: Labmap-0.2-arm64.dmg
-sha256: 60c6a11fb3cf16707ac05fae227ec58e5a262a5897370892ba89cc8dd53f81f8
+requires: "Mac with Apple silicon (M1 or later), macOS 13 or later, internet connection for queries; Intel-based Macs are not supported"
+version: '0.3'
+size: "107 MB"
+downloadUrl: "https://github.com/chunyunglo/chunyunglo.github.io/releases/download/labmap-v0.3/Labmap-0.3-arm64.dmg"
+file: Labmap-0.3-arm64.dmg
+sha256: 60a8d77aa558991bd3bd08a7b955de95d1ab42a30e3dea526741b5fc72e9f273
 anchor: labmap
 competition:
   need: When applying to graduate school, looking for an advisor or seeking an exchange, students usually know only one or two professors, and it is hard to see how to reach a target lab through people they already know. Most existing tools answer "where is this person or paper?" but not "which chain of introductions leads from someone I know?"

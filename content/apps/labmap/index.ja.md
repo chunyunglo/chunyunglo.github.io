@@ -12,12 +12,12 @@ features:
 - "**指導教員探し**：h 指数、着任からの年数、近年の論文数で絞り込み、最初の学生を募集している可能性のある新任教員を探せます。"
 privacy: "検索結果とキャッシュは Mac に保存されます。キーワードの翻訳は Apple のオンデバイスモデルまたはローカルの Ollama で行い、外部のサービスには送信しません。"
 note: "検索結果は手がかりであり、保証ではありません。同姓同名、古い所属情報、師弟関係データの不足が正確さに影響する場合があります。OpenAlex の API キーを設定していない場合は、同じネットワークの利用者全員で1日の検索回数の上限を共有します。無料のキーは openalex.org で取得できます。"
-requires: "Apple シリコン搭載の Mac、macOS 13 以降、検索時はインターネット接続が必要"
-version: '0.2'
-size: "105 MB"
-downloadUrl: "https://github.com/chunyunglo/chunyunglo.github.io/releases/download/labmap-v0.2/Labmap-0.2-arm64.dmg"
-file: Labmap-0.2-arm64.dmg
-sha256: 60c6a11fb3cf16707ac05fae227ec58e5a262a5897370892ba89cc8dd53f81f8
+requires: "Apple シリコン（M1 以降）搭載の Mac、macOS 13 以降、検索時はインターネット接続が必要。Intel プロセッサ搭載の Mac には対応していません"
+version: '0.3'
+size: "107 MB"
+downloadUrl: "https://github.com/chunyunglo/chunyunglo.github.io/releases/download/labmap-v0.3/Labmap-0.3-arm64.dmg"
+file: Labmap-0.3-arm64.dmg
+sha256: 60a8d77aa558991bd3bd08a7b955de95d1ab42a30e3dea526741b5fc72e9f273
 anchor: labmap
 competition:
   need: "大学院への出願、指導教員探し、交換留学の際、学生が直接知っている教員は多くの場合一人か二人で、人のつながりをたどって目標の研究室に接触する方法は見えにくいものです。既存のツールの多くは「この人物や論文はどこにあるか」には答えますが、「知っている人からどの紹介ルートをたどれるか」には答えていません。"

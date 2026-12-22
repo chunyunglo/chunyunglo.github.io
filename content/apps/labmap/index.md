@@ -12,12 +12,12 @@ features:
 - "**尋找指導教授**：可依 h 指數、到職年數與近年論文數篩選，找出可能正在招收第一批學生的新進教師。"
 privacy: 查詢結果與快取都儲存在你的 Mac 上；關鍵字翻譯使用 Apple 裝置端模型或本機的 Ollama 執行，不會傳送到外部服務。
 note: 查詢結果是線索而非保證，同名同姓、過時的機構資料與師承資料的涵蓋範圍都可能影響準確度。未設定 OpenAlex API key 時，同一網路每日共用有限的查詢額度，可至 openalex.org 免費申請。
-requires: Apple 晶片 Mac、macOS 13 以上，查詢時需連接網路
-version: '0.2'
-size: 105 MB
-downloadUrl: https://github.com/chunyunglo/chunyunglo.github.io/releases/download/labmap-v0.2/Labmap-0.2-arm64.dmg
-file: Labmap-0.2-arm64.dmg
-sha256: 60c6a11fb3cf16707ac05fae227ec58e5a262a5897370892ba89cc8dd53f81f8
+requires: "Apple 晶片（M1 及之後）Mac、macOS 13 以上，查詢時需連接網路；不支援 Intel 處理器的 Mac"
+version: '0.3'
+size: "107 MB"
+downloadUrl: "https://github.com/chunyunglo/chunyunglo.github.io/releases/download/labmap-v0.3/Labmap-0.3-arm64.dmg"
+file: Labmap-0.3-arm64.dmg
+sha256: 60a8d77aa558991bd3bd08a7b955de95d1ab42a30e3dea526741b5fc72e9f273
 anchor: labmap
 competition:
   need: 申請研究所、尋找指導教授或交換機會時，學生通常只認識一兩位教授，很難判斷如何透過人脈接觸到目標實驗室。既有工具大多回答「某個人或某篇論文在哪裡」，卻沒有回答「從我認識的人出發，可以走哪一條引薦路線」。

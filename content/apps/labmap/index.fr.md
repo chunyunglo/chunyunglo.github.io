@@ -12,12 +12,12 @@ features:
 - "**Recherche d’une direction de thèse ou de mémoire** : filtrez selon l’indice h, l’ancienneté dans l’institution et les publications récentes pour repérer les nouveaux enseignants susceptibles de recruter leurs premiers étudiants."
 privacy: "Les résultats et les données en cache restent sur votre Mac. La traduction des mots-clés s’appuie sur le modèle intégré d’Apple ou sur un modèle Ollama local, et rien n’est transmis à un service externe."
 note: "Les résultats sont des pistes et non des garanties : les homonymes, les affiliations obsolètes et les lacunes des données de filiation peuvent en affecter l’exactitude. Sans clé d’API OpenAlex, toutes les personnes d’un même réseau partagent un quota quotidien limité de requêtes. Une clé gratuite est disponible sur openalex.org."
-requires: "Mac avec puce Apple, macOS 13 ou ultérieur, connexion internet pour les recherches"
-version: '0.2'
-size: "105 MB"
-downloadUrl: "https://github.com/chunyunglo/chunyunglo.github.io/releases/download/labmap-v0.2/Labmap-0.2-arm64.dmg"
-file: Labmap-0.2-arm64.dmg
-sha256: 60c6a11fb3cf16707ac05fae227ec58e5a262a5897370892ba89cc8dd53f81f8
+requires: "Mac avec puce Apple (M1 ou ultérieur), macOS 13 ou ultérieur, connexion internet pour les recherches ; les Mac à processeur Intel ne sont pas pris en charge"
+version: '0.3'
+size: "107 MB"
+downloadUrl: "https://github.com/chunyunglo/chunyunglo.github.io/releases/download/labmap-v0.3/Labmap-0.3-arm64.dmg"
+file: Labmap-0.3-arm64.dmg
+sha256: 60a8d77aa558991bd3bd08a7b955de95d1ab42a30e3dea526741b5fc72e9f273
 anchor: labmap
 competition:
   need: "Lorsqu’ils préparent une candidature, cherchent une direction de recherche ou un échange, les étudiants ne connaissent souvent qu’un ou deux professeurs et voient mal comment atteindre le laboratoire visé grâce à leurs relations. La plupart des outils répondent à la question « où se trouve cette personne ou cet article ? », mais pas à « quelle suite de mises en relation part de quelqu’un que je connais ? »."

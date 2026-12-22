@@ -12,12 +12,12 @@ features:
 - "**Búsqueda de dirección académica**: filtra por índice h, años en la institución actual y publicaciones recientes para encontrar profesorado nuevo que quizá esté incorporando a sus primeros estudiantes."
 privacy: "Los resultados y los datos en caché se guardan en tu Mac. La traducción de palabras clave se realiza con el modelo de Apple en el dispositivo o con un modelo local de Ollama, y nunca se envía a servicios externos."
 note: "Los resultados son pistas, no garantías: los nombres repetidos, las afiliaciones desactualizadas y las lagunas en los datos de mentoría pueden afectar a la precisión. Sin una clave de API de OpenAlex, todas las personas de una misma red comparten un límite diario de consultas; se puede obtener una clave gratuita en openalex.org."
-requires: "Mac con chip de Apple, macOS 13 o posterior, conexión a internet para las consultas"
-version: '0.2'
-size: "105 MB"
-downloadUrl: "https://github.com/chunyunglo/chunyunglo.github.io/releases/download/labmap-v0.2/Labmap-0.2-arm64.dmg"
-file: Labmap-0.2-arm64.dmg
-sha256: 60c6a11fb3cf16707ac05fae227ec58e5a262a5897370892ba89cc8dd53f81f8
+requires: "Mac con chip de Apple (M1 o posterior), macOS 13 o posterior, conexión a internet para las consultas; no es compatible con Mac con procesador Intel"
+version: '0.3'
+size: "107 MB"
+downloadUrl: "https://github.com/chunyunglo/chunyunglo.github.io/releases/download/labmap-v0.3/Labmap-0.3-arm64.dmg"
+file: Labmap-0.3-arm64.dmg
+sha256: 60a8d77aa558991bd3bd08a7b955de95d1ab42a30e3dea526741b5fc72e9f273
 anchor: labmap
 competition:
   need: "Al solicitar un posgrado, buscar dirección académica o planear un intercambio, los estudiantes suelen conocer solo a una o dos personas del profesorado y les cuesta ver cómo llegar al laboratorio deseado a través de ellas. La mayoría de las herramientas responden a «¿dónde está esta persona o este artículo?», pero no a «¿qué cadena de presentaciones parte de alguien que conozco?»."
