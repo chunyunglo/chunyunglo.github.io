@@ -1,7 +1,13 @@
-{{- /* Language metadata by key; avoids Language fields that differ between Hugo versions. */ -}}
+{{- /* Language metadata by key; avoids Language fields that differ between Hugo versions.
+   label: short tag on cards; name: the language's own name in the language menu;
+   script: which typography rules in main.css apply (cjk or latin). */ -}}
 {{- $m := dict
-  "zh-tw" (dict "code" "zh-Hant-TW" "og" "zh_TW" "label" "中文")
-  "en" (dict "code" "en" "og" "en_US" "label" "EN")
+  "zh-tw" (dict "code" "zh-Hant-TW" "og" "zh_TW" "label" "中文" "name" "繁體中文" "script" "cjk")
+  "en" (dict "code" "en" "og" "en_US" "label" "EN" "name" "English" "script" "latin")
+  "ja" (dict "code" "ja" "og" "ja_JP" "label" "日本語" "name" "日本語" "script" "cjk")
+  "fr" (dict "code" "fr" "og" "fr_FR" "label" "FR" "name" "Français" "script" "latin")
+  "es" (dict "code" "es" "og" "es_ES" "label" "ES" "name" "Español" "script" "latin")
+  "de" (dict "code" "de" "og" "de_DE" "label" "DE" "name" "Deutsch" "script" "latin")
 -}}
-{{- $r := index $m . | default (dict "code" . "og" . "label" .) -}}
+{{- $r := index $m . | default (dict "code" . "og" . "label" . "name" . "script" "latin") -}}
 {{- return $r -}}

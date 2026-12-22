@@ -1,6 +1,7 @@
 {{ define "main" }}
 {{- $pages := .RegularPages -}}
 {{- if eq .Section "blog" }}{{ $pages = partial "blog-pages.html" . }}{{ end -}}
+{{- if and (eq .Section "tools") (not $pages) }}{{ $pages = partial "section-pages.html" (dict "section" "tools") }}{{ end -}}
 <header class="page-band tone-dark">
   <div class="wrap">
     <p class="eyebrow">{{ if eq .Kind "term" }}{{ i18n "taggedWith" }}{{ else }}{{ site.Title }}{{ end }}</p>

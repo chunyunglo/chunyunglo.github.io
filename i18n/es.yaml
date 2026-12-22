@@ -1,0 +1,69 @@
+skip: "Ir al contenido"
+home: Inicio
+blog: "Artículos"
+allPosts: "Todos los artículos"
+allPublications: "Toda la investigación"
+recentPosts: "Artículos recientes"
+readMore: "Leer más"
+minRead: "{{ .Count }} min de lectura"
+toc: Contenido
+tags: Etiquetas
+taggedWith: Etiqueta
+prev: "Artículo anterior"
+next: "Artículo siguiente"
+backToBlog: "Volver a los artículos"
+toggleTheme: "Activar o desactivar el modo oscuro"
+menu: "Menú"
+courses: "Asignaturas principales"
+present: actualidad
+noPosts: "Todavía no hay artículos."
+langNote: "Algunas páginas solo están disponibles en chino o en inglés."
+notFound: "Página no encontrada"
+notFoundText: "Es posible que esta página se haya movido o eliminado."
+backHome: "Volver al inicio"
+cv: CV
+contact: Contacto
+filterAll: Todo
+primaryNav: "Navegación principal"
+code: "Código"
+postNav: "Navegación entre artículos"
+series: "Serie de artículos"
+explore: "Ver mi trayectoria"
+album: Fotos
+albumIntro: "Mis fotografías."
+photos: "{{ .Count }} fotos"
+close: Cerrar
+prevPhoto: "Foto anterior"
+nextPhoto: "Foto siguiente"
+noAlbums: "Todavía no hay álbumes."
+exhibition: "Exposición"
+works: Obras
+viewAlbum: "Ver el álbum"
+nextAlbum: "Álbum siguiente"
+end: Fin
+problem: Contexto
+approach: "Método"
+result: Resultado
+nowTitle: Actualmente
+nowResearch: "Investigación"
+nowProject: "Proyecto reciente"
+nowPub: "Presentación reciente"
+nowStudy: Estudios
+tools: Herramientas
+viewWall: Mural
+viewTable: Mesa
+viewFilm: "Presentación"
+viewModes: "Modo de visualización"
+shuffle: Mezclar
+tableHint: "Arrastra las fotos para moverlas y selecciona una para ampliarla."
+filmHint: "Desliza hacia los lados o usa las flechas del teclado para cambiar de foto."
+zoomHint: "Selecciona la foto para ampliarla."
+streamHint: "Pasa el puntero sobre las fotos para detenerlas y selecciona una para abrir su álbum."
+apps: Apps
+appsLearnMore: "Más información"
+appsBack: "Todas las aplicaciones"
+footerMore: "Más contenido"
+tagDescription: "Artículos de Chun-Yung Yong Lo con la etiqueta «%s»."
+language: Idioma
+atlasName: "Atlas de Psicología de la Universidad Nacional de Taiwán"
+behaviorDecodedDescription: "Behavior Decoded: simulaciones interactivas en línea de modelos del comportamiento humano, como los modelos de umbral, la segregación de Schelling y la ventaja acumulativa."

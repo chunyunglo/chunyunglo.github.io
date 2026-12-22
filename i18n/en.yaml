@@ -64,3 +64,6 @@ appsLearnMore: Learn more
 appsBack: All apps
 footerMore: More
 tagDescription: 'Posts tagged “%s” on the blog of Chun-Yung Yong Lo.'
+language: Language
+atlasName: NTU Psychology Atlas
+behaviorDecodedDescription: "Behavior Decoded: interactive online simulations of models of human behavior, such as threshold, Schelling segregation and cumulative advantage models."

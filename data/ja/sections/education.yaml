@@ -1,0 +1,55 @@
+section:
+  name: "学歴"
+  id: education
+  template: sections/education.html
+  enable: true
+  weight: 5
+  showOnNavbar: true
+degrees:
+- name: "心理学科 理学士課程"
+  icon: fa-graduation-cap
+  timeframe: "2023年 – 現在（2027年卒業見込み）"
+  institution:
+    name: "国立台湾大学"
+    url: "https://www.ntu.edu.tw"
+    logo: /images/sections/education/ntulogo.png
+  grade:
+    scale: GPA
+    achieved: 4.19
+    outOf: 4.3
+  takenCourses:
+    showGrades: false
+    collapseAfter: 4
+    courses:
+    - name: "心理統計"
+    - name: "心理学における数理的方法"
+    - name: "心理学実験法"
+    - name: "実験計画法"
+    - name: "心理測定"
+    - name: "認知心理学"
+    - name: "生理心理学"
+    - name: "ソーシャルロボット"
+    - name: "計算的相互作用と心の科学"
+    - name: "データベース管理システム"
+  customSections:
+  - name: "受賞・研究助成"
+    content: |
+      * 国家科学及び技術委員会（NSTC）学部生研究プロジェクト（2026年 – 現在）
+      * 書巻賞（成績優秀者表彰、2024年）
+  - name: "学術・社会活動"
+    content: |
+      * 心理学科学生会 学術部部長（2023年 – 2025年）
+      * EdYouth 台湾一滴優教育協会 人材育成・普及チームメンバー（2023年 – 2024年）
+- name: "交換留学"
+  icon: fa-graduation-cap
+  timeframe: 2026
+  institution:
+    name: "Monash University"
+    url: "https://www.monash.edu/"
+    logo: /images/sections/education/monashlogo.svg
+  customSections:
+  - name: "成績"
+    content: |
+      * Culture, Power and Difference：High Distinction
+      * True Happiness：High Distinction
+      * The Ethics of Artificial Intelligence：High Distinction

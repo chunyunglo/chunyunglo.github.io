@@ -1,0 +1,61 @@
+section:
+  name: "経歴"
+  id: experiences
+  enable: true
+  weight: 3
+  showOnNavbar: true
+experiences:
+- company:
+    name: "Computational Human-sociocultural Experimental Neuroscience Lab（CHEN Lab）"
+    url: "https://www.chenlaboratory.com"
+    location: "台湾・台北"
+    logo: /images/sections/experiences/chen-lab.png
+    overview: "国立台湾大学心理学科の、計算と相互作用から心を研究する研究室です。"
+  positions:
+  - designation: "学部生研究助手"
+    start: 2025
+    responsibilities:
+    - "対話、意思決定、実験データを対象に、データの前処理、統計解析、可視化までを行う解析パイプラインを Python で構築しています。"
+    - "第一著者として台湾心理学会の年次大会で口頭発表（2025年）とポスター発表（2026年）を行い、複数の共同発表にも参加しました。"
+    - "二者間の相互作用実験とバーチャルリアリティ実験を実施し、参加者の日程調整と連絡を担当するとともに、リマインドの流れを自動化しました。"
+    - "ベースラインとの比較と繰り返しの検証によって解析結果を確かめ、結論の信頼性を確保しています。"
+- company:
+    name: "Complex Human Data Hub"
+    location: "オーストラリア・メルボルン"
+    logo: /images/sections/experiences/complex-human-data-hub.png
+    overview: "人間に関する複雑なデータを扱う学際的な研究拠点です。"
+  positions:
+  - designation: "研究インターン"
+    start: 2026
+    end: 2026
+    responsibilities:
+    - "交換留学中に自ら働きかけて得た研究インターンシップで、国際的なチームとすべて英語で協働しました。"
+    - "中国語と英語の単語連想データを用いて、翻訳語どうしの意味的な等価性を推定する方法を開発しました。"
+    - "解析の全工程を合成データで示す[デモ](https://github.com/chunyunglo/two-bridges-demo)を公開しました。"
+- company:
+    name: "国立台湾大学心理学科学生会"
+    location: "台湾・台北"
+    logo: /images/sections/education/ntulogo.png
+    overview: "学術活動と学科内の交流を企画する学生自治組織です。"
+  positions:
+  - designation: "学術部部長"
+    start: 2023
+    end: 2025
+    responsibilities:
+    - "学科の学術活動を企画・運営し、学生と研究者や実務家との交流を促進しました。"
+    - "「がんとともに歩む」と「鄧依涵監督を囲む会」の両イベントで、中心メンバーとして企画と運営を担いました。"
+    - "2023年に大学のツツジ祭（杜鵑花節）の映像チームに参加し、2024年にはチームリーダーを務めました。"
+- company:
+    name: "EdYouth 台湾一滴優教育協会"
+    url: "https://www.edyouth.org/"
+    location: "台湾・台北"
+    logo: /images/sections/experiences/edyouth.png
+    overview: "学生が主体となって教育に関する提言と人材育成を進める非営利団体です。"
+  positions:
+  - designation: "人材育成・普及チームメンバー"
+    start: 2023
+    end: 2024
+    responsibilities:
+    - "学習ポートフォリオ、ストレスへの対処、成長マインドセットに関するワークショップを企画・実施しました。"
+    - "夏季連続講座の運営に携わり、学習と進学に関する情報を学生に届けました。"
+    - "教育に関する提言活動に参加し、教育現場のニーズを学生の視点から整理して発信しました。"

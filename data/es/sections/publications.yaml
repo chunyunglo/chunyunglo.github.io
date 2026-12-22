@@ -1,0 +1,126 @@
+section:
+  name: "Investigación"
+  id: publications
+  enable: true
+  weight: 6
+  showOnNavbar: true
+publications:
+- title: "Does Watching Together Shape How We Remember? Semantic Structure in Shared Naturalistic Viewing Free Recall."
+  publishedIn:
+    name: "En preparación"
+    date: 2026
+  authors:
+  - name: "Lo, C.-Y. Y."
+  - name: "Chou, F.-C. B."
+  - name: "Chen, P.-H. A."
+  paper:
+    summary: "Estudia cómo el visionado compartido de escenas naturales influye en la estructura semántica del recuerdo libre."
+  categories:
+  - shared-experience
+  - language
+  tags:
+  - "In preparation"
+  - "Shared experience"
+  - NLP
+- title: "From watching together to thinking alike: Semantic convergence in shared experience."
+  publishedIn:
+    name: "Congreso Anual 2025 de la Asociación Taiwanesa de Psicología (presentación oral)"
+    date: 2025
+    url: "https://www.tpa-tw.org"
+  authors:
+  - name: "Lo, C.-Y. Y."
+  - name: "Chou, F.-C. B."
+  - name: "Chang, C.-Y. E."
+  - name: "Wu, P.-Y. S."
+  - name: "Wang, T.-R. H."
+  - name: "Chen, P.-H. A."
+  paper:
+    summary: "Estudia cómo converge el significado en las conversaciones que siguen a una experiencia compartida."
+  categories:
+  - shared-experience
+  - language
+  tags:
+  - "Oral presentation"
+  - "Shared experience"
+  - NLP
+- title: "Incentives Shape How the Powerful and the Powerless Behave as Power Becomes Equal."
+  publishedIn:
+    name: "Congreso Anual 2026 de la Asociación Taiwanesa de Psicología, Taichung, Taiwán"
+    date: 2026
+    url: "https://www.tpa-tw.org"
+  authors:
+  - name: "Lo, C.-Y. Y."
+  - name: "Chou, F.-C. B."
+  - name: "Chen, P.-H. A."
+  paper:
+    summary: "Estudia cómo ajustan sus estrategias de reparto e interacción las personas con poder y sin poder cuando este se iguala."
+  categories:
+  - decision
+  - computational-modeling
+  tags:
+  - "Conference presentation"
+  - "Decision making"
+  - "Computational modeling"
+- title: "When feeling and showing diverge: dissociable neural predictors of emotional valence."
+  publishedIn:
+    name: "Congreso Anual 2026 de la Asociación Taiwanesa de Psicología, Taichung, Taiwán"
+    date: 2026
+    url: "https://www.tpa-tw.org"
+  authors:
+  - name: "Wang, T.-R. H."
+  - name: "Chou, F.-C. B."
+  - name: "Lo, C.-Y. Y."
+  - name: "Lin, C.-C. E."
+  - name: "Chen, P.-H. A."
+  paper:
+    summary: "Estudia los predictores neuronales diferenciados de la valencia emocional cuando lo que se siente y lo que se expresa divergen."
+  categories:
+  - affective-neuroscience
+  - neuroimaging
+  tags:
+  - "Conference presentation"
+  - "Affective neuroscience"
+  - Neuroimaging
+- title: "Using multivariate brain models to examine depression-related neural similarity during naturalistic viewing."
+  publishedIn:
+    name: "Congreso Anual 2026 de la Asociación Taiwanesa de Psicología, Taichung, Taiwán"
+    date: 2026
+    url: "https://www.tpa-tw.org"
+  authors:
+  - name: "Chang, Y.-C. M."
+  - name: "Chou, F.-C. B."
+  - name: "Wang, T.-R. H."
+  - name: "Lo, C.-Y. Y."
+  - name: "Lin, C.-C. E."
+  - name: "Chen, P.-H. A."
+  paper:
+    summary: "Examina, con modelos cerebrales multivariados, la similitud neuronal asociada a la depresión durante el visionado de escenas naturales."
+  categories:
+  - depression
+  - neuroimaging
+  tags:
+  - "Conference presentation"
+  - Depression
+  - Neuroimaging
+- title: "The impact of group composition on discussion trajectories."
+  publishedIn:
+    name: "Congreso Anual 2025 de la Asociación Taiwanesa de Psicología, Tainan, Taiwán"
+    date: 2025
+    url: "https://www.tpa-tw.org"
+  authors:
+  - name: "Wu, P.-Y. S."
+  - name: "Chou, F.-C. B."
+  - name: "Li, C.-C. J."
+  - name: "Lo, C.-Y. Y."
+  - name: "Chang, C.-Y. E."
+  - name: "Wang, T.-R. H."
+  - name: "Chen, P.-H. A."
+  paper:
+    summary: "Estudia cómo influye la composición del grupo en la dinámica de los debates."
+  categories:
+  - interaction
+  - time-series
+  tags:
+  - "Conference presentation"
+  - "Group interaction"
+  - "Time series"

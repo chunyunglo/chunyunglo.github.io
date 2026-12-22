@@ -1,6 +1,6 @@
 {{- with .contactEmail }}
 <section class="apps-contact card" aria-labelledby="apps-contact">
   <h2 id="apps-contact">{{ $.contactTitle }}</h2>
-  <p>{{ $.contactText }}<a href="mailto:{{ . }}">{{ . }}</a>{{ if eq site.Language.Lang "en" }}.{{ else }}{{ end }}</p>
+  <p>{{ $.contactText }}<a href="mailto:{{ . }}">{{ . }}</a>{{ if eq (partial "lang.html" site.Language.Lang).script "latin" }}.{{ end }}</p>
 </section>
 {{- end }}

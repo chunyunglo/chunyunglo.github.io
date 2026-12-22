@@ -1,0 +1,20 @@
+section:
+  name: Profil
+  id: about
+  enable: true
+  weight: 1
+  showOnNavbar: true
+  template: sections/about.html
+designation: "Études de psychologie, recherche quantitative et développement indépendant"
+company:
+  name: "Département de psychologie, Université nationale de Taïwan"
+  url: "https://www.ntu.edu.tw"
+summary: "En quatrième année de psychologie à l’Université nationale de Taïwan, je participe aux travaux d’un laboratoire de recherche et je poursuivrai mes études dans le programme de deuxième cycle en psychologie de la même université. Mes recherches s’appuient sur la théorie psychologique et étudient les interactions humaines à l’aide de modèles mathématiques et de méthodes quantitatives, avec une expérience des conversations, de la décision collective et de la sémantique interlangue. En parallèle, je développe de façon indépendante des applications et des outils logiciels : je pars de besoins réels, je teste les idées sur des données et j’itère rapidement. J’ai également construit, sans équipe, deux systèmes d’automatisation par IA : une chaîne de vulgarisation qui transforme chaque jour de nouveaux articles scientifiques en courtes vidéos, et une fabrique d’outils qui repère les besoins des développeurs, puis écrit et teste les outils correspondants."
+interests: "Mon travail part de la psychologie : j’étudie, à l’aide de modèles mathématiques et de méthodes quantitatives, les interactions humaines, la décision collective et les structures dynamiques des données humaines. Je mets aussi ces méthodes en pratique en développant, de façon indépendante, des applications, des outils logiciels et des produits d’automatisation par IA."
+socialLinks:
+- name: GitHub
+  icon: "fab fa-github"
+  url: "https://github.com/chunyunglo"
+- name: LinkedIn
+  icon: "fab fa-linkedin"
+  url: "https://www.linkedin.com/in/chun-yung-yong-lo/"

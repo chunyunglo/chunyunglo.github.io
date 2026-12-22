@@ -1,0 +1,211 @@
+# Keep lab work at the level already public: no unpublished data, numbers, findings or internal details.
+section:
+  name: Proyectos
+  id: projects
+  enable: true
+  weight: 2
+  showOnNavbar: true
+buttons:
+- name: Todos
+  filter: all
+- name: "Herramientas y automatización"
+  filter: tools
+- name: "Investigación y análisis"
+  filter: research
+projects:
+- name: "Labmap: planificar contactos académicos en Mac"
+  role: "Desarrollo y publicación independientes"
+  timeline: "2026 – actualidad"
+  highlight: "Disponible para descargar en Mac con chip de Apple"
+  problem: "Al solicitar plaza en un posgrado o buscar quien dirija la investigación, los estudiantes no suelen saber quién podría presentarles al laboratorio que les interesa ni qué docentes tienen realmente una relación de colaboración o de mentoría."
+  approach: "La aplicación construye una red de relaciones con los registros de coautoría de OpenAlex y los datos de mentoría de Academic Family Tree. A partir de una persona conocida del profesorado, planifica rutas de presentación que pasan por los temas, instituciones o regiones elegidos y evalúa cada ruta según su eslabón más débil."
+  result: "Cada vínculo incluye pruebas que se pueden comprobar, y un mapa permite explorar la mentoría, las coautorías y la trayectoria de cada investigador. El instalador está firmado con un Developer ID y certificado por Apple."
+  links:
+  - name: "Información y descarga"
+    url: /es/apps/labmap/
+  tags:
+  - tools
+  - macOS
+  - OpenAlex
+  - "análisis de redes"
+- name: "Wealth Ledger: gestionar el patrimonio personal en Mac"
+  role: "Desarrollo y publicación independientes"
+  timeline: "2026 – actualidad"
+  highlight: "Disponible para descargar en Mac con chip de Apple"
+  problem: "Las acciones taiwanesas y estadounidenses, los ETF, las divisas y los depósitos a plazo están en cuentas distintas, y los dividendos y los gastos cotidianos se registran aparte, por lo que resulta difícil tener una visión completa de las finanzas."
+  approach: "Esta aplicación de escritorio, desarrollada con Electron, actualiza automáticamente las cotizaciones de Taiwán y Estados Unidos y los tipos de cambio, y reúne en una sola interfaz las inversiones, un calendario de dividendos y un registro mensual de gastos. Todos los datos se guardan únicamente en el Mac."
+  result: "Muestra de un vistazo el patrimonio total y su distribución en dólares taiwaneses y estima los ingresos por dividendos e intereses de los próximos 12 meses. El instalador está firmado con un Developer ID y certificado por Apple."
+  links:
+  - name: "Información y descarga"
+    url: /es/apps/wealth-ledger/
+  tags:
+  - tools
+  - macOS
+  - Electron
+  - "finanzas personales"
+- name: "Botlingo: aprender a programar hablando"
+  role: "Desarrollo independiente"
+  timeline: "2026 – actualidad"
+  highlight: "En desarrollo; permite que niñas y niños conviertan sus ideas en programas para robots conversando"
+  problem: "Para aprender a programar, a menudo hay que dominar primero la sintaxis y la interfaz antes de practicar el pensamiento computacional, es decir, descomponer problemas y ordenar pasos."
+  approach: "Se describe en chino o en inglés lo que debe hacer el robot. La aplicación ayuda a descomponer el problema y a encontrar patrones, convierte la idea en un programa de bloques que se muestra junto a su versión en Python y lo ejecuta en un LEGO MINDSTORMS EV3 por Bluetooth o USB. El modelo de IA funciona por completo en el Mac."
+  result: "El curso consta de 13 capítulos y 100 niveles, que también se pueden practicar sin robot en un tablero en pantalla."
+  links:
+  - name: "Información"
+    url: /es/apps/botlingo/
+  tags:
+  - tools
+  - macOS
+  - "educación"
+  - "IA en el dispositivo"
+- name: "Slatenote: teclado y escritura a mano en una misma nota"
+  role: "Desarrollo independiente"
+  timeline: "2026 – actualidad"
+  highlight: "En desarrollo, a la espera de la revisión de App Store"
+  problem: "La mayoría de las aplicaciones de notas se centran en el teclado o en la escritura a mano. Al combinarlos, uno interfiere con la otra, y las notas quedan atrapadas en un formato propietario."
+  approach: "En iPhone, iPad y Mac, un mismo documento admite texto y escritura con Apple Pencil, además de pizarras, mapas mentales, anotación de PDF, un teclado matemático, tarjetas de estudio y transcripción de grabaciones. Las notas se guardan como archivos Markdown normales y se sincronizan mediante iCloud."
+  result: "La aplicación se ha enviado a revisión en App Store y el sitio oficial tiene abierta una lista de espera."
+  links:
+  - name: "Sitio oficial (en inglés)"
+    url: "https://slatenote.pages.dev/en/waitlist"
+  - name: "Información"
+    url: /es/apps/slatenote/
+  tags:
+  - tools
+  - iOS
+  - Swift
+  - notas
+- name: "Slatemeet: apoyo para reuniones y clases"
+  role: "Desarrollo independiente"
+  timeline: "2026 – actualidad"
+  highlight: "En pruebas internas; pertenece a la misma familia de diseño que Slatenote"
+  problem: "Cuando en una reunión o en clase se menciona un análisis o un resultado anterior, a menudo hay que interrumpir la conversación para buscar el archivo."
+  approach: "La aplicación sigue la conversación y muestra en tarjetas el material relacionado que encuentra entre los archivos, resultados y métodos de análisis de cada persona. Todo el procesamiento se realiza en el Mac, nada se sube a la nube y la IA no puede inventar contenido."
+  result: "Se encuentra en pruebas internas y todavía no se ha publicado."
+  links:
+  - name: "Información"
+    url: /es/apps/slatemeet/
+  tags:
+  - tools
+  - macOS
+  - "IA en el dispositivo"
+  - "transcripción de voz"
+- name: "AFW: una fábrica de herramientas automatizada"
+  role: "Automatización de producto"
+  timeline: "2026 – actualidad"
+  highlight: "Detecta necesidades y escribe, prueba y publica pequeñas herramientas para desarrolladores sin pasos manuales"
+  problem: "Muchas bibliotecas de código abierto resultan poco accesibles para quienes no quieren instalarlas ni alojarlas. Convertir cada una, a mano, en un servicio de pago con mantenimiento exige mucho más tiempo del que vale la herramienta."
+  approach: "Cada día, el sistema recoge señales de demanda en Apify Store, el ecosistema del registro oficial de MCP, GitHub y Hacker News, y puntúa cada candidata con reglas y con Claude. Para las mejores, Claude escribe una pequeña herramienta que encapsula una biblioteca con licencia permisiva. Después, varios controles automáticos revisan las licencias, las vulnerabilidades conocidas, los casos de referencia de entrada y salida, las entradas anómalas y el coste por uso; si alguno falla, la herramienta se descarta. Las que superan todos los controles se publican como API de pago por uso y como servidores MCP."
+  result: "Cada herramienta está disponible como API, como servidor MCP para clientes de IA y como paquete público. El sistema supervisa el uso a diario y ajusta los precios según reglas fijas."
+  links:
+  - name: "Lista de herramientas"
+    url: /es/tools/
+  tags:
+  - tools
+  - Claude
+  - MCP
+  - "automatización"
+- name: "Behavior Decoded: un canal científico gestionado por IA"
+  role: "Automatización de redes sociales"
+  timeline: "2026 – actualidad"
+  highlight: "La selección de artículos, la producción, la verificación, la publicación y la gestión del canal están totalmente automatizadas"
+  problem: "Se publican muchos trabajos nuevos sobre ciencias sociales computacionales y comportamiento, pero pocos llegan al público general. Mantener a mano un canal de divulgación exige mucho tiempo para elegir temas, escribir guiones, editar y publicar."
+  approach: "Cada día, el sistema elige en arXiv y en revistas científicas un artículo nuevo que estudie el comportamiento humano con métodos computacionales. Claude lee el texto completo y escribe guiones en chino y en inglés; a continuación se generan la voz y las imágenes, y el resultado se publica como vídeo vertical en YouTube Shorts, Instagram Reels y Threads. Antes de publicar, una segunda revisión de Claude contrasta cada frase con el artículo y comprueba los subtítulos y las cifras en fotogramas extraídos del vídeo; si algo falla, no se publica."
+  result: "El canal se actualiza a diario. El sistema también responde a los comentarios, consulta las estadísticas y ajusta cada semana la selección de temas y la estrategia según los resultados."
+  links:
+  - name: "Simulaciones interactivas"
+    url: /behavior-decoded/
+  - name: YouTube
+    url: "https://www.youtube.com/@Human-_-Behavior-_-Decode"
+  - name: Instagram
+    url: "https://www.instagram.com/human__behavior__decode/"
+  repo: "https://github.com/chunyunglo/paper-shorts"
+  tags:
+  - tools
+  - Claude
+  - "redes sociales"
+  - "vídeo automatizado"
+- name: "Sistema de recordatorios para participantes"
+  role: "Automatización con un bot de LINE"
+  timeline: "2025 – actualidad"
+  highlight: "Convirtió un proceso manual de notificación en un flujo automatizado"
+  problem: "Antes de cada experimento hay que contactar con cada participante y confirmar su asistencia. Hacerlo a mano lleva mucho tiempo y da lugar a descuidos a medida que aumenta el número de participantes."
+  approach: "El sistema conecta LINE, Google Sheets y Gmail: cuando alguien añade la cuenta de LINE, se vincula automáticamente con su inscripción y recibe recordatorios según el calendario del estudio. El equipo solo recibe un correo cuando surge una incidencia."
+  result: "Los recordatorios ya no requieren gestión manual, y para añadir un estudio basta con una fila nueva en la hoja de configuración, sin modificar el código."
+  tags:
+  - tools
+  - LINE
+  - "Google Sheets"
+  - "automatización de procesos"
+- name: "Atlas de Psicología: una guía no oficial del departamento"
+  role: "Creación y mantenimiento independientes"
+  timeline: "2026 – actualidad"
+  highlight: "Sitio no oficial que reúne cada día la información del Departamento de Psicología de la Universidad Nacional de Taiwán, sus cursos y el campus"
+  problem: "La información sobre el profesorado, los cursos, los anuncios y los recursos del campus está repartida entre el sitio del departamento, el catálogo de cursos y los sitios de distintas oficinas de la universidad. Estudiantes y aspirantes deben consultar varios para hacerse una idea completa."
+  approach: "Unos rastreadores en Python recogen cada día el sitio del departamento, el catálogo de cursos y los anuncios del campus. Tras superar las pruebas automáticas, los datos se convierten en un sitio estático multilingüe que GitHub Actions actualiza de forma programada y despliega en Cloudflare Pages. El profesorado se organiza por área de investigación, y los datos de los cursos sirven para trazar itinerarios de estudio."
+  result: "El sitio se actualiza cada día sin mantenimiento manual y permite encontrar en un solo lugar profesorado, cursos, anuncios e información del campus. Es un proyecto estudiantil y no el sitio oficial del departamento."
+  links:
+  - name: "Información del proyecto"
+    url: /es/projects/ntu-psych-atlas/
+  - name: "Visitar el sitio"
+    url: "https://ntu-psych-atlas.pages.dev/es/"
+  repo: "https://github.com/chunyunglo/ntu-psych-atlas"
+  tags:
+  - tools
+  - "desarrollo web"
+  - "extracción de datos web"
+  - "automatización"
+- name: "Sitio web personal y editor de contenidos"
+  role: "Creación y mantenimiento independientes"
+  timeline: "2025 – actualidad"
+  highlight: "Creado de forma independiente con herramientas de desarrollo asistidas por IA"
+  problem: "Hacía falta un sitio multilingüe que reuniera trayectoria, artículos y álbumes de fotos, y que pudiera actualizarse sin modificar el código."
+  approach: "Este sitio se creó con herramientas de desarrollo asistidas por IA y se completó con un editor propio que permite escribir artículos y subir álbumes."
+  result: "El sitio se mantiene activo, y todos los artículos y álbumes se publican con este editor."
+  repo: "https://github.com/chunyunglo/chunyunglo.github.io"
+  tags:
+  - tools
+  - "desarrollo web"
+  - "desarrollo asistido por IA"
+- name: "Estimar la equivalencia de traducciones a partir de asociaciones de palabras"
+  role: "Proyecto de prácticas de investigación, con Simon De Deyne"
+  timeline: '2026'
+  highlight: "Una demostración pública muestra todo el flujo de análisis con datos sintéticos"
+  problem: "¿Cómo se puede estimar la cercanía semántica entre una palabra inglesa y su traducción al chino sin recurrir a corpus paralelos?"
+  approach: "El método utiliza únicamente normas de asociación libre en chino y en inglés, conectadas mediante diccionarios bilingües. Se desarrolló y se fijó con la mitad de las valoraciones humanas y se evaluó una sola vez con la otra mitad para evitar el sobreajuste."
+  result: "La demostración pública presenta el flujo de análisis completo con datos sintéticos."
+  repo: "https://github.com/chunyunglo/two-bridges-demo"
+  tags:
+  - research
+  - "semántica entre lenguas"
+  - "asociaciones de palabras"
+- name: "Visionado compartido y estructura semántica del recuerdo"
+  role: "Proyecto de investigación de grado del NSTC"
+  timeline: "2026 – actualidad"
+  highlight: "Proyecto del Consejo Nacional de Ciencia y Tecnología (NSTC)"
+  problem: "¿Ver juntos películas con escenas naturales influye en la estructura semántica del recuerdo libre posterior?"
+  approach: "El proyecto emplea grandes modelos de lenguaje y representaciones semánticas para analizar cómo influye una experiencia compartida en el contenido del recuerdo."
+  tags:
+  - research
+  - "grandes modelos de lenguaje"
+  - "análisis semántico"
+- name: "Convergencia semántica en la experiencia compartida"
+  role: "Primera autoría"
+  timeline: '2025'
+  highlight: "Presentación oral, Asociación Taiwanesa de Psicología, 2025"
+  problem: "Después de vivir juntas un mismo acontecimiento, ¿cómo construyen las personas una comprensión común a través de la conversación?"
+  approach: "El proyecto combina el procesamiento del lenguaje natural y el análisis de series temporales para describir cómo evoluciona el significado a lo largo de una conversación."
+  tags:
+  - research
+  - "análisis de conversaciones"
+  - "series temporales"
+- name: "Estrategias de reparto de recursos cuando cambia el poder"
+  role: "Primera autoría"
+  timeline: '2026'
+  highlight: "Póster, Asociación Taiwanesa de Psicología, 2026"
+  problem: "Cuando el poder se iguala poco a poco, ¿cómo ajustan su forma de repartir recursos las personas que tenían poder y las que no?"
+  approach: "A partir de datos de juegos de bienes públicos y del dictador con varias rondas, el proyecto caracteriza distintas estrategias de reparto mediante agrupamiento y modelos computacionales."
+  tags:
+  - research
+  - "toma de decisiones"
+  - "modelización computacional"

@@ -1,0 +1,43 @@
+section:
+  name: "Compétences"
+  id: skills
+  enable: true
+  weight: 4
+  showOnNavbar: true
+  filter: true
+buttons:
+- name: Toutes
+  filter: all
+- name: "Programmation et données"
+  filter: programming
+- name: "Langue et représentation"
+  filter: language
+- name: "Recherche et modélisation"
+  filter: research
+skills:
+- name: "Traitement et analyse de données"
+  summary: "Mise en forme de données brutes, tests statistiques, partitionnement, analyses comparatives et visualisation des résultats, principalement avec Python (Pandas, scikit-learn, statsmodels) et Google Sheets."
+  categories:
+  - programming
+  - research
+- name: "Vérification et contrôle qualité"
+  summary: "Contrôle de l’exactitude des données et des résultats avant toute conclusion, par comparaison avec des références, vérification enregistrement par enregistrement et contrôles répétés."
+  categories:
+  - research
+- name: "Analyse de textes et de conversations"
+  summary: "Analyse de grands volumes de textes et de conversations à l’aide du traitement automatique des langues et de grands modèles de langue, notamment la similarité sémantique et son évolution dans le temps."
+  categories:
+  - language
+  - research
+- name: "IA appliquée et automatisation"
+  summary: "Utilisation de Claude, ChatGPT et Gemini pour la recherche, la rédaction et l’organisation des données ; automatisation de processus reliant des services comme LINE et Google Sheets ; création de sites web avec des outils de développement assistés par IA."
+  categories:
+  - programming
+- name: "Plans d’expérience et collecte de données"
+  summary: "Conception et conduite d’expériences, recrutement et planification des participants ; maîtrise de PsychoPy, des expériences en ligne, des enregistrements physiologiques BIOPAC et de la réalité virtuelle."
+  categories:
+  - research
+- name: "Communication et langues"
+  summary: "Chinois mandarin, langue maternelle ; anglais certifié par l’IELTS (7,5) et le TOEIC (935). Expérience des présentations orales et des affiches en congrès, ainsi que de la collaboration en anglais dans un institut de recherche à l’étranger."
+  categories:
+  - language

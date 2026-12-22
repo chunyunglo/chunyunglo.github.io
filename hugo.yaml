@@ -14,6 +14,34 @@ languages:
     label: EN
     title: "Chun-Yung Yong Lo"
     weight: 2
+  ja:
+    locale: ja
+    label: 日本語
+    title: "羅俊詠"
+    weight: 3
+    # No translated articles, so no tag pages of their own.
+    disableKinds: [taxonomy, term]
+  fr:
+    locale: fr
+    label: Français
+    title: "Chun-Yung Yong Lo"
+    weight: 4
+    # No translated articles, so no tag pages of their own.
+    disableKinds: [taxonomy, term]
+  es:
+    locale: es
+    label: Español
+    title: "Chun-Yung Yong Lo"
+    weight: 5
+    # No translated articles, so no tag pages of their own.
+    disableKinds: [taxonomy, term]
+  de:
+    locale: de
+    label: Deutsch
+    title: "Chun-Yung Yong Lo"
+    weight: 6
+    # No translated articles, so no tag pages of their own.
+    disableKinds: [taxonomy, term]
 
 enableRobotsTXT: true
 enableEmoji: true

@@ -1,0 +1,43 @@
+section:
+  name: "スキル"
+  id: skills
+  enable: true
+  weight: 4
+  showOnNavbar: true
+  filter: true
+buttons:
+- name: "すべて"
+  filter: all
+- name: "プログラミングとデータ"
+  filter: programming
+- name: "言語と表現"
+  filter: language
+- name: "研究とモデリング"
+  filter: research
+skills:
+- name: "データ処理と分析"
+  summary: "生データを分析可能な形に整え、統計検定、クラスタリング、比較分析を行い、結果を可視化します。主に Python（Pandas、scikit-learn、statsmodels）と Google スプレッドシートを使用しています。"
+  categories:
+  - programming
+  - research
+- name: "データの検証と品質管理"
+  summary: "結論を出す前に、ベースラインとの比較、レコード単位の照合、繰り返しの確認によって、データと分析結果の正確さを確かめます。"
+  categories:
+  - research
+- name: "テキストと対話の分析"
+  summary: "自然言語処理と大規模言語モデルを用いて、意味的類似度や意味の時間的な変化を含め、大量のテキストと対話を分析します。"
+  categories:
+  - language
+  - research
+- name: "AI の活用と業務の自動化"
+  summary: "研究、執筆、データ整理に Claude、ChatGPT、Gemini を活用しています。LINE や Google スプレッドシートなどのサービスを連携した自動化の構築と、AI 開発ツールによるウェブサイト制作の経験があります。"
+  categories:
+  - programming
+- name: "実験計画とデータ収集"
+  summary: "実験の設計と実施、参加者の募集と日程調整の経験があり、PsychoPy、オンライン実験、BIOPAC による生理信号の記録、バーチャルリアリティ実験に習熟しています。"
+  categories:
+  - research
+- name: "コミュニケーションと語学力"
+  summary: "母語は中国語で、英語は IELTS 7.5、TOEIC 935 を取得しています。学会での口頭発表とポスター発表、海外の研究機関での英語による協働の経験があります。"
+  categories:
+  - language

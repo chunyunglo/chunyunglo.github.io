@@ -448,11 +448,11 @@ main:focus { outline: none; }
 .par div { display: grid; grid-template-columns: 3.2rem 1fr; gap: .5rem; }
 .par dt { font-size: .8rem; font-weight: 700; color: var(--accent); letter-spacing: .02em; padding-top: .15rem; }
 .par dd { margin: 0; color: var(--ink-2); font-size: .95rem; line-height: 1.65; }
-html[lang="en"] .par div { grid-template-columns: 4.8rem 1fr; }
+html[data-script="latin"] .par div { grid-template-columns: 4.8rem 1fr; }
 .card-foot { margin-top: auto; padding-top: 1rem; display: flex; align-items: flex-end; justify-content: space-between; gap: .75rem; flex-wrap: wrap; }
 .card-foot .chips { margin: 0; }
 .card-link { display: inline-flex; align-items: center; gap: .3rem; font-size: .88rem; white-space: nowrap; }
-@media (max-width: 480px) { .par div, html[lang="en"] .par div { grid-template-columns: 1fr; gap: .1rem; } }
+@media (max-width: 480px) { .par div, html[data-script="latin"] .par div { grid-template-columns: 1fr; gap: .1rem; } }
 .card-links { display: inline-flex; gap: .9rem; flex-wrap: wrap; }
 .projects-grid .card[hidden] { display: none; }
 
@@ -539,7 +539,7 @@ html[lang="en"] .par div { grid-template-columns: 4.8rem 1fr; }
 }
 
 /* ---------- Home refinements ---------- */
-html[lang="en"] .hero h1 { font-size: clamp(2.4rem, 4.8vw, 3.9rem); }
+html[data-script="latin"] .hero h1 { font-size: clamp(2.4rem, 4.8vw, 3.9rem); }
 .hero h1 .word { display: inline-block; white-space: nowrap; }
 
 /* Projects: two roomy columns; the first project is featured across the full width. */
@@ -955,7 +955,7 @@ html { scroll-padding-top: 3.5rem; }
 .hero .avatar { width: clamp(5.5rem, 8vw, 7rem); border: 0; box-shadow: 0 0 0 1px rgba(255, 255, 255, .12), 0 20px 60px -10px rgba(41, 151, 255, .25); margin-bottom: 1.75rem; }
 .hero .eyebrow { color: #86868b; font-size: clamp(1.05rem, 1.6vw, 1.3rem); margin-bottom: .5rem; }
 .hero h1 { font-size: clamp(3.5rem, 11vw, 8rem); font-weight: 700; letter-spacing: -.04em; line-height: 1; color: #f5f5f7; }
-html[lang="en"] .hero h1 { font-size: clamp(2.8rem, 8vw, 6rem); }
+html[data-script="latin"] .hero h1 { font-size: clamp(2.8rem, 8vw, 6rem); }
 .alt-name { color: #86868b; font-weight: 500; letter-spacing: 0; margin-top: 1rem; font-size: clamp(1.05rem, 1.8vw, 1.4rem); }
 .typing { justify-items: center; margin: 2rem 0 1.25rem; font-size: clamp(1.35rem, 2.6vw, 2.1rem); font-weight: 600; letter-spacing: -.02em; color: transparent; background: linear-gradient(90deg, #2997ff, #a78bfa 55%, #f472b6); -webkit-background-clip: text; background-clip: text; }
 .typing .caret { background: #a78bfa; }
@@ -1173,9 +1173,9 @@ main > .page-band:first-child { padding-top: calc(clamp(4rem, 9vw, 7rem) + 3rem)
    Chinese text is never tracked negative: it gets a little air (+.02em)
    and a calmer line height; tight tracking is kept for Latin pages only.
    ===================================================================== */
-html[lang^="zh"] body { letter-spacing: .02em; line-height: 1.75; }
-html[lang^="zh"] :is(h1, h2, h3, h4) { letter-spacing: .01em; }
-html[lang="en"] body { letter-spacing: -.012em; }
+html[data-script="cjk"] body { letter-spacing: .02em; line-height: 1.75; }
+html[data-script="cjk"] :is(h1, h2, h3, h4) { letter-spacing: .01em; }
+html[data-script="latin"] body { letter-spacing: -.012em; }
 h1, h2, h3, h4 { font-weight: 600; }
 p, li, dd, .lede { text-wrap: pretty; }
 :is(h1, h2, h3, .typing, .tiles-title, .float-center h2) { text-wrap: balance; }
@@ -1185,14 +1185,14 @@ p, li, dd, .lede { text-wrap: pretty; }
 .hero .avatar { box-shadow: 0 0 0 1px rgba(255, 255, 255, .14); width: 5.25rem; margin-bottom: 1.5rem; }
 .hero .eyebrow { font-size: 1.0625rem; font-weight: 500; color: #86868b; margin-bottom: .6rem; }
 .hero h1 { font-size: clamp(2.75rem, 5vw, 4rem); font-weight: 600; line-height: 1.1; }
-html[lang^="zh"] .hero h1 { letter-spacing: .04em; }
-html[lang="en"] .hero h1 { font-size: clamp(2.5rem, 5.6vw, 4.5rem); letter-spacing: -.03em; }
+html[data-script="cjk"] .hero h1 { letter-spacing: .04em; }
+html[data-script="latin"] .hero h1 { font-size: clamp(2.5rem, 5.6vw, 4.5rem); letter-spacing: -.03em; }
 .alt-name { font-size: 1.0625rem; margin-top: .6rem; font-weight: 400; letter-spacing: .01em; }
 .typing { color: #f5f5f7; background: none; -webkit-background-clip: border-box; background-clip: border-box; font-size: clamp(1.5rem, 2.6vw, 2.125rem); font-weight: 600; line-height: 1.3; margin: 2.25rem 0 1rem; max-width: 40rem; }
-html[lang^="zh"] .typing { letter-spacing: .02em; }
+html[data-script="cjk"] .typing { letter-spacing: .02em; }
 .typing .caret { background: #2997ff; }
 .hero .lede { max-width: 34rem; font-size: 1.0625rem; line-height: 1.85; color: #a1a1a6; }
-html[lang="en"] .hero .lede { max-width: 38rem; line-height: 1.6; }
+html[data-script="latin"] .hero .lede { max-width: 38rem; line-height: 1.6; }
 .hero-links { margin-top: 2rem; }
 .hero-links .btn { font-size: 1.0625rem; }
 .hero-links .btn-primary { padding: .65rem 1.4rem; }
@@ -1212,14 +1212,14 @@ html[lang="en"] .hero .lede { max-width: 38rem; line-height: 1.6; }
 
 /* Headlines: one scale used everywhere. */
 .section-title { font-size: clamp(2rem, 4.2vw, 3rem); line-height: 1.15; font-weight: 600; }
-html[lang="en"] .section-title { letter-spacing: -.025em; line-height: 1.08; }
+html[data-script="latin"] .section-title { letter-spacing: -.025em; line-height: 1.08; }
 .focus-title { font-size: clamp(2.25rem, 4.8vw, 3.5rem); line-height: 1.2; font-weight: 600; }
 .focus-text strong { font-size: clamp(1.35rem, 2.6vw, 2rem); font-weight: 600; line-height: 1.3; }
 .focus-mark { font-size: 1rem; }
 .tiles-title, .float-center h2 { font-size: clamp(1.75rem, 3.4vw, 2.5rem); font-weight: 600; line-height: 1.25; }
 .page-band h1 { font-size: clamp(2.5rem, 5.5vw, 4rem); font-weight: 600; line-height: 1.12; }
 .post-head h1 { font-size: clamp(2rem, 4.4vw, 3rem); font-weight: 600; line-height: 1.25; }
-html[lang="en"] :is(.page-band h1, .post-head h1, .focus-title) { line-height: 1.06; letter-spacing: -.03em; }
+html[data-script="latin"] :is(.page-band h1, .post-head h1, .focus-title) { line-height: 1.06; letter-spacing: -.03em; }
 .project-head h3, .projects-grid .featured .project-head h3 { font-weight: 600; line-height: 1.3; }
 .projects-grid .featured .project-head h3 { font-size: clamp(1.75rem, 3vw, 2.25rem); }
 .skills dt, .tl-head h3, .app-tile h2 { font-weight: 600; }
@@ -1243,3 +1243,24 @@ html[lang="en"] :is(.page-band h1, .post-head h1, .focus-title) { line-height: 1
 .pub-group .pub-year { display: none; }
 .pub .chips.small { margin-top: .75rem; }
 .pubs-more { margin-top: 2rem; }
+
+/* =====================================================================
+   Languages (2026-12-22): language menu in the bar, Japanese fonts,
+   and hyphenation for the long words of French, Spanish and German.
+   ===================================================================== */
+html:lang(ja) { --font: "SF Pro Display", "SF Pro Text", -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", Meiryo, system-ui, sans-serif; }
+html:is(:lang(fr), :lang(es), :lang(de)) :is(p, li, dd) { hyphens: auto; hyphenate-limit-chars: 9 4 4; }
+html:is(:lang(fr), :lang(es), :lang(de)) :is(.btn, .chips li, .when, .meta, .authors, .hero p, .site-nav li) { hyphens: manual; }
+html:lang(de) :is(h1, h2, h3, dt) { hyphens: auto; hyphenate-limit-chars: 14 6 6; overflow-wrap: break-word; }
+.lang-menu { position: relative; flex: none; }
+.lang-menu summary { display: flex; align-items: center; gap: .35rem; min-height: 2.25rem; padding: 0 .5rem; border-radius: 8px; color: rgba(245, 245, 247, .8); font-size: .8rem; white-space: nowrap; cursor: pointer; list-style: none; }
+.lang-menu summary::-webkit-details-marker { display: none; }
+.lang-menu summary:hover, .lang-menu[open] summary { color: #fff; }
+.lang-menu summary .icon { width: 1.05rem; height: 1.05rem; }
+.lang-menu ul { position: absolute; top: calc(100% + .4rem); right: 0; min-width: 10.5rem; margin: 0; padding: .4rem; list-style: none; background: #1d1d1f; border: 1px solid #424245; border-radius: 14px; box-shadow: 0 20px 40px -12px rgba(0, 0, 0, .6); }
+.site-header .lang-menu .lang-link { display: flex; align-items: center; justify-content: space-between; min-height: 2.5rem; padding: 0 .8rem; border-radius: 9px; color: #e8e8ed; font-size: .9rem; font-weight: 400; text-decoration: none; }
+.site-header .lang-menu a.lang-link:hover { background: #2c2c2e; color: #fff; }
+.lang-menu [aria-current]::after { content: ""; width: .35rem; height: .65rem; margin: -.15rem .2rem 0 0; border: solid #2997ff; border-width: 0 2px 2px 0; rotate: 45deg; }
+.site-header.compact .lang-menu { order: 1; }
+.site-header.compact .nav-tools { justify-content: flex-end; }
+@media print { .lang-menu { display: none; } }

@@ -1,0 +1,61 @@
+section:
+  name: Erfahrung
+  id: experiences
+  enable: true
+  weight: 3
+  showOnNavbar: true
+experiences:
+- company:
+    name: "Computational Human-sociocultural Experimental Neuroscience Lab (CHEN Lab)"
+    url: "https://www.chenlaboratory.com"
+    location: "Taipeh, Taiwan"
+    logo: /images/sections/experiences/chen-lab.png
+    overview: "Labor am Institut für Psychologie der Nationaluniversität Taiwan, das den Geist in der Interaktion mit computergestützten Methoden erforscht."
+  positions:
+  - designation: "Studentische Forschungsassistenz"
+    start: 2025
+    responsibilities:
+    - "Aufbau von Analyseabläufen in Python für Gesprächs-, Entscheidungs- und Experimentaldaten, von der Datenbereinigung über die statistische Auswertung bis zur Visualisierung."
+    - "Vortrag (2025) und Poster (2026) in Erstautorschaft auf den Jahrestagungen der Taiwanischen Gesellschaft für Psychologie sowie Mitwirkung an mehreren gemeinsamen Beiträgen."
+    - "Durchführung von Experimenten zur Interaktion in Zweiergruppen und in virtueller Realität, Terminplanung und Betreuung der Teilnehmenden sowie Automatisierung der Erinnerungen."
+    - "Überprüfung der Ergebnisse anhand von Vergleichsmodellen und wiederholten Kontrollen, um verlässliche Schlussfolgerungen sicherzustellen."
+- company:
+    name: "Complex Human Data Hub"
+    location: "Melbourne, Australien"
+    logo: /images/sections/experiences/complex-human-data-hub.png
+    overview: "Interdisziplinäres Forschungszentrum für komplexe Daten über Menschen."
+  positions:
+  - designation: Forschungspraktikum
+    start: 2026
+    end: 2026
+    responsibilities:
+    - "Während des Austauschs aus eigener Initiative gewonnenes Forschungspraktikum in einem internationalen Team, durchgehend auf Englisch."
+    - "Entwicklung einer Methode, mit der sich die semantische Entsprechung von Übersetzungen anhand chinesischer und englischer Wortassoziationen schätzen lässt."
+    - "Veröffentlichung einer [Demo](https://github.com/chunyunglo/two-bridges-demo), die den gesamten Analyseablauf mit synthetischen Daten zeigt."
+- company:
+    name: "Studierendenvertretung Psychologie der Nationaluniversität Taiwan"
+    location: "Taipeh, Taiwan"
+    logo: /images/sections/education/ntulogo.png
+    overview: "Studentische Organisation, die wissenschaftliche Veranstaltungen und den Austausch am Institut koordiniert."
+  positions:
+  - designation: "Leitung des Ressorts Wissenschaft"
+    start: 2023
+    end: 2025
+    responsibilities:
+    - "Planung und Leitung wissenschaftlicher Veranstaltungen, die Studierende mit Fachleuten aus Forschung und Praxis zusammenbrachten."
+    - "Mitglied des Kernteams für die Veranstaltungen „Gemeinsam mit dem Krebs gehen“ und „Ein Abend mit Yi-Han Deng (Filmregie)“."
+    - "Mitarbeit im Videoteam des Azaleenfests 2023 und Leitung dieses Teams im Jahr 2024."
+- company:
+    name: "EdYouth Taiwan Education Association"
+    url: "https://www.edyouth.org/"
+    location: "Taipeh, Taiwan"
+    logo: /images/sections/experiences/edyouth.png
+    overview: "Von Studierenden getragene gemeinnützige Organisation für Bildungsarbeit und Talentförderung."
+  positions:
+  - designation: "Mitglied im Team Talentförderung und Öffentlichkeitsarbeit"
+    start: 2023
+    end: 2024
+    responsibilities:
+    - "Konzeption und Durchführung von Workshops zu Lernportfolios, Stressbewältigung und einer wachstumsorientierten Haltung."
+    - "Mitorganisation einer sommerlichen Vortragsreihe zu Lernen und Hochschulzugang."
+    - "Mitwirkung an bildungspolitischen Aktionen, die den Bedarf an Schulen aus Sicht der Lernenden vermittelten."

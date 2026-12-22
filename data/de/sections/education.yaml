@@ -1,0 +1,55 @@
+section:
+  name: Ausbildung
+  id: education
+  template: sections/education.html
+  enable: true
+  weight: 5
+  showOnNavbar: true
+degrees:
+- name: "Bachelorstudium Psychologie (B.S.)"
+  icon: fa-graduation-cap
+  timeframe: "2023 – heute (Abschluss voraussichtlich 2027)"
+  institution:
+    name: "Nationaluniversität Taiwan"
+    url: "https://www.ntu.edu.tw"
+    logo: /images/sections/education/ntulogo.png
+  grade:
+    scale: GPA
+    achieved: 4.19
+    outOf: 4.3
+  takenCourses:
+    showGrades: false
+    collapseAfter: 4
+    courses:
+    - name: "Statistik für die Psychologie"
+    - name: "Mathematische Methoden der Psychologie"
+    - name: "Experimentelle Methoden"
+    - name: Versuchsplanung
+    - name: Psychometrie
+    - name: "Kognitive Psychologie"
+    - name: "Physiologische Psychologie"
+    - name: "Soziale Robotik"
+    - name: "Computergestützte Wissenschaft des Geistes in der Interaktion"
+    - name: Datenbankmanagementsysteme
+  customSections:
+  - name: "Auszeichnungen und Forschungsförderung"
+    content: |
+      * Studentisches Forschungsprojekt des Nationalen Rats für Wissenschaft und Technologie (NSTC) (2026 – heute)
+      * Auszeichnung für hervorragende Studienleistungen (Book Award) (2024)
+  - name: "Wissenschaftliches und gesellschaftliches Engagement"
+    content: |
+      * Leitung des Ressorts Wissenschaft, Studierendenvertretung Psychologie (2023 – 2025)
+      * Team Talentförderung und Öffentlichkeitsarbeit, EdYouth (2023 – 2024)
+- name: "Internationales Austauschprogramm"
+  icon: fa-graduation-cap
+  timeframe: 2026
+  institution:
+    name: "Monash University"
+    url: "https://www.monash.edu/"
+    logo: /images/sections/education/monashlogo.svg
+  customSections:
+  - name: Studienleistungen
+    content: |
+      * Culture, Power and Difference: High Distinction
+      * True Happiness: High Distinction
+      * The Ethics of Artificial Intelligence: High Distinction

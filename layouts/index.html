@@ -3,6 +3,7 @@
 {{- $author := $data.author -}}
 {{- $s := $data.sections -}}
 {{- $about := $s.about -}}
+{{- $lang := partial "lang.html" site.Language.Lang -}}
 
 {{- $posts := partial "blog-pages.html" . -}}
 <section class="hero tone-dark" id="{{ $about.section.id }}" aria-labelledby="hero-title">
@@ -13,13 +14,13 @@
       <img class="avatar" src="{{ $av.RelPermalink }}" width="160" height="160" alt="{{ $author.name }}" fetchpriority="high">
       {{- end }}
       <p class="eyebrow">{{ $author.greeting }}</p>
-      <h1 id="hero-title">{{ $author.name }}{{ if eq site.Language.Lang "zh-tw" }}<span class="alt-name" lang="en">Chun-Yung Yong Lo</span>{{ end }}</h1>
+      <h1 id="hero-title">{{ $author.name }}{{ if eq $lang.script "cjk" }}<span class="alt-name" lang="en">Chun-Yung Yong Lo</span>{{ end }}</h1>
       {{- with $author.summary }}
       <p class="typing">{{ range . }}<span class="ghost" aria-hidden="true">{{ . }}</span>{{ end }}<span><span class="typed" data-strings="{{ jsonify . }}">{{ index . 0 }}</span><span class="caret" aria-hidden="true"></span></span></p>
       {{- end }}
       <p class="lede">{{ $about.interests | default $about.summary }}</p>
       <ul class="hero-links">
-        <li><a class="btn btn-primary" href="#{{ $s.projects.section.id }}">{{ i18n "explore" }}</a></li>
+        <li><a class="btn btn-primary" href="#{{ $s.experiences.section.id }}">{{ i18n "explore" }}</a></li>
         <li><a class="btn btn-ghost" href="https://github.com/{{ site.Params.github }}" rel="me">GitHub {{ partial "icon.html" "chevron" }}</a></li>
         <li><a class="btn btn-ghost" href="https://www.linkedin.com/in/{{ site.Params.linkedin }}/" rel="me">LinkedIn {{ partial "icon.html" "chevron" }}</a></li>
       </ul>
@@ -53,14 +54,14 @@
         {{- with index $s.education.degrees 0 }}
         <li><a href="#{{ $s.education.section.id }}">
           <span class="now-label">{{ i18n "nowStudy" }}</span>
-          <span class="now-main">{{ .institution.name }}{{ if eq site.Language.Lang "zh-tw" }}{{ else }}, {{ end }}{{ .name }}</span>
+          <span class="now-main">{{ .institution.name }}{{ if ne $lang.script "cjk" }}, {{ else if eq site.Language.Lang "ja" }} {{ end }}{{ .name }}</span>
           <span class="now-sub">{{ .timeframe }}</span>
         </a></li>
         {{- end }}
       </ul>
     </aside>
   </div>
-  <a class="scroll-cue" href="#h-writing" aria-label="{{ i18n "recentPosts" }}"><svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+  <a class="scroll-cue" href="#{{ $s.experiences.section.id }}" aria-label="{{ $s.experiences.section.name }}"><svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
 </section>
 
 
@@ -88,97 +89,8 @@
 </section>
 {{- end }}
 
-{{- with $posts }}
-<section class="section writing-strip tone-light" aria-labelledby="h-writing">
-  <div class="wrap">
-    <div class="section-head">
-      <h2 class="section-title" id="h-writing">{{ i18n "recentPosts" }}</h2>
-      {{- with site.GetPage "/blog" }}<a class="more" href="{{ .RelPermalink }}">{{ i18n "allPosts" }} {{ partial "icon.html" "arrow" }}</a>{{ end }}
-    </div>
-    <ol class="post-strip">
-      {{- range $i, $p := first 4 . }}
-      <li style="--i: {{ $i }}">
-        <a href="{{ $p.RelPermalink }}">
-          <span class="thumb">{{ with partial "cover.html" $p }}{{ $t := .Fill "640x400 webp Center q78" }}<img src="{{ $t.RelPermalink }}" width="320" height="200" alt="" loading="lazy" decoding="async">{{ else }}<span class="thumb-fallback" aria-hidden="true">{{ substr $p.Title 0 1 }}</span>{{ end }}</span>
-          <span class="pl-text">
-            <span class="pl-title">{{ $p.Title }}</span>
-            <span class="meta"><time datetime="{{ $p.Date.Format "2006-01-02" }}">{{ $p.Date.Format "2006.01.02" }}</time>{{ if ne $p.Language.Lang site.Language.Lang }} · {{ (partial "lang.html" $p.Language.Lang).label }}{{ end }}</span>
-          </span>
-        </a>
-      </li>
-      {{- end }}
-    </ol>
-  </div>
-</section>
-{{- end }}
-
-
-{{- with $author.focus }}
-{{- /* Tile field: writing, projects and tools drift past in rows around one centred statement. */}}
-{{- $items := slice -}}
-{{- range first 8 $posts }}{{ $img := "" }}{{ with partial "cover.html" . }}{{ $img = (.Fill "360x240 webp Center q74").RelPermalink }}{{ end }}{{ $items = $items | append (dict "t" .Title "u" .RelPermalink "img" $img "k" (i18n "blog")) }}{{ end -}}
-{{- range $s.projects.projects }}{{ $u := printf "#%s" $s.projects.section.id }}{{ with .links }}{{ with index . 0 }}{{ $u = .url }}{{ end }}{{ end }}{{ $items = $items | append (dict "t" .name "u" $u "img" "" "k" $s.projects.section.name) }}{{ end -}}
-{{- with site.GetPage "/tools" }}{{ range .RegularPages }}{{ $items = $items | append (dict "t" .Title "u" .RelPermalink "img" "" "k" .Parent.Title) }}{{ end }}{{ end -}}
-{{- $n := len $items -}}
-{{- $per := math.Ceil (div (float $n) 3) | int -}}
-<section class="tiles tone-dark" aria-labelledby="h-tiles" data-tiles>
-  <div class="tiles-field" aria-hidden="true">
-    {{- range $r := seq 0 2 }}
-    {{- $row := after (mul $r $per) $items | first $per }}
-    <div class="tiles-row{{ if eq (mod $r 2) 1 }} rev{{ end }}" style="--d: {{ add 70 (mul $r 12) }}s">
-      <div class="tiles-track">
-        {{- range $copy := seq 2 }}{{ range $row }}
-        <a class="tile{{ if .img }} has-img{{ end }}" href="{{ .u }}" tabindex="-1">{{ with .img }}<img src="{{ . }}" alt="" width="180" height="120" loading="lazy" decoding="async">{{ end }}<span class="tile-k">{{ .k }}</span><span class="tile-t">{{ .t }}</span></a>
-        {{- end }}{{ end }}
-      </div>
-    </div>
-    {{- end }}
-  </div>
-  <div class="tiles-center">
-    <h2 class="tiles-title" id="h-tiles">{{ .tiles }}</h2>
-    <p>{{ .tilesSub }}</p>
-  </div>
-</section>
-{{- end }}
-
-{{- with $s.projects }}{{ if .section.enable }}
-<section class="section tone-gray" id="{{ .section.id }}" aria-labelledby="h-{{ .section.id }}">
-  <div class="wrap">
-    <h2 class="section-title" id="h-{{ .section.id }}">{{ .section.name }}</h2>
-    {{- with .buttons }}
-    <div class="filters" role="group" aria-label="{{ i18n "tags" }}" data-filter-group="#{{ $s.projects.section.id }} .project">
-      {{- range $i, $b := . }}<button type="button" data-filter="{{ .filter }}" aria-pressed="{{ if eq $i 0 }}true{{ else }}false{{ end }}">{{ .name }}</button>{{ end }}
-    </div>
-    {{- end }}
-    <div class="cards two projects-grid">
-      {{- range $i, $_ := .projects }}
-      <article class="card project{{ if eq $i 0 }} featured{{ end }}" style="--i: {{ $i }}" data-tags="{{ delimit .tags " " }}">
-        <div class="project-head">
-        <p class="when">{{ .timeline }}{{ with .role }} · {{ . }}{{ end }}</p>
-        <h3>{{ .name }}</h3>
-        {{- with .highlight }}<p class="highlight">{{ . }}</p>{{ end }}
-        </div>
-        {{- if or .problem .approach .result }}
-        <dl class="par">
-          {{- with .problem }}<div><dt>{{ i18n "problem" }}</dt><dd>{{ . }}</dd></div>{{ end }}
-          {{- with .approach }}<div><dt>{{ i18n "approach" }}</dt><dd>{{ . }}</dd></div>{{ end }}
-          {{- with .result }}<div><dt>{{ i18n "result" }}</dt><dd>{{ . }}</dd></div>{{ end }}
-        </dl>
-        {{- else }}{{ with .summary }}<p>{{ . }}</p>{{ end }}{{ end }}
-        <div class="card-foot">
-          <ul class="chips small">{{ range .tags }}{{ if not (in (slice "tools" "research") .) }}<li>{{ . }}</li>{{ end }}{{ end }}</ul>
-          <span class="card-links">
-            {{- range .links }}<a class="card-link" href="{{ .url }}">{{ .name }}</a>{{ end }}
-            {{- with .repo }}<a class="card-link" href="{{ . }}">{{ partial "icon.html" "github" }} {{ i18n "code" }}</a>{{ end }}
-          </span>
-        </div>
-      </article>
-      {{- end }}
-    </div>
-  </div>
-</section>
-{{- end }}{{ end }}
-
+{{- /* Résumé order: experience, education and research first, then projects and skills; writing and
+   photos close the page. Keep partials/sections.html (header and footer links) in the same order. */}}
 {{- with $s.experiences }}{{ if .section.enable }}
 <section class="section tone-light" id="{{ .section.id }}" aria-labelledby="h-{{ .section.id }}">
   <div class="wrap">
@@ -203,19 +115,6 @@
       {{- end }}
       {{- end }}
     </ol>
-  </div>
-</section>
-{{- end }}{{ end }}
-
-{{- with $s.skills }}{{ if .section.enable }}
-<section class="section tone-dark" id="{{ .section.id }}" aria-labelledby="h-{{ .section.id }}">
-  <div class="wrap">
-    <h2 class="section-title" id="h-{{ .section.id }}">{{ .section.name }}</h2>
-    <dl class="skills">
-      {{- range $i, $_ := .skills }}
-      <div style="--i: {{ $i }}"><dt>{{ .name }}</dt><dd>{{ .summary }}</dd></div>
-      {{- end }}
-    </dl>
   </div>
 </section>
 {{- end }}{{ end }}
@@ -281,6 +180,108 @@
 </section>
 {{- end }}{{ end }}
 
+{{- with $author.focus }}
+{{- /* Tile field: writing, projects and tools drift past in rows around one centred statement. */}}
+{{- $items := slice -}}
+{{- range first 8 $posts }}{{ $img := "" }}{{ with partial "cover.html" . }}{{ $img = (.Fill "360x240 webp Center q74").RelPermalink }}{{ end }}{{ $items = $items | append (dict "t" .Title "u" .RelPermalink "img" $img "k" (i18n "blog")) }}{{ end -}}
+{{- range $s.projects.projects }}{{ $u := printf "#%s" $s.projects.section.id }}{{ with .links }}{{ with index . 0 }}{{ $u = .url }}{{ end }}{{ end }}{{ $items = $items | append (dict "t" .name "u" $u "img" "" "k" $s.projects.section.name) }}{{ end -}}
+{{- with site.GetPage "/tools" }}{{ $k := .Title }}{{ range .RegularPages | default (partial "section-pages.html" (dict "section" "tools")) }}{{ $items = $items | append (dict "t" .Title "u" .RelPermalink "img" "" "k" $k) }}{{ end }}{{ end -}}
+{{- $n := len $items -}}
+{{- $per := math.Ceil (div (float $n) 3) | int -}}
+<section class="tiles tone-dark" aria-labelledby="h-tiles" data-tiles>
+  <div class="tiles-field" aria-hidden="true">
+    {{- range $r := seq 0 2 }}
+    {{- $row := after (mul $r $per) $items | first $per }}
+    <div class="tiles-row{{ if eq (mod $r 2) 1 }} rev{{ end }}" style="--d: {{ add 70 (mul $r 12) }}s">
+      <div class="tiles-track">
+        {{- range $copy := seq 2 }}{{ range $row }}
+        <a class="tile{{ if .img }} has-img{{ end }}" href="{{ .u }}" tabindex="-1">{{ with .img }}<img src="{{ . }}" alt="" width="180" height="120" loading="lazy" decoding="async">{{ end }}<span class="tile-k">{{ .k }}</span><span class="tile-t">{{ .t }}</span></a>
+        {{- end }}{{ end }}
+      </div>
+    </div>
+    {{- end }}
+  </div>
+  <div class="tiles-center">
+    <h2 class="tiles-title" id="h-tiles">{{ .tiles }}</h2>
+    <p>{{ .tilesSub }}</p>
+  </div>
+</section>
+{{- end }}
+
+{{- with $s.projects }}{{ if .section.enable }}
+<section class="section tone-gray" id="{{ .section.id }}" aria-labelledby="h-{{ .section.id }}">
+  <div class="wrap">
+    <h2 class="section-title" id="h-{{ .section.id }}">{{ .section.name }}</h2>
+    {{- with .buttons }}
+    <div class="filters" role="group" aria-label="{{ i18n "tags" }}" data-filter-group="#{{ $s.projects.section.id }} .project">
+      {{- range $i, $b := . }}<button type="button" data-filter="{{ .filter }}" aria-pressed="{{ if eq $i 0 }}true{{ else }}false{{ end }}">{{ .name }}</button>{{ end }}
+    </div>
+    {{- end }}
+    <div class="cards two projects-grid">
+      {{- range $i, $_ := .projects }}
+      <article class="card project{{ if eq $i 0 }} featured{{ end }}" style="--i: {{ $i }}" data-tags="{{ delimit .tags " " }}">
+        <div class="project-head">
+        <p class="when">{{ .timeline }}{{ with .role }} · {{ . }}{{ end }}</p>
+        <h3>{{ .name }}</h3>
+        {{- with .highlight }}<p class="highlight">{{ . }}</p>{{ end }}
+        </div>
+        {{- if or .problem .approach .result }}
+        <dl class="par">
+          {{- with .problem }}<div><dt>{{ i18n "problem" }}</dt><dd>{{ . }}</dd></div>{{ end }}
+          {{- with .approach }}<div><dt>{{ i18n "approach" }}</dt><dd>{{ . }}</dd></div>{{ end }}
+          {{- with .result }}<div><dt>{{ i18n "result" }}</dt><dd>{{ . }}</dd></div>{{ end }}
+        </dl>
+        {{- else }}{{ with .summary }}<p>{{ . }}</p>{{ end }}{{ end }}
+        <div class="card-foot">
+          <ul class="chips small">{{ range .tags }}{{ if not (in (slice "tools" "research") .) }}<li>{{ . }}</li>{{ end }}{{ end }}</ul>
+          <span class="card-links">
+            {{- range .links }}<a class="card-link" href="{{ .url }}">{{ .name }}</a>{{ end }}
+            {{- with .repo }}<a class="card-link" href="{{ . }}">{{ partial "icon.html" "github" }} {{ i18n "code" }}</a>{{ end }}
+          </span>
+        </div>
+      </article>
+      {{- end }}
+    </div>
+  </div>
+</section>
+{{- end }}{{ end }}
+
+{{- with $s.skills }}{{ if .section.enable }}
+<section class="section tone-dark" id="{{ .section.id }}" aria-labelledby="h-{{ .section.id }}">
+  <div class="wrap">
+    <h2 class="section-title" id="h-{{ .section.id }}">{{ .section.name }}</h2>
+    <dl class="skills">
+      {{- range $i, $_ := .skills }}
+      <div style="--i: {{ $i }}"><dt>{{ .name }}</dt><dd>{{ .summary }}</dd></div>
+      {{- end }}
+    </dl>
+  </div>
+</section>
+{{- end }}{{ end }}
+
+{{- with $posts }}
+<section class="section writing-strip tone-light" aria-labelledby="h-writing">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 class="section-title" id="h-writing">{{ i18n "recentPosts" }}</h2>
+      {{- with site.GetPage "/blog" }}<a class="more" href="{{ .RelPermalink }}">{{ i18n "allPosts" }} {{ partial "icon.html" "arrow" }}</a>{{ end }}
+    </div>
+    <ol class="post-strip">
+      {{- range $i, $p := first 4 . }}
+      <li style="--i: {{ $i }}">
+        <a href="{{ $p.RelPermalink }}">
+          <span class="thumb">{{ with partial "cover.html" $p }}{{ $t := .Fill "640x400 webp Center q78" }}<img src="{{ $t.RelPermalink }}" width="320" height="200" alt="" loading="lazy" decoding="async">{{ else }}<span class="thumb-fallback" aria-hidden="true">{{ substr $p.Title 0 1 }}</span>{{ end }}</span>
+          <span class="pl-text">
+            <span class="pl-title">{{ $p.Title }}</span>
+            <span class="meta"><time datetime="{{ $p.Date.Format "2006-01-02" }}">{{ $p.Date.Format "2006.01.02" }}</time>{{ if ne $p.Language.Lang site.Language.Lang }} · {{ (partial "lang.html" $p.Language.Lang).label }}{{ end }}</span>
+          </span>
+        </a>
+      </li>
+      {{- end }}
+    </ol>
+  </div>
+</section>
+{{- end }}
 
 {{- with $author.focus }}{{ with site.GetPage "/album" }}
 {{- /* Album band: photos float at different depths and drift with the pointer and the scroll. */}}

@@ -1,0 +1,20 @@
+section:
+  name: Profil
+  id: about
+  enable: true
+  weight: 1
+  showOnNavbar: true
+  template: sections/about.html
+designation: "Psychologiestudium, quantitative Forschung und unabhängige Softwareentwicklung"
+company:
+  name: "Institut für Psychologie, Nationaluniversität Taiwan"
+  url: "https://www.ntu.edu.tw"
+summary: "Ich studiere im vierten Jahr Psychologie an der Nationaluniversität Taiwan, arbeite in einem Forschungslabor mit und werde mein Studium im Graduiertenprogramm für Psychologie derselben Universität fortsetzen. Meine Forschung geht von psychologischen Theorien aus und untersucht menschliche Interaktion mit mathematischen Modellen und quantitativen Methoden; meine Erfahrung umfasst Gespräche, Entscheidungen in Gruppen und Semantik im Sprachvergleich. Daneben entwickle ich eigenständig Apps und Softwarewerkzeuge: Ich gehe von einem echten Bedarf aus, prüfe Ideen anhand von Daten und verbessere sie in kurzen Zyklen. Außerdem habe ich eigenständig zwei KI-Automatisierungen aufgebaut: einen Wissenschaftskanal, der täglich neue Fachartikel in Kurzvideos umsetzt, und eine Werkzeugfabrik, die den Bedarf von Entwicklungsteams erkennt und passende Werkzeuge schreibt und testet."
+interests: "Im Mittelpunkt meiner Arbeit steht die Psychologie: Mit mathematischen Modellen und quantitativen Methoden untersuche ich menschliche Interaktion, Entscheidungen in Gruppen und dynamische Strukturen in Daten über Menschen. Diese Methoden setze ich zugleich in eigenständig entwickelten Apps, Softwarewerkzeugen und KI-Automatisierungen um."
+socialLinks:
+- name: GitHub
+  icon: "fab fa-github"
+  url: "https://github.com/chunyunglo"
+- name: LinkedIn
+  icon: "fab fa-linkedin"
+  url: "https://www.linkedin.com/in/chun-yung-yong-lo/"

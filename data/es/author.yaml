@@ -1,0 +1,32 @@
+name: "Chun-Yung Yong Lo"
+nickname: "Chun-Yung Yong Lo"
+greeting: "Hola, soy"
+image: images/author/avatar.jpg
+contactInfo:
+  github: chunyunglo
+  linkedin: chun-yung-yong-lo
+summary:
+- "Estudio Psicología en la Universidad Nacional de Taiwán y colaboro en un laboratorio de investigación."
+- "Estudio la interacción humana con modelos matemáticos y métodos cuantitativos, a partir de la psicología."
+- "Además de investigar, desarrollo de forma independiente aplicaciones y herramientas de software a partir de necesidades reales."
+- "Diseño productos de automatización con IA que funcionan por sí solos y pongo a prueba cada idea con datos."
+focus:
+  title: "Temas en los que trabajo"
+  lead: "Desplázate por la página para conocer mis líneas actuales de investigación y desarrollo."
+  items:
+  - name: "Dinámica de la conversación"
+    mark: Co
+    text: "Describir, a partir de transcripciones y series temporales, cómo las personas influyen unas en otras al conversar."
+  - name: "Decisión en grupo"
+    mark: Gr
+    text: "Analizar, con modelos computacionales, cómo el poder y los incentivos cambian las decisiones dentro de un grupo."
+  - name: "Semántica entre lenguas"
+    mark: Se
+    text: "Comparar las asociaciones de palabras y las estructuras semánticas de distintas lenguas."
+  - name: "Sistemas de automatización con IA"
+    mark: IA
+    text: "Diseñar procesos que detectan una necesidad y desarrollan, prueban y publican una herramienta de forma autónoma."
+  tiles: "De las preguntas de investigación a herramientas que funcionan solas"
+  tilesSub: "Aquí se reúnen artículos, proyectos y herramientas. Selecciona una tarjeta para abrirla."
+  album: "Fotos de viaje"
+  albumSub: "Las fotos flotan al mover el puntero o desplazar la página. Selecciona una para abrir los álbumes."

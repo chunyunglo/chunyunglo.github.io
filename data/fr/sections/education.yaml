@@ -1,0 +1,55 @@
+section:
+  name: Formation
+  id: education
+  template: sections/education.html
+  enable: true
+  weight: 5
+  showOnNavbar: true
+degrees:
+- name: "Licence de psychologie (B.S.)"
+  icon: fa-graduation-cap
+  timeframe: "2023 – aujourd’hui (diplôme prévu en 2027)"
+  institution:
+    name: "Université nationale de Taïwan"
+    url: "https://www.ntu.edu.tw"
+    logo: /images/sections/education/ntulogo.png
+  grade:
+    scale: GPA
+    achieved: 4.19
+    outOf: 4.3
+  takenCourses:
+    showGrades: false
+    collapseAfter: 4
+    courses:
+    - name: "Statistiques pour la psychologie"
+    - name: "Méthodes mathématiques en psychologie"
+    - name: "Méthodes expérimentales"
+    - name: "Plans d’expérience"
+    - name: "Psychométrie"
+    - name: "Psychologie cognitive"
+    - name: "Psychologie physiologique"
+    - name: "Robotique sociale"
+    - name: "Science computationnelle de l’esprit en interaction"
+    - name: "Systèmes de gestion de bases de données"
+  customSections:
+  - name: "Distinctions et financement"
+    content: |
+      * Projet de recherche de premier cycle du Conseil national des sciences et de la technologie (NSTC) (2026 – aujourd’hui)
+      * Prix d’excellence universitaire (Book Award) (2024)
+  - name: "Engagement universitaire et associatif"
+    content: |
+      * Direction des affaires académiques, Association des étudiants en psychologie (2023 – 2025)
+      * Équipe Formation et diffusion, EdYouth (2023 – 2024)
+- name: "Programme d’échange international"
+  icon: fa-graduation-cap
+  timeframe: 2026
+  institution:
+    name: "Monash University"
+    url: "https://www.monash.edu/"
+    logo: /images/sections/education/monashlogo.svg
+  customSections:
+  - name: "Résultats"
+    content: |
+      * Culture, Power and Difference : High Distinction
+      * True Happiness : High Distinction
+      * The Ethics of Artificial Intelligence : High Distinction

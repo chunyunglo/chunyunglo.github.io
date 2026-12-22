@@ -126,7 +126,7 @@ projects:
   role: 獨立建置與維護
   timeline: "2025 - 至今"
   highlight: 運用 AI 程式開發工具獨立完成建置
-  problem: "需要一個整合經歷、文章與相簿的中英雙語網站，並能在不修改程式碼的情況下持續更新內容。"
+  problem: "需要一個整合經歷、文章與相簿的多國語言網站，並能在不修改程式碼的情況下持續更新內容。"
   approach: "以 AI 程式開發工具建置本網站，並另外開發內容編輯器，支援撰寫文章與上傳相簿。"
   result: "網站持續維護中，文章與相簿皆透過此編輯器發布。"
   repo: "https://github.com/chunyunglo/chunyunglo.github.io"

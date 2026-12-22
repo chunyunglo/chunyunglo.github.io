@@ -1,0 +1,43 @@
+section:
+  name: Kenntnisse
+  id: skills
+  enable: true
+  weight: 4
+  showOnNavbar: true
+  filter: true
+buttons:
+- name: Alle
+  filter: all
+- name: "Programmierung und Daten"
+  filter: programming
+- name: "Sprache und Repräsentation"
+  filter: language
+- name: "Forschung und Modellierung"
+  filter: research
+skills:
+- name: "Datenaufbereitung und Datenanalyse"
+  summary: "Aufbereitung von Rohdaten, statistische Tests, Clusteranalysen und Vergleiche sowie Visualisierung der Ergebnisse, vor allem mit Python (Pandas, scikit-learn, statsmodels) und Google Sheets."
+  categories:
+  - programming
+  - research
+- name: "Prüfung und Qualitätssicherung"
+  summary: "Kontrolle der Richtigkeit von Daten und Ergebnissen vor jeder Schlussfolgerung, durch Vergleichsmodelle, Abgleich einzelner Datensätze und wiederholte Prüfungen."
+  categories:
+  - research
+- name: "Analyse von Texten und Gesprächen"
+  summary: "Auswertung großer Mengen von Texten und Gesprächen mit maschineller Sprachverarbeitung und großen Sprachmodellen, einschließlich semantischer Ähnlichkeit und ihrer Veränderung über die Zeit."
+  categories:
+  - language
+  - research
+- name: "Angewandte KI und Automatisierung"
+  summary: "Einsatz von Claude, ChatGPT und Gemini für Forschung, Texte und Datenorganisation; automatisierte Abläufe mit Diensten wie LINE und Google Sheets; Erstellung von Websites mit KI-gestützten Entwicklungswerkzeugen."
+  categories:
+  - programming
+- name: "Versuchsplanung und Datenerhebung"
+  summary: "Planung und Durchführung von Experimenten, Gewinnung und Terminplanung von Teilnehmenden; vertraut mit PsychoPy, Online-Experimenten, physiologischen Messungen mit BIOPAC und virtueller Realität."
+  categories:
+  - research
+- name: "Kommunikation und Sprachen"
+  summary: "Chinesisch (Mandarin) als Muttersprache; Englisch mit IELTS 7.5 und TOEIC 935. Erfahrung mit Vorträgen und Postern auf Fachtagungen sowie mit englischsprachiger Zusammenarbeit an einer Forschungseinrichtung im Ausland."
+  categories:
+  - language

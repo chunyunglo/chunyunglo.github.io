@@ -1,0 +1,61 @@
+section:
+  name: "Expérience"
+  id: experiences
+  enable: true
+  weight: 3
+  showOnNavbar: true
+experiences:
+- company:
+    name: "Computational Human-sociocultural Experimental Neuroscience Lab (CHEN Lab)"
+    url: "https://www.chenlaboratory.com"
+    location: "Taipei, Taïwan"
+    logo: /images/sections/experiences/chen-lab.png
+    overview: "Laboratoire du département de psychologie de l’Université nationale de Taïwan, consacré à l’étude computationnelle de l’esprit en interaction."
+  positions:
+  - designation: "Assistanat de recherche (premier cycle)"
+    start: 2025
+    responsibilities:
+    - "Construction, en Python, de chaînes d’analyse pour des données de conversation, de décision et d’expérimentation, du nettoyage à l’analyse statistique et à la visualisation."
+    - "Présentation orale (2025) et affiche (2026) en première signature aux congrès annuels de l’Association taïwanaise de psychologie, et participation à plusieurs présentations collectives."
+    - "Conduite d’expériences d’interaction en dyade et de réalité virtuelle, planification et suivi des participants, et automatisation des rappels."
+    - "Vérification des résultats par comparaison avec des modèles de référence et par des contrôles répétés, afin de garantir la fiabilité des conclusions."
+- company:
+    name: "Complex Human Data Hub"
+    location: "Melbourne, Australie"
+    logo: /images/sections/experiences/complex-human-data-hub.png
+    overview: "Centre de recherche interdisciplinaire consacré aux données humaines complexes."
+  positions:
+  - designation: "Stage de recherche"
+    start: 2026
+    end: 2026
+    responsibilities:
+    - "Stage de recherche obtenu à mon initiative pendant mon séjour d’échange et mené entièrement en anglais au sein d’une équipe internationale."
+    - "Développement d’une méthode d’estimation de l’équivalence sémantique entre des mots et leur traduction, à partir d’associations de mots en chinois et en anglais."
+    - "Publication d’une [démonstration](https://github.com/chunyunglo/two-bridges-demo) qui présente l’ensemble de la chaîne d’analyse sur des données synthétiques."
+- company:
+    name: "Association des étudiants en psychologie de l’Université nationale de Taïwan"
+    location: "Taipei, Taïwan"
+    logo: /images/sections/education/ntulogo.png
+    overview: "Organisation étudiante qui coordonne les activités universitaires et les échanges au sein du département."
+  positions:
+  - designation: "Direction des affaires académiques"
+    start: 2023
+    end: 2025
+    responsibilities:
+    - "Organisation et animation d’activités universitaires favorisant les échanges entre étudiants, chercheurs et praticiens."
+    - "Participation au noyau d’organisation des événements « Marcher avec le cancer » et « Rencontre avec Yi-Han Deng, cinéaste »."
+    - "Contribution à l’équipe vidéo du Festival des azalées en 2023, puis coordination de cette équipe en 2024."
+- company:
+    name: "EdYouth Taiwan Education Association"
+    url: "https://www.edyouth.org/"
+    location: "Taipei, Taïwan"
+    logo: /images/sections/experiences/edyouth.png
+    overview: "Association à but non lucratif, portée par des étudiants, qui œuvre pour l’éducation et le développement des talents."
+  positions:
+  - designation: "Membre de l’équipe Formation et diffusion"
+    start: 2023
+    end: 2024
+    responsibilities:
+    - "Conception et animation d’ateliers sur le portfolio d’apprentissage, la gestion du stress et l’état d’esprit de développement."
+    - "Participation à l’organisation d’un cycle de conférences d’été sur les études et l’accès à l’enseignement supérieur."
+    - "Participation à des actions de plaidoyer pour l’éducation, afin de faire connaître les besoins du terrain du point de vue des étudiants."

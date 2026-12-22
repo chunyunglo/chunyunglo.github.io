@@ -1,0 +1,20 @@
+section:
+  name: Perfil
+  id: about
+  enable: true
+  weight: 1
+  showOnNavbar: true
+  template: sections/about.html
+designation: "Estudios de Psicología, investigación cuantitativa y desarrollo independiente"
+company:
+  name: "Departamento de Psicología, Universidad Nacional de Taiwán"
+  url: "https://www.ntu.edu.tw"
+summary: "Curso el cuarto año de Psicología en la Universidad Nacional de Taiwán, colaboro en un laboratorio de investigación y continuaré mis estudios en el programa de posgrado en Psicología de la misma universidad. Mi investigación parte de la teoría psicológica y estudia la interacción humana con modelos matemáticos y métodos cuantitativos; mi experiencia abarca la conversación, la decisión en grupo y la semántica entre lenguas. Además, desarrollo de forma independiente aplicaciones y herramientas de software: parto de necesidades reales, pongo a prueba las ideas con datos e itero con rapidez. También he creado de forma independiente dos sistemas de automatización con IA: un canal de divulgación que cada día convierte nuevos artículos científicos en vídeos breves y una fábrica de herramientas que detecta necesidades de los desarrolladores y escribe y prueba las herramientas correspondientes."
+interests: "La psicología es el centro de mi trabajo: con modelos matemáticos y métodos cuantitativos estudio la interacción humana, la decisión en grupo y las estructuras dinámicas de los datos humanos. También llevo esos métodos a la práctica mediante el desarrollo independiente de aplicaciones, herramientas de software y productos de automatización con IA."
+socialLinks:
+- name: GitHub
+  icon: "fab fa-github"
+  url: "https://github.com/chunyunglo"
+- name: LinkedIn
+  icon: "fab fa-linkedin"
+  url: "https://www.linkedin.com/in/chun-yung-yong-lo/"

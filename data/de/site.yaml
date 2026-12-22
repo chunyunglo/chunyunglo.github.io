@@ -1,0 +1,17 @@
+copyright: "© 2026 Chun-Yung Yong Lo"
+metaTitle: "Chun-Yung Yong Lo | Unabhängige App- und Softwareentwicklung"
+description: "Chun-Yung Yong Lo entwickelt eigenständig Apps, Softwarewerkzeuge und KI-Automatisierungen, darunter Labmap, Wealth Ledger, Botlingo und Slatenote. Werdegang, Forschung, Projekte und Artikel."
+openGraph:
+  title: "Chun-Yung Yong Lo | Unabhängige App- und Softwareentwicklung"
+  type: website
+  description: "Portfolio von Chun-Yung Yong Lo: eigenständig entwickelte Apps, Softwarewerkzeuge und KI-Automatisierungen."
+  image: images/site/og-home-en.jpg
+  url: "https://chunyunglo.github.io/de/"
+knowsAbout:
+- App-Entwicklung
+- Softwareentwicklung
+- "Unabhängige Entwicklung"
+- "KI-gestützte Prozessautomatisierung"
+- "Quantitative Modellierung"
+- Computermodellierung
+- Datenanalyse

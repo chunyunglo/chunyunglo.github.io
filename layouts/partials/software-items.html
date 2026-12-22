@@ -24,13 +24,9 @@
 {{- end -}}
 {{- with site.GetPage "/projects/ntu-psych-atlas" -}}
   {{- $site := "https://ntu-psych-atlas.pages.dev/" -}}
-  {{- if eq site.Language.Lang "en" }}{{ $site = "https://ntu-psych-atlas.pages.dev/en/" }}{{ end -}}
-  {{- $items = $items | append (dict "@type" "WebApplication" "@id" (printf "%s#software" .Permalink) "name" (cond (eq site.Language.Lang "en") "NTU Psychology Atlas" "臺大心理系地圖") "url" $site "mainEntityOfPage" .Permalink "description" .Description "inLanguage" $lang "author" $person "creator" $person "sameAs" (slice "https://github.com/chunyunglo/ntu-psych-atlas")) -}}
+  {{- if ne site.Language.Lang "zh-tw" }}{{ $site = printf "https://ntu-psych-atlas.pages.dev/%s/" site.Language.Lang }}{{ end -}}
+  {{- $items = $items | append (dict "@type" "WebApplication" "@id" (printf "%s#software" .Permalink) "name" (i18n "atlasName") "url" $site "mainEntityOfPage" .Permalink "description" .Description "inLanguage" $lang "author" $person "creator" $person "sameAs" (slice "https://github.com/chunyunglo/ntu-psych-atlas")) -}}
 {{- end -}}
 {{- $bd := dict "@type" "WebApplication" "@id" "https://chunyunglo.github.io/behavior-decoded/#software" "name" "Behavior Decoded" "url" "https://chunyunglo.github.io/behavior-decoded/" "author" $person "creator" $person "sameAs" (slice "https://github.com/chunyunglo/paper-shorts" "https://www.youtube.com/@Human-_-Behavior-_-Decode" "https://www.instagram.com/human__behavior__decode/") -}}
-{{- if eq site.Language.Lang "en" -}}
-  {{- $bd = merge $bd (dict "description" "Behavior Decoded: interactive online simulations of models of human behavior, such as threshold, Schelling segregation and cumulative advantage models.") -}}
-{{- else -}}
-  {{- $bd = merge $bd (dict "description" "行為解碼 Behavior Decoded：門檻模型、Schelling 隔離模型、累積優勢模型等人類行為模型的線上互動模擬。") -}}
-{{- end -}}
+{{- $bd = merge $bd (dict "description" (i18n "behaviorDecodedDescription")) -}}
 {{- return ($items | append $bd) -}}

@@ -71,7 +71,7 @@
 {{- /* Structured data.
    Home: Person (#person) + WebSite + the apps and projects as SoftwareApplication / WebApplication.
    App and project pages: the matching software entry. Blog posts: BlogPosting.
-   Every @id is anchored on the default-language home URL so both languages describe one entity. */}}
+   Every @id is anchored on the default-language home URL so every language describes one entity. */}}
 {{- $root := partial "site-root.html" . -}}
 {{- $personID := printf "%s#person" $root -}}
 {{- $sameAs := slice (printf "https://github.com/%s" site.Params.github) (printf "https://www.linkedin.com/in/%s/" site.Params.linkedin) -}}
@@ -82,7 +82,8 @@
 {{- with $data.site.knowsAbout }}{{ $person = merge $person (dict "knowsAbout" .) }}{{ end -}}
 {{- if .IsHome }}
 {{- $software := partial "software-items.html" . -}}
-{{- $website := dict "@type" "WebSite" "@id" (printf "%s#website" $root) "url" $root "name" site.Title "inLanguage" (slice "zh-Hant-TW" "en") "publisher" (dict "@id" $personID) "about" (dict "@id" $personID) -}}
+{{- $codes := slice }}{{ range hugo.Sites }}{{ $codes = $codes | append (partial "lang.html" .Language.Lang).code }}{{ end -}}
+{{- $website := dict "@type" "WebSite" "@id" (printf "%s#website" $root) "url" $root "name" site.Title "inLanguage" $codes "publisher" (dict "@id" $personID) "about" (dict "@id" $personID) -}}
 <script type="application/ld+json">
 {{- dict "@context" "https://schema.org" "@graph" (append (slice (merge $person (dict "description" $desc )) $website) $software) | jsonify | safeJS -}}
 </script>

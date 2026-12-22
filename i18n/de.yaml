@@ -1,0 +1,69 @@
+skip: "Zum Inhalt springen"
+home: Startseite
+blog: Artikel
+allPosts: "Alle Artikel"
+allPublications: "Gesamte Forschung"
+recentPosts: "Neueste Artikel"
+readMore: Weiterlesen
+minRead: "{{ .Count }} Min. Lesezeit"
+toc: Inhalt
+tags: "Schlagwörter"
+taggedWith: Schlagwort
+prev: "Älterer Artikel"
+next: "Neuerer Artikel"
+backToBlog: "Zurück zu den Artikeln"
+toggleTheme: "Dunkelmodus umschalten"
+menu: "Menü"
+courses: "Ausgewählte Lehrveranstaltungen"
+present: heute
+noPosts: "Noch keine Artikel vorhanden."
+langNote: "Einige Seiten sind nur auf Chinesisch oder Englisch verfügbar."
+notFound: "Seite nicht gefunden"
+notFoundText: "Diese Seite wurde möglicherweise verschoben oder entfernt."
+backHome: "Zur Startseite"
+cv: Lebenslauf
+contact: Kontakt
+filterAll: Alle
+primaryNav: Hauptnavigation
+code: Code
+postNav: Artikelnavigation
+series: Artikelserie
+explore: "Zum Werdegang"
+album: Fotos
+albumIntro: "Meine Fotografien."
+photos: "{{ .Count }} Fotos"
+close: "Schließen"
+prevPhoto: "Vorheriges Foto"
+nextPhoto: "Nächstes Foto"
+noAlbums: "Noch keine Alben vorhanden."
+exhibition: Ausstellung
+works: Werke
+viewAlbum: "Album ansehen"
+nextAlbum: "Nächstes Album"
+end: Ende
+problem: Kontext
+approach: Methode
+result: Ergebnis
+nowTitle: Aktuell
+nowResearch: Forschung
+nowProject: "Neuestes Projekt"
+nowPub: "Neuester Beitrag"
+nowStudy: Studium
+tools: Werkzeuge
+viewWall: Fotowand
+viewTable: Tisch
+viewFilm: Diaschau
+viewModes: Ansicht
+shuffle: "Neu mischen"
+tableHint: "Ziehen Sie die Fotos, um sie zu verschieben, und wählen Sie eines aus, um es zu vergrößern."
+filmHint: "Wischen Sie zur Seite oder verwenden Sie die Pfeiltasten, um das Foto zu wechseln."
+zoomHint: "Wählen Sie das Foto aus, um es zu vergrößern."
+streamHint: "Mit dem Mauszeiger halten Sie die Fotos an; wählen Sie eines aus, um das Album zu öffnen."
+apps: Apps
+appsLearnMore: "Mehr erfahren"
+appsBack: "Alle Apps"
+footerMore: "Weitere Inhalte"
+tagDescription: "Artikel von Chun-Yung Yong Lo mit dem Schlagwort „%s“."
+language: Sprache
+atlasName: "NTU Psych Atlas"
+behaviorDecodedDescription: "Behavior Decoded: interaktive Online-Simulationen von Modellen menschlichen Verhaltens, etwa Schwellenwertmodelle, das Segregationsmodell von Schelling und Modelle des kumulativen Vorteils."

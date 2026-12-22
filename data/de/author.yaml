@@ -1,0 +1,32 @@
+name: "Chun-Yung Yong Lo"
+nickname: "Chun-Yung Yong Lo"
+greeting: "Hallo, ich bin"
+image: images/author/avatar.jpg
+contactInfo:
+  github: chunyunglo
+  linkedin: chun-yung-yong-lo
+summary:
+- "Ich studiere Psychologie an der Nationaluniversität Taiwan und arbeite in einem Forschungslabor mit."
+- "Ausgehend von der Psychologie untersuche ich menschliche Interaktion mit mathematischen Modellen und quantitativen Methoden."
+- "Neben der Forschung entwickle ich eigenständig Apps und Softwarewerkzeuge, die von einem echten Bedarf ausgehen."
+- "Ich entwerfe KI-Automatisierungen, die selbstständig laufen, und prüfe jede Idee anhand von Daten."
+focus:
+  title: "Woran ich arbeite"
+  lead: "Scrollen Sie weiter, um meine aktuellen Schwerpunkte in Forschung und Entwicklung kennenzulernen."
+  items:
+  - name: "Dynamik von Gesprächen"
+    mark: Ge
+    text: "Anhand von Transkripten und Zeitreihen beschreiben, wie Menschen einander im Gespräch beeinflussen."
+  - name: "Entscheidungen in Gruppen"
+    mark: Gr
+    text: "Mit Computermodellen analysieren, wie Macht und Anreize Entscheidungen in Gruppen verändern."
+  - name: "Semantik im Sprachvergleich"
+    mark: Se
+    text: "Wortassoziationen und semantische Strukturen verschiedener Sprachen vergleichen."
+  - name: KI-Automatisierung
+    mark: KI
+    text: "Abläufe entwerfen, die einen Bedarf erkennen und ein Werkzeug selbstständig entwickeln, testen und veröffentlichen."
+  tiles: "Von Forschungsfragen zu Werkzeugen, die selbstständig arbeiten"
+  tilesSub: "Hier finden Sie Artikel, Projekte und Werkzeuge. Wählen Sie eine Karte aus, um sie zu öffnen."
+  album: "Fotos von unterwegs"
+  albumSub: "Die Fotos bewegen sich mit dem Mauszeiger und beim Scrollen. Wählen Sie eines aus, um die Alben zu öffnen."

@@ -1,0 +1,20 @@
+section:
+  name: "プロフィール"
+  id: about
+  enable: true
+  weight: 1
+  showOnNavbar: true
+  template: sections/about.html
+designation: "心理学科学生・定量研究・個人開発者"
+company:
+  name: "国立台湾大学心理学科"
+  url: "https://www.ntu.edu.tw"
+summary: "国立台湾大学心理学科の4年生で、研究室で研究助手を務めています。卒業後は同大学の心理学研究所（大学院）に進学します。研究では心理学の理論を基盤に、数理モデルと定量的手法を用いて人と人との相互作用を探究しており、対話の相互作用、集団の意思決定、言語間の意味比較に携わってきました。研究のかたわら、個人開発者としても活動しています。実際のニーズを出発点とし、データで仮説を検証しながら素早く改善することを心がけ、アプリやソフトウェアツールを開発してきました。また、二つの AI 自動化システムを一人で構築しました。一つは新しい論文を毎日ショート動画にして届ける科学チャンネル、もう一つは開発者のニーズを自ら見つけ、ツールを作成してテストするツール工場です。"
+interests: "心理学を軸に、数理モデルと定量的手法を用いて、人と人との相互作用、集団の意思決定、そして人間のデータに潜む動的な構造を探究しています。同時に個人開発者として、研究の手法をアプリ、ソフトウェアツール、AI 自動化プロダクトとして形にしています。"
+socialLinks:
+- name: GitHub
+  icon: "fab fa-github"
+  url: "https://github.com/chunyunglo"
+- name: LinkedIn
+  icon: "fab fa-linkedin"
+  url: "https://www.linkedin.com/in/chun-yung-yong-lo/"

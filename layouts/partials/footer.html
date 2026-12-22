@@ -1,5 +1,4 @@
 {{- $data := partial "data.html" . -}}
-{{- $s := $data.sections -}}
 {{- $home := site.Home.RelPermalink -}}
 <footer class="site-footer">
   <div class="wrap">
@@ -7,7 +6,7 @@
       <div>
         <h2>{{ $data.author.name }}</h2>
         <ul>
-          {{- range where (slice $s.about $s.projects $s.experiences $s.skills $s.education $s.publications) "section.enable" true }}
+          {{- range where (partial "sections.html" .) "section.enable" true }}
           <li><a href="{{ if and (eq .section.id "publications") (site.GetPage "/publications") }}{{ (site.GetPage "/publications").RelPermalink }}{{ else }}{{ $home }}#{{ .section.id }}{{ end }}">{{ .section.name }}</a></li>
           {{- end }}
         </ul>

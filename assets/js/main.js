@@ -49,6 +49,18 @@ if (header && toggle && nav) {
 
 }
 
+// Language menu: close it on Escape, on a click elsewhere, and when focus moves on.
+const langMenu = document.querySelector('.lang-menu')
+if (langMenu) {
+  document.addEventListener('click', (e) => { if (!langMenu.contains(e.target)) langMenu.open = false })
+  langMenu.addEventListener('focusout', (e) => { if (e.relatedTarget && !langMenu.contains(e.relatedTarget)) langMenu.open = false })
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape' || !langMenu.open) return
+    langMenu.open = false
+    langMenu.querySelector('summary').focus()
+  })
+}
+
 // Typing carousel for the summary lines.
 const typed = document.querySelector('.typed')
 if (typed && !reduceMotion) {

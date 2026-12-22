@@ -1,0 +1,3 @@
+{{- /* Profile sections in résumé order, shared by the header, the footer and (in the same order) the home page. */ -}}
+{{- $s := (partial "data.html" .).sections -}}
+{{- return (slice $s.about $s.experiences $s.education $s.publications $s.projects $s.skills) -}}

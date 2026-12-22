@@ -1,0 +1,55 @@
+section:
+  name: "Formación"
+  id: education
+  template: sections/education.html
+  enable: true
+  weight: 5
+  showOnNavbar: true
+degrees:
+- name: "Grado en Psicología (B.S.)"
+  icon: fa-graduation-cap
+  timeframe: "2023 – actualidad (graduación prevista en 2027)"
+  institution:
+    name: "Universidad Nacional de Taiwán"
+    url: "https://www.ntu.edu.tw"
+    logo: /images/sections/education/ntulogo.png
+  grade:
+    scale: GPA
+    achieved: 4.19
+    outOf: 4.3
+  takenCourses:
+    showGrades: false
+    collapseAfter: 4
+    courses:
+    - name: "Estadística para psicología"
+    - name: "Métodos matemáticos en psicología"
+    - name: "Métodos experimentales"
+    - name: "Diseño de experimentos"
+    - name: "Psicometría"
+    - name: "Psicología cognitiva"
+    - name: "Psicología fisiológica"
+    - name: "Robótica social"
+    - name: "Ciencia computacional de la mente en interacción"
+    - name: "Sistemas de gestión de bases de datos"
+  customSections:
+  - name: "Distinciones y financiación"
+    content: |
+      * Proyecto de investigación de grado del Consejo Nacional de Ciencia y Tecnología (NSTC) (2026 – actualidad)
+      * Premio a la excelencia académica (Book Award) (2024)
+  - name: "Actividad académica y comunitaria"
+    content: |
+      * Dirección de Asuntos Académicos, Asociación de Estudiantes de Psicología (2023 – 2025)
+      * Equipo de Formación y Difusión, EdYouth (2023 – 2024)
+- name: "Programa de intercambio internacional"
+  icon: fa-graduation-cap
+  timeframe: 2026
+  institution:
+    name: "Monash University"
+    url: "https://www.monash.edu/"
+    logo: /images/sections/education/monashlogo.svg
+  customSections:
+  - name: "Resultados académicos"
+    content: |
+      * Culture, Power and Difference: High Distinction
+      * True Happiness: High Distinction
+      * The Ethics of Artificial Intelligence: High Distinction

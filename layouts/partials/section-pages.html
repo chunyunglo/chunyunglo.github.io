@@ -1,0 +1,17 @@
+{{- /* Pages of one section in the current language, plus pages that have no version in it.
+   Those are borrowed from English first, then from Chinese, so each page is listed once.
+   Call with (dict "section" "blog"). */ -}}
+{{- $section := .section -}}
+{{- $lang := site.Language.Lang -}}
+{{- $pages := where site.RegularPages "Section" $section -}}
+{{- range $src := slice "en" "zh-tw" -}}
+  {{- range hugo.Sites -}}
+    {{- if and (eq .Language.Lang $src) (ne $src $lang) -}}
+      {{- range where .RegularPages "Section" $section -}}
+        {{- $langs := slice }}{{ range .AllTranslations }}{{ $langs = $langs | append .Language.Lang }}{{ end -}}
+        {{- if not (or (in $langs $lang) (and (eq $src "zh-tw") (in $langs "en"))) }}{{ $pages = $pages | append . }}{{ end -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return sort $pages "Date" "desc" -}}

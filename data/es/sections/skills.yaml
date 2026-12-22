@@ -1,0 +1,43 @@
+section:
+  name: Competencias
+  id: skills
+  enable: true
+  weight: 4
+  showOnNavbar: true
+  filter: true
+buttons:
+- name: Todas
+  filter: all
+- name: "Programación y datos"
+  filter: programming
+- name: "Lenguaje y representación"
+  filter: language
+- name: "Investigación y modelización"
+  filter: research
+skills:
+- name: "Tratamiento y análisis de datos"
+  summary: "Preparación de datos en bruto, pruebas estadísticas, agrupamiento, análisis comparativos y visualización de resultados, principalmente con Python (Pandas, scikit-learn, statsmodels) y Google Sheets."
+  categories:
+  - programming
+  - research
+- name: "Verificación y control de calidad"
+  summary: "Comprobación de la exactitud de los datos y los resultados antes de extraer conclusiones, mediante modelos de referencia, revisión registro a registro y controles repetidos."
+  categories:
+  - research
+- name: "Análisis de textos y conversaciones"
+  summary: "Análisis de grandes volúmenes de textos y conversaciones con procesamiento del lenguaje natural y grandes modelos de lenguaje, incluidas la similitud semántica y su evolución en el tiempo."
+  categories:
+  - language
+  - research
+- name: "IA aplicada y automatización"
+  summary: "Uso de Claude, ChatGPT y Gemini en la investigación, la redacción y la organización de datos; automatización de procesos que conectan servicios como LINE y Google Sheets; creación de sitios web con herramientas de desarrollo asistidas por IA."
+  categories:
+  - programming
+- name: "Diseño experimental y recogida de datos"
+  summary: "Diseño y realización de experimentos, captación y programación de participantes; dominio de PsychoPy, experimentos en línea, registro fisiológico con BIOPAC y realidad virtual."
+  categories:
+  - research
+- name: "Comunicación e idiomas"
+  summary: "Chino mandarín como lengua materna; inglés acreditado con IELTS 7.5 y TOEIC 935. Experiencia en presentaciones orales y pósteres en congresos, y en colaboración en inglés en una institución de investigación en el extranjero."
+  categories:
+  - language

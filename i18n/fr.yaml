@@ -1,0 +1,69 @@
+skip: "Aller au contenu"
+home: Accueil
+blog: Articles
+allPosts: "Tous les articles"
+allPublications: "Toute la recherche"
+recentPosts: "Articles récents"
+readMore: "Lire la suite"
+minRead: "{{ .Count }} min de lecture"
+toc: Sommaire
+tags: "Étiquettes"
+taggedWith: "Étiquette"
+prev: "Article précédent"
+next: "Article suivant"
+backToBlog: "Retour aux articles"
+toggleTheme: "Activer ou désactiver le mode sombre"
+menu: Menu
+courses: "Principaux cours suivis"
+present: "aujourd’hui"
+noPosts: "Aucun article pour le moment."
+langNote: "Certaines pages ne sont disponibles qu’en chinois ou en anglais."
+notFound: "Page introuvable"
+notFoundText: "Cette page a peut-être été déplacée ou supprimée."
+backHome: "Retour à l’accueil"
+cv: CV
+contact: Contact
+filterAll: Tout
+primaryNav: "Navigation principale"
+code: Code
+postNav: "Navigation entre les articles"
+series: "Série d’articles"
+explore: "Voir mon parcours"
+album: Photos
+albumIntro: "Mes photographies."
+photos: "{{ .Count }} photos"
+close: Fermer
+prevPhoto: "Photo précédente"
+nextPhoto: "Photo suivante"
+noAlbums: "Aucun album pour le moment."
+exhibition: Exposition
+works: "Œuvres"
+viewAlbum: "Voir l’album"
+nextAlbum: "Album suivant"
+end: Fin
+problem: Contexte
+approach: "Méthode"
+result: "Résultat"
+nowTitle: "En ce moment"
+nowResearch: Recherche
+nowProject: "Projet récent"
+nowPub: "Présentation récente"
+nowStudy: "Études"
+tools: Outils
+viewWall: Mur
+viewTable: Table
+viewFilm: Diaporama
+viewModes: "Mode d’affichage"
+shuffle: "Mélanger"
+tableHint: "Faites glisser les photos pour les déplacer et sélectionnez-en une pour l’agrandir."
+filmHint: "Balayez l’écran ou utilisez les flèches du clavier pour changer de photo."
+zoomHint: "Sélectionnez la photo pour l’agrandir."
+streamHint: "Survolez les photos pour les arrêter et sélectionnez-en une pour ouvrir son album."
+apps: Applications
+appsLearnMore: "En savoir plus"
+appsBack: "Toutes les applications"
+footerMore: "À découvrir"
+tagDescription: "Articles de Chun-Yung Yong Lo portant l’étiquette « %s »."
+language: Langue
+atlasName: "Atlas de la psychologie de l’Université nationale de Taïwan"
+behaviorDecodedDescription: "Behavior Decoded : simulations interactives en ligne de modèles du comportement humain, comme les modèles de seuil, la ségrégation de Schelling et l’avantage cumulatif."

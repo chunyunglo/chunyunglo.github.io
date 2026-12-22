@@ -12,7 +12,7 @@ This repository contains the source code for a professional portfolio website de
 - **Theme**: Custom layouts in `layouts/` (no external theme, Node.js, or Go modules)
 - **Deployment**: GitHub Actions → GitHub Pages
 - **Styling**: Single CSS file with cold Morandi color palette and dark mode
-- **Languages**: Traditional Chinese (zh-tw) and English
+- **Languages**: Traditional Chinese (zh-tw, default), English, Japanese, French, Spanish and German. Articles stay in the language they were written in
 
 ## Project Structure
 
@@ -23,7 +23,7 @@ This repository contains the source code for a professional portfolio website de
 ├── assets/               # CSS, JS, and images (processed by Hugo)
 ├── content/blog/         # Blog posts (Markdown)
 ├── data/                 # YAML data files for homepage sections
-├── i18n/                 # Interface strings (zh-tw / en)
+├── i18n/                 # Interface strings (one file per language)
 ├── layouts/              # Page templates
 └── hugo.yaml             # Hugo configuration
 ```
@@ -72,8 +72,9 @@ The site uses a custom cold Morandi color palette defined in `assets/css/main.cs
 
 ### Content Management
 
-- **Personal Info**: Edit `data/zh-tw/author.yaml` and `data/en/author.yaml`
-- **Sections**: Modify files in `data/zh-tw/sections/` and `data/en/sections/`
+- **Personal Info**: Edit `data/<lang>/author.yaml`
+- **Sections**: Modify files in `data/<lang>/sections/`; the section order is set in `layouts/partials/sections.html` and `layouts/index.html`
+- **Languages**: A change to the Chinese text has to be repeated in the other languages; the local editor only covers zh-tw and en
 - **Site Config**: Update `hugo.yaml` for global settings
 
 ### Writing Blog Posts

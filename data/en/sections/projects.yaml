@@ -126,7 +126,7 @@ projects:
   role: Independently built and maintained
   timeline: "2025 - present"
   highlight: Built independently with AI-assisted development tools
-  problem: "Needed a bilingual site combining experience, writing, and photo albums that could be updated without editing code."
+  problem: "Needed a multilingual site combining experience, writing, and photo albums that could be updated without editing code."
   approach: "Built this site with AI-assisted development tools and developed a companion editor for writing posts and uploading albums."
   result: "The site is actively maintained, with all posts and albums published through the editor."
   repo: "https://github.com/chunyunglo/chunyunglo.github.io"

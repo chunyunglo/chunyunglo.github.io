@@ -1,0 +1,126 @@
+section:
+  name: "研究と発表"
+  id: publications
+  enable: true
+  weight: 6
+  showOnNavbar: true
+publications:
+- title: "Does Watching Together Shape How We Remember? Semantic Structure in Shared Naturalistic Viewing Free Recall."
+  publishedIn:
+    name: "執筆中"
+    date: 2026
+  authors:
+  - name: "Lo, C.-Y. Y."
+  - name: "Chou, F.-C. B."
+  - name: "Chen, P.-H. A."
+  paper:
+    summary: "自然な映像の共同視聴を用いて、一緒に見ることが自由再生の意味構造をどのように形づくるかを検討します。"
+  categories:
+  - shared-experience
+  - language
+  tags:
+  - "In preparation"
+  - "Shared experience"
+  - NLP
+- title: "From watching together to thinking alike: Semantic convergence in shared experience."
+  publishedIn:
+    name: "台湾心理学会2025年次大会 口頭発表"
+    date: 2025
+    url: "https://www.tpa-tw.org"
+  authors:
+  - name: "Lo, C.-Y. Y."
+  - name: "Chou, F.-C. B."
+  - name: "Chang, C.-Y. E."
+  - name: "Wu, P.-Y. S."
+  - name: "Wang, T.-R. H."
+  - name: "Chen, P.-H. A."
+  paper:
+    summary: "経験を共有した後の対話において、意味がどのように収束していくかを検討します。"
+  categories:
+  - shared-experience
+  - language
+  tags:
+  - "Oral presentation"
+  - "Shared experience"
+  - NLP
+- title: "Incentives Shape How the Powerful and the Powerless Behave as Power Becomes Equal."
+  publishedIn:
+    name: "台湾心理学会2026年次大会（台湾・台中）"
+    date: 2026
+    url: "https://www.tpa-tw.org"
+  authors:
+  - name: "Lo, C.-Y. Y."
+  - name: "Chou, F.-C. B."
+  - name: "Chen, P.-H. A."
+  paper:
+    summary: "権力が次第に対等になるとき、権力を持つ人と持たない人が資源配分と相互作用の戦略をどのように調整するかを検討します。"
+  categories:
+  - decision
+  - computational-modeling
+  tags:
+  - "Conference presentation"
+  - "Decision making"
+  - "Computational modeling"
+- title: "When feeling and showing diverge: dissociable neural predictors of emotional valence."
+  publishedIn:
+    name: "台湾心理学会2026年次大会（台湾・台中）"
+    date: 2026
+    url: "https://www.tpa-tw.org"
+  authors:
+  - name: "Wang, T.-R. H."
+  - name: "Chou, F.-C. B."
+  - name: "Lo, C.-Y. Y."
+  - name: "Lin, C.-C. E."
+  - name: "Chen, P.-H. A."
+  paper:
+    summary: "感情の体験と表出が食い違うときに、感情価を区別して予測する神経指標を検討します。"
+  categories:
+  - affective-neuroscience
+  - neuroimaging
+  tags:
+  - "Conference presentation"
+  - "Affective neuroscience"
+  - Neuroimaging
+- title: "Using multivariate brain models to examine depression-related neural similarity during naturalistic viewing."
+  publishedIn:
+    name: "台湾心理学会2026年次大会（台湾・台中）"
+    date: 2026
+    url: "https://www.tpa-tw.org"
+  authors:
+  - name: "Chang, Y.-C. M."
+  - name: "Chou, F.-C. B."
+  - name: "Wang, T.-R. H."
+  - name: "Lo, C.-Y. Y."
+  - name: "Lin, C.-C. E."
+  - name: "Chen, P.-H. A."
+  paper:
+    summary: "多変量脳モデルを用いて、自然な映像の視聴中に見られる、抑うつに関連した神経活動の類似性を検討します。"
+  categories:
+  - depression
+  - neuroimaging
+  tags:
+  - "Conference presentation"
+  - Depression
+  - Neuroimaging
+- title: "The impact of group composition on discussion trajectories."
+  publishedIn:
+    name: "台湾心理学会2025年次大会（台湾・台南）"
+    date: 2025
+    url: "https://www.tpa-tw.org"
+  authors:
+  - name: "Wu, P.-Y. S."
+  - name: "Chou, F.-C. B."
+  - name: "Li, C.-C. J."
+  - name: "Lo, C.-Y. Y."
+  - name: "Chang, C.-Y. E."
+  - name: "Wang, T.-R. H."
+  - name: "Chen, P.-H. A."
+  paper:
+    summary: "集団の構成が議論の過程の動的な変化にどのように影響するかを検討します。"
+  categories:
+  - interaction
+  - time-series
+  tags:
+  - "Conference presentation"
+  - "Group interaction"
+  - "Time series"
