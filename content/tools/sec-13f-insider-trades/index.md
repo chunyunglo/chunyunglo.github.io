@@ -12,7 +12,7 @@ Get SEC EDGAR 13F institutional holdings or Form 4 insider trades as clean JSON 
 
 ## 價格
 
-US$0.03 每次 sec lookup completed. 透過你的 Apify 帳號按次計費，新帳號每月有免費額度。
+每完成一筆 SEC 查詢收費 US$0.03，透過你的 Apify 帳號按次計費，新帳號每月有免費額度。
 
 ## 範例
 

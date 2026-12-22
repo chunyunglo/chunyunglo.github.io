@@ -12,11 +12,11 @@ Watch PChome 24h products for price drops, restocks and target prices, and get n
 
 ## 價格
 
-US$0.003 每次 product or keyword checked. 透過你的 Apify 帳號按次計費，新帳號每月有免費額度。
+每檢查一個商品或關鍵字收費 US$0.003，透過你的 Apify 帳號按次計費，新帳號每月有免費額度。
 
 ## 範例
 
-輸入:
+輸入：
 
 ```json
 {
@@ -32,7 +32,7 @@ US$0.003 每次 product or keyword checked. 透過你的 Apify 帳號按次計�
 }
 ```
 
-輸出:
+輸出：
 
 ```json
 {

@@ -12,7 +12,7 @@ Resolve A, AAAA, MX, NS, TXT, SPF, DMARC and CAA records for up to 25 domains an
 
 ## 價格
 
-US$0.005 每次 domain batch checked. 透過你的 Apify 帳號按次計費，新帳號每月有免費額度。
+每檢查一批網域收費 US$0.005，透過你的 Apify 帳號按次計費，新帳號每月有免費額度。
 
 ## 範例
 

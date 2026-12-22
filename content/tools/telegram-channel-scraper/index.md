@@ -12,7 +12,7 @@ Telegram channel scraper that exports public posts, view counts, links and chann
 
 ## 價格
 
-US$0.001 每次 post or result row returned. 透過你的 Apify 帳號按次計費，新帳號每月有免費額度。
+每回傳一則貼文或一筆結果收費 US$0.001，透過你的 Apify 帳號按次計費，新帳號每月有免費額度。
 
 ## 範例
 

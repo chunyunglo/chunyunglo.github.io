@@ -12,7 +12,7 @@ Rank saved notes, preferences and project decisions against a question with BM25
 
 ## 價格
 
-US$0.002 每次 memory search performed. 透過你的 Apify 帳號按次計費，新帳號每月有免費額度。
+每次執行記憶搜尋收費 US$0.002，透過你的 Apify 帳號按次計費，新帳號每月有免費額度。
 
 ## 範例
 
