@@ -1264,3 +1264,6 @@ html:lang(de) :is(h1, h2, h3, dt) { hyphens: auto; hyphenate-limit-chars: 14 6 6
 .site-header.compact .lang-menu { order: 1; }
 .site-header.compact .nav-tools { justify-content: flex-end; }
 @media print { .lang-menu { display: none; } }
+
+/* Keep Chinese phrases together in card titles instead of splitting words across lines. */
+.post-card h2, .post-card h3, .tile-t, .tiles-title { word-break: keep-all; overflow-wrap: break-word; text-wrap: balance; }
