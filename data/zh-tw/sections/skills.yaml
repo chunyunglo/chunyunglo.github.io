@@ -1,5 +1,5 @@
 section:
-  name: 能力與工具
+  name: 技能
   id: skills
   enable: true
   weight: 4
