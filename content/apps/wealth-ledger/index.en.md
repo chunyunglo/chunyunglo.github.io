@@ -12,12 +12,12 @@ features:
 - "**Ledger**: record monthly income and spending; trades can update the share count and cost of the matching holding."
 - "**Appearance**: light, dark or follow-system themes. The interface is in Traditional Chinese."
 privacy: All data stays on your Mac and no account is required. The app opens with four sample entries that you can edit or delete.
-requires: Apple silicon Mac, macOS 11 or later, internet connection for price updates
-version: 1.0.0
-size: 175 MB
-downloadUrl: https://github.com/chunyunglo/chunyunglo.github.io/releases/download/wealth-ledger-v1.0.0/WealthLedger-1.0.0-arm64.dmg
-file: WealthLedger-1.0.0-arm64.dmg
-sha256: c976075fd78f8dadd58fb2c8810362d44ac01218b391cf9929f9dedcc4ea9dcd
+requires: "Mac with Apple silicon (M1 or later), macOS 11 or later, internet connection for price updates; Intel-based Macs are not supported"
+version: '1.1.0'
+size: "175 MB"
+downloadUrl: "https://github.com/chunyunglo/chunyunglo.github.io/releases/download/wealth-ledger-v1.1.0/WealthLedger-1.1.0-arm64.dmg"
+file: WealthLedger-1.1.0-arm64.dmg
+sha256: 08221e81c1635f15b76512154caee1935872fde0d97882e7c682ed67e4e5cdd4
 anchor: wealth-ledger
 competition:
   need: Taiwanese and US stocks, ETFs, foreign currencies and time deposits are often scattered across brokers, banks and spreadsheets. It is hard to see the whole asset allocation, upcoming dividend cash flow and monthly spending in one place, and prices and exchange rates must be updated by hand.

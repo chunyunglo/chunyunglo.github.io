@@ -12,12 +12,12 @@ features:
 - "**Journal** : enregistrez les revenus et dépenses du mois ; une transaction peut mettre à jour la quantité et le coût de la position correspondante."
 - "**Apparence** : thème clair, sombre ou identique à celui du système. L’interface est en chinois traditionnel."
 privacy: "Toutes les données restent sur votre Mac et aucun compte n’est nécessaire. L’application s’ouvre avec quatre exemples que vous pouvez modifier ou supprimer."
-requires: "Mac avec puce Apple, macOS 11 ou ultérieur, connexion internet pour l’actualisation des cours"
-version: 1.0.0
+requires: "Mac avec puce Apple (M1 ou ultérieur), macOS 11 ou ultérieur, connexion internet pour l’actualisation des cours ; les Mac à processeur Intel ne sont pas pris en charge"
+version: '1.1.0'
 size: "175 MB"
-downloadUrl: "https://github.com/chunyunglo/chunyunglo.github.io/releases/download/wealth-ledger-v1.0.0/WealthLedger-1.0.0-arm64.dmg"
-file: WealthLedger-1.0.0-arm64.dmg
-sha256: c976075fd78f8dadd58fb2c8810362d44ac01218b391cf9929f9dedcc4ea9dcd
+downloadUrl: "https://github.com/chunyunglo/chunyunglo.github.io/releases/download/wealth-ledger-v1.1.0/WealthLedger-1.1.0-arm64.dmg"
+file: WealthLedger-1.1.0-arm64.dmg
+sha256: 08221e81c1635f15b76512154caee1935872fde0d97882e7c682ed67e4e5cdd4
 anchor: wealth-ledger
 competition:
   need: "Actions taïwanaises et américaines, ETF, devises et dépôts à terme sont souvent répartis entre courtiers, banques et tableurs. Il est difficile de voir au même endroit la répartition du patrimoine, les dividendes à venir et les dépenses du mois, et les cours comme les taux de change doivent être actualisés à la main."

@@ -12,12 +12,12 @@ features:
 - "**Haushaltsbuch**: Erfassen Sie monatliche Einnahmen und Ausgaben; Käufe und Verkäufe können Stückzahl und Einstandskosten des zugehörigen Bestands aktualisieren."
 - "**Darstellung**: hell, dunkel oder wie im System eingestellt. Die Oberfläche ist auf traditionellem Chinesisch."
 privacy: "Alle Daten bleiben auf Ihrem Mac, und ein Konto ist nicht erforderlich. Beim ersten Start enthält die App vier Beispieleinträge, die Sie bearbeiten oder löschen können."
-requires: "Mac mit Apple-Chip, macOS 11 oder neuer, Internetverbindung für Kursaktualisierungen"
-version: 1.0.0
+requires: "Mac mit Apple-Chip (M1 oder neuer), macOS 11 oder neuer, Internetverbindung für Kursaktualisierungen; Macs mit Intel-Prozessor werden nicht unterstützt"
+version: '1.1.0'
 size: "175 MB"
-downloadUrl: "https://github.com/chunyunglo/chunyunglo.github.io/releases/download/wealth-ledger-v1.0.0/WealthLedger-1.0.0-arm64.dmg"
-file: WealthLedger-1.0.0-arm64.dmg
-sha256: c976075fd78f8dadd58fb2c8810362d44ac01218b391cf9929f9dedcc4ea9dcd
+downloadUrl: "https://github.com/chunyunglo/chunyunglo.github.io/releases/download/wealth-ledger-v1.1.0/WealthLedger-1.1.0-arm64.dmg"
+file: WealthLedger-1.1.0-arm64.dmg
+sha256: 08221e81c1635f15b76512154caee1935872fde0d97882e7c682ed67e4e5cdd4
 anchor: wealth-ledger
 competition:
   need: "Taiwanische und US-amerikanische Aktien, ETFs, Fremdwährungen und Festgeld sind oft auf Broker, Banken und Tabellen verteilt. Die gesamte Vermögensaufteilung, kommende Dividenden und die monatlichen Ausgaben an einem Ort zu sehen, ist schwierig, und Kurse und Wechselkurse müssen von Hand aktualisiert werden."

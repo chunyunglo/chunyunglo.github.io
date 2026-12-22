@@ -28,7 +28,7 @@ Overview: https://chunyunglo.github.io/apps/ (English: https://chunyunglo.github
 
 ### 資產帳本 Wealth Ledger
 - Page: https://chunyunglo.github.io/apps/wealth-ledger/ (English: https://chunyunglo.github.io/en/apps/wealth-ledger/)
-- Status: released (version 1.0.0). Download: https://github.com/chunyunglo/chunyunglo.github.io/releases/download/wealth-ledger-v1.0.0/WealthLedger-1.0.0-arm64.dmg
+- Status: released (version 1.1.0). Download: https://github.com/chunyunglo/chunyunglo.github.io/releases/download/wealth-ledger-v1.1.0/WealthLedger-1.1.0-arm64.dmg
 - What it does: personal finance app that brings together Taiwanese and US stocks, ETFs, foreign currencies and time deposits, refreshes prices and exchange rates automatically, and combines a dividend calendar with an everyday ledger.
 - Features: total assets and allocation converted to TWD with one-click amount hiding; market quotes and watchlists; dividend, interest, deposit maturity and earnings dates with estimated 12-month income; income and expense tracking linked to holdings; light, dark and system appearance; Traditional Chinese interface.
 - Requirements: Apple silicon Mac, macOS 11 or later, internet connection for price updates.

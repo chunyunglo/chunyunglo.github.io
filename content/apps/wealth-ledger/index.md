@@ -12,12 +12,12 @@ features:
 - "**記帳**：記錄每月收入與支出，買賣紀錄可同步更新持有部位的股數與成本。"
 - "**外觀**：提供淺色、深色與跟隨系統三種外觀，介面為繁體中文。"
 privacy: 所有資料只儲存在你的 Mac 上，不需要註冊帳號。首次開啟時會載入四筆範例資料，可直接修改或刪除。
-requires: Apple 晶片 Mac、macOS 11 以上，更新報價時需連接網路
-version: 1.0.0
-size: 175 MB
-downloadUrl: https://github.com/chunyunglo/chunyunglo.github.io/releases/download/wealth-ledger-v1.0.0/WealthLedger-1.0.0-arm64.dmg
-file: WealthLedger-1.0.0-arm64.dmg
-sha256: c976075fd78f8dadd58fb2c8810362d44ac01218b391cf9929f9dedcc4ea9dcd
+requires: "Apple 晶片（M1 及之後）Mac、macOS 11 以上，更新報價時需連接網路；不支援 Intel 處理器的 Mac"
+version: '1.1.0'
+size: "175 MB"
+downloadUrl: "https://github.com/chunyunglo/chunyunglo.github.io/releases/download/wealth-ledger-v1.1.0/WealthLedger-1.1.0-arm64.dmg"
+file: WealthLedger-1.1.0-arm64.dmg
+sha256: 08221e81c1635f15b76512154caee1935872fde0d97882e7c682ed67e4e5cdd4
 anchor: wealth-ledger
 competition:
   need: 台股、美股、ETF、外幣與定存常分散在不同券商、銀行與試算表中。個人很難在同一個地方看到整體資產配置、未來的配息現金流與每月收支，而且報價與匯率需要反覆手動更新。

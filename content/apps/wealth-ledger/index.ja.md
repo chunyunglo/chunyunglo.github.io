@@ -12,12 +12,12 @@ features:
 - "**家計簿**：毎月の収支を記録できます。売買の記録は、対応する保有銘柄の株数と取得価額に反映できます。"
 - "**外観**：ライト、ダーク、システム設定に合わせたテーマを選べます。画面は繁体字中国語で表示されます。"
 privacy: "データはすべて Mac に保存され、アカウントは必要ありません。初回起動時に表示される4件のサンプルは、編集や削除ができます。"
-requires: "Apple シリコン搭載の Mac、macOS 11 以降、価格の更新にはインターネット接続が必要"
-version: 1.0.0
+requires: "Apple シリコン（M1 以降）搭載の Mac、macOS 11 以降、価格の更新にはインターネット接続が必要。Intel プロセッサ搭載の Mac には対応していません"
+version: '1.1.0'
 size: "175 MB"
-downloadUrl: "https://github.com/chunyunglo/chunyunglo.github.io/releases/download/wealth-ledger-v1.0.0/WealthLedger-1.0.0-arm64.dmg"
-file: WealthLedger-1.0.0-arm64.dmg
-sha256: c976075fd78f8dadd58fb2c8810362d44ac01218b391cf9929f9dedcc4ea9dcd
+downloadUrl: "https://github.com/chunyunglo/chunyunglo.github.io/releases/download/wealth-ledger-v1.1.0/WealthLedger-1.1.0-arm64.dmg"
+file: WealthLedger-1.1.0-arm64.dmg
+sha256: 08221e81c1635f15b76512154caee1935872fde0d97882e7c682ed67e4e5cdd4
 anchor: wealth-ledger
 competition:
   need: "台湾株、米国株、ETF、外貨、定期預金は、証券会社、銀行、表計算ファイルに分散しがちです。資産配分の全体、今後の配当による入金、毎月の支出を一か所で確認することは難しく、価格や為替レートも手作業で更新しなければなりません。"

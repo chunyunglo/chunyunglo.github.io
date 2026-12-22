@@ -12,12 +12,12 @@ features:
 - "**Registro**: anota los ingresos y gastos de cada mes; las operaciones pueden actualizar el número de acciones y el coste de la inversión correspondiente."
 - "**Apariencia**: tema claro, oscuro o según el sistema. La interfaz está en chino tradicional."
 privacy: "Todos los datos permanecen en tu Mac y no se necesita ninguna cuenta. La aplicación se abre con cuatro ejemplos que puedes editar o eliminar."
-requires: "Mac con chip de Apple, macOS 11 o posterior, conexión a internet para actualizar los precios"
-version: 1.0.0
+requires: "Mac con chip de Apple (M1 o posterior), macOS 11 o posterior, conexión a internet para actualizar los precios; no es compatible con Mac con procesador Intel"
+version: '1.1.0'
 size: "175 MB"
-downloadUrl: "https://github.com/chunyunglo/chunyunglo.github.io/releases/download/wealth-ledger-v1.0.0/WealthLedger-1.0.0-arm64.dmg"
-file: WealthLedger-1.0.0-arm64.dmg
-sha256: c976075fd78f8dadd58fb2c8810362d44ac01218b391cf9929f9dedcc4ea9dcd
+downloadUrl: "https://github.com/chunyunglo/chunyunglo.github.io/releases/download/wealth-ledger-v1.1.0/WealthLedger-1.1.0-arm64.dmg"
+file: WealthLedger-1.1.0-arm64.dmg
+sha256: 08221e81c1635f15b76512154caee1935872fde0d97882e7c682ed67e4e5cdd4
 anchor: wealth-ledger
 competition:
   need: "Las acciones taiwanesas y estadounidenses, los ETF, las divisas y los depósitos a plazo suelen estar repartidos entre corredores, bancos y hojas de cálculo. Es difícil ver en un solo lugar la distribución del patrimonio, los próximos dividendos y los gastos del mes, y los precios y los tipos de cambio deben actualizarse a mano."
