@@ -1,12 +1,12 @@
 ---
-title: "網址安全檢查：釣魚連結掃描（URL Safety Checker）"
+title: "URL Safety Checker (Phishing Link Scanner)"
 date: 2026-12-13T01:27:39.075Z
-description: "每次呼叫最多檢查 100 個網址，檢查仿冒品牌網域、IP 主機、punycode、短網址與高風險頂級網域等釣魚或惡意軟體跡象，並為每個網址回傳風險分數與判定。離線啟發式檢查，不需要 API 金鑰。"
+description: "Check up to 100 URLs per call for phishing and malware warning signs such as lookalike brand domains, IP hosts, punycode, shorteners and risky TLDs. Returns a risk score and verdict per URL. Offline heuristics, no API key."
 slug: "url-safety-checker"
 keywords: ["url","safety","checker"]
 ---
 
-每次呼叫最多檢查 100 個網址，檢查仿冒品牌網域、IP 主機、punycode、短網址與高風險頂級網域等釣魚或惡意軟體跡象，並為每個網址回傳風險分數與判定。離線啟發式檢查，不需要 API 金鑰。
+Check up to 100 URLs per call for phishing and malware warning signs such as lookalike brand domains, IP hosts, punycode, shorteners and risky TLDs. Returns a risk score and verdict per URL. Offline heuristics, no API key.
 
 [在 Apify 上使用](https://apify.com/chun_yung_lo/url-safety-checker) · [GitHub 原始碼](https://github.com/chunyunglo/url-safety-checker)
 
@@ -16,7 +16,7 @@ US$0.001 每次 url checked. 透過你的 Apify 帳號按次計費，新帳號�
 
 ## 範例
 
-輸入：
+輸入:
 
 ```json
 {
@@ -26,7 +26,7 @@ US$0.001 每次 url checked. 透過你的 Apify 帳號按次計費，新帳號�
 }
 ```
 
-輸出：
+輸出:
 
 ```json
 {

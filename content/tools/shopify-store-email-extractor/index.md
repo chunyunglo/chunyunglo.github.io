@@ -1,12 +1,12 @@
 ---
-title: "Shopify 商店聯絡資訊擷取（Shopify Store Email Extractor）"
+title: "Shopify Store Email Extractor"
 date: 2026-12-15T01:41:20.270Z
-description: "貼上 Shopify 商店網址，取得每間商店公開的商業電子郵件、電話、社群連結、評分與幣別。會標示非 Shopify 的網站。"
+description: "Paste Shopify store URLs and get each store's public business emails, phone numbers, social links, ratings and currency. Flags non-Shopify sites."
 slug: "shopify-store-email-extractor"
 keywords: ["shopify","store","email","extractor"]
 ---
 
-貼上 Shopify 商店網址，取得每間商店公開的商業電子郵件、電話、社群連結、評分與幣別。會標示非 Shopify 的網站。
+Paste Shopify store URLs and get each store's public business emails, phone numbers, social links, ratings and currency. Flags non-Shopify sites.
 
 [在 Apify 上使用](https://apify.com/chun_yung_lo/shopify-store-email-extractor) · [GitHub 原始碼](https://github.com/chunyunglo/shopify-store-email-extractor)
 
@@ -16,7 +16,7 @@ US$0.004 每次 store analyzed. 透過你的 Apify 帳號按次計費，新帳�
 
 ## 範例
 
-輸入：
+輸入:
 
 ```json
 {
@@ -25,7 +25,7 @@ US$0.004 每次 store analyzed. 透過你的 Apify 帳號按次計費，新帳�
 }
 ```
 
-輸出：
+輸出:
 
 ```json
 {

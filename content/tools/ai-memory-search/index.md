@@ -1,22 +1,22 @@
 ---
-title: "AI 記憶搜尋與回憶 API（AI Memory Search and Recall API）"
+title: "AI Memory Search and Recall API"
 date: 2026-12-14T01:33:10.029Z
-description: "以 BM25 比對問題與已儲存的筆記、偏好和專案決策，為 Claude、ChatGPT、Cursor 或任何 MCP 代理回傳最相關的結果。無狀態，記憶由你自己傳入。"
+description: "Rank saved notes, preferences and project decisions against a question with BM25 and return the best matches for Claude, ChatGPT, Cursor or any MCP agent. Stateless, you pass the memories in."
 slug: "ai-memory-search"
 keywords: ["memory","search"]
 ---
 
-以 BM25 比對問題與已儲存的筆記、偏好和專案決策，為 Claude、ChatGPT、Cursor 或任何 MCP 代理回傳最相關的結果。無狀態，記憶由你自己傳入。
+Rank saved notes, preferences and project decisions against a question with BM25 and return the best matches for Claude, ChatGPT, Cursor or any MCP agent. Stateless, you pass the memories in.
 
 [在 Apify 上使用](https://apify.com/chun_yung_lo/ai-memory-search) · [GitHub 原始碼](https://github.com/chunyunglo/ai-memory-search)
 
 ## 價格
 
-每次執行記憶搜尋收費 US$0.002，透過你的 Apify 帳號按次計費，新帳號每月有免費額度。
+US$0.002 每次 memory search performed. 透過你的 Apify 帳號按次計費，新帳號每月有免費額度。
 
 ## 範例
 
-輸入：
+輸入:
 
 ```json
 {
@@ -55,7 +55,7 @@ keywords: ["memory","search"]
 }
 ```
 
-輸出：
+輸出:
 
 ```json
 {

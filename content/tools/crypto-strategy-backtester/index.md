@@ -1,12 +1,12 @@
 ---
-title: "加密貨幣回測工具：交易策略與夏普比率（Crypto Backtester）"
+title: "Crypto Backtester: Trading Strategy & Sharpe Ratio"
 date: 2026-12-10T01:32:44.882Z
-description: "對你提供的加密貨幣價格序列回測 SMA 交叉、動量或買進持有策略。避免前視偏誤、計入手續費，並回傳報酬、最大回撤、夏普比率，以及機率與校正夏普比率。"
+description: "Backtest SMA-cross, momentum or buy-and-hold on a crypto price series you supply. Look-ahead-safe, fees included, returns drawdown, Sharpe, Probabilistic and Deflated Sharpe Ratio."
 slug: "crypto-strategy-backtester"
 keywords: ["crypto","strategy","backtester"]
 ---
 
-對你提供的加密貨幣價格序列回測 SMA 交叉、動量或買進持有策略。避免前視偏誤、計入手續費，並回傳報酬、最大回撤、夏普比率，以及機率與校正夏普比率。
+Backtest SMA-cross, momentum or buy-and-hold on a crypto price series you supply. Look-ahead-safe, fees included, returns drawdown, Sharpe, Probabilistic and Deflated Sharpe Ratio.
 
 [在 Apify 上使用](https://apify.com/chun_yung_lo/crypto-strategy-backtester) · [GitHub 原始碼](https://github.com/chunyunglo/crypto-strategy-backtester)
 
@@ -16,7 +16,7 @@ US$0.01 每次 backtest completed. 透過你的 Apify 帳號按次計費，新�
 
 ## 範例
 
-輸入：
+輸入:
 
 ```json
 {
@@ -30,7 +30,7 @@ US$0.01 每次 backtest completed. 透過你的 Apify 帳號按次計費，新�
 }
 ```
 
-輸出：
+輸出:
 
 ```json
 {

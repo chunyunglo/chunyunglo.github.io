@@ -1,12 +1,12 @@
 ---
-title: "網站截圖 API 與變更偵測（Website Screenshot API & Change Detection）"
+title: "Website Screenshot API & Change Detection"
 date: 2026-12-01T09:54:46.874Z
-description: "擷取任何公開網頁網址（或原始 HTML）的 PNG 或 JPEG 截圖，並取得影像雜湊值，用來偵測排程執行之間的畫面變化。"
+description: "Capture a PNG or JPEG screenshot of any public web page URL (or raw HTML) and get an image hash to detect visual changes between scheduled runs."
 slug: "website-screenshot-change-detector"
 keywords: ["website","screenshot","change","detector"]
 ---
 
-擷取任何公開網頁網址（或原始 HTML）的 PNG 或 JPEG 截圖，並取得影像雜湊值，用來偵測排程執行之間的畫面變化。
+Capture a PNG or JPEG screenshot of any public web page URL (or raw HTML) and get an image hash to detect visual changes between scheduled runs.
 
 [在 Apify 上使用](https://apify.com/chun_yung_lo/website-screenshot-change-detector) · [GitHub 原始碼](https://github.com/chunyunglo/website-screenshot-change-detector)
 
@@ -16,7 +16,7 @@ US$0.006 每次 screenshot captured. 透過你的 Apify 帳號按次計費，新
 
 ## 範例
 
-輸入：
+輸入:
 
 ```json
 {
@@ -26,7 +26,7 @@ US$0.006 每次 screenshot captured. 透過你的 Apify 帳號按次計費，新
 }
 ```
 
-輸出：
+輸出:
 
 ```json
 {

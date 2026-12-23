@@ -1,22 +1,22 @@
 ---
-title: "PChome 降價追蹤：台灣降價提醒（PChome Price Tracker）"
+title: "PChome Price Tracker: Taiwan Price Drop Alerts"
 date: 2026-11-30T07:09:14.611Z
-description: "追蹤 PChome 24h 商品的降價、回補貨與目標價，並取得關鍵字的新上架商品。可排程執行，把變動的資料列寄到電子郵件、Slack 或 webhook。為人與 AI 代理（MCP）設計。"
+description: "Watch PChome 24h products for price drops, restocks and target prices, and get new listings for keywords. Schedule it and send the changed rows to email, Slack or a webhook. Built for people and AI agents (MCP)."
 slug: "taiwan-price-drop-monitor"
 keywords: ["taiwan","price","drop","monitor"]
 ---
 
-追蹤 PChome 24h 商品的降價、回補貨與目標價，並取得關鍵字的新上架商品。可排程執行，把變動的資料列寄到電子郵件、Slack 或 webhook。為人與 AI 代理（MCP）設計。
+Watch PChome 24h products for price drops, restocks and target prices, and get new listings for keywords. Schedule it and send the changed rows to email, Slack or a webhook. Built for people and AI agents (MCP).
 
 [在 Apify 上使用](https://apify.com/chun_yung_lo/taiwan-price-drop-monitor)
 
 ## 價格
 
-每檢查一個商品或關鍵字收費 US$0.003，透過你的 Apify 帳號按次計費，新帳號每月有免費額度。
+US$0.003 每次 product or keyword checked. 透過你的 Apify 帳號按次計費，新帳號每月有免費額度。
 
 ## 範例
 
-輸入：
+輸入:
 
 ```json
 {
@@ -32,7 +32,7 @@ keywords: ["taiwan","price","drop","monitor"]
 }
 ```
 
-輸出：
+輸出:
 
 ```json
 {

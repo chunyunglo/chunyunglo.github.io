@@ -1,22 +1,22 @@
 ---
-title: "DNS 查詢與網域風險檢查（DNS Lookup & Domain Risk Checker）"
+title: "DNS Lookup & Domain Risk Checker (MX, SPF, DMARC)"
 date: 2026-12-03T01:28:14.016Z
-description: "一次解析最多 25 個網域的 A、AAAA、MX、NS、TXT、SPF、DMARC 與 CAA 紀錄，並給出 0 到 100 分的風險評分，附上具體原因。為 AI 代理與自動化流程設計。"
+description: "Resolve A, AAAA, MX, NS, TXT, SPF, DMARC and CAA records for up to 25 domains and get a transparent 0-100 risk score with named reasons. Built for AI agents and automation."
 slug: "domain-dns-trust-checker"
 keywords: ["domain","dns","trust","checker"]
 ---
 
-一次解析最多 25 個網域的 A、AAAA、MX、NS、TXT、SPF、DMARC 與 CAA 紀錄，並給出 0 到 100 分的風險評分，附上具體原因。為 AI 代理與自動化流程設計。
+Resolve A, AAAA, MX, NS, TXT, SPF, DMARC and CAA records for up to 25 domains and get a transparent 0-100 risk score with named reasons. Built for AI agents and automation.
 
 [在 Apify 上使用](https://apify.com/chun_yung_lo/domain-dns-trust-checker) · [GitHub 原始碼](https://github.com/chunyunglo/domain-dns-trust-checker)
 
 ## 價格
 
-每檢查一批網域收費 US$0.005，透過你的 Apify 帳號按次計費，新帳號每月有免費額度。
+US$0.005 每次 domain batch checked. 透過你的 Apify 帳號按次計費，新帳號每月有免費額度。
 
 ## 範例
 
-輸入：
+輸入:
 
 ```json
 {
@@ -27,7 +27,7 @@ keywords: ["domain","dns","trust","checker"]
 }
 ```
 
-輸出：
+輸出:
 
 ```json
 {

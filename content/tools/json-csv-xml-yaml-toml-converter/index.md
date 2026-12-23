@@ -1,12 +1,12 @@
 ---
-title: "JSON、YAML、XML、TOML 與 CSV 格式轉換（JSON to YAML, XML, TOML & CSV Converter）"
+title: "JSON to YAML, XML, TOML & CSV Converter"
 date: 2026-11-28T22:49:57.835Z
-description: "一次在 JSON、JSON Lines、CSV、XML、YAML 與 TOML 之間轉換文字。貼上資料、選擇來源與目標格式，即可取得轉換後的文字，也能作為 AI 代理的 MCP 工具使用。"
+description: "Convert text between JSON, JSON Lines, CSV, XML, YAML and TOML in one call. Paste the data, pick the source and target format, get the converted text. Also works as an MCP tool for AI agents."
 slug: "json-csv-xml-yaml-toml-converter"
 keywords: ["json","csv","xml","yaml"]
 ---
 
-一次在 JSON、JSON Lines、CSV、XML、YAML 與 TOML 之間轉換文字。貼上資料、選擇來源與目標格式，即可取得轉換後的文字，也能作為 AI 代理的 MCP 工具使用。
+Convert text between JSON, JSON Lines, CSV, XML, YAML and TOML in one call. Paste the data, pick the source and target format, get the converted text. Also works as an MCP tool for AI agents.
 
 [在 Apify 上使用](https://apify.com/chun_yung_lo/json-csv-xml-yaml-toml-converter) · [GitHub 原始碼](https://github.com/chunyunglo/json-csv-xml-yaml-toml-converter)
 
@@ -16,7 +16,7 @@ US$0.002 每次 data converted. 透過你的 Apify 帳號按次計費，新帳�
 
 ## 範例
 
-輸入：
+輸入:
 
 ```json
 {
@@ -26,7 +26,7 @@ US$0.002 每次 data converted. 透過你的 Apify 帳號按次計費，新帳�
 }
 ```
 
-輸出：
+輸出:
 
 ```json
 {

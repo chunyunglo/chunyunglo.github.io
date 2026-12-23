@@ -1,12 +1,12 @@
 ---
-title: "歐盟增值稅號驗證與 LEI 公司查詢（VAT Number Validator & LEI Company Lookup）"
+title: "VAT Number Validator (VIES) & LEI Company Lookup"
 date: 2026-12-05T01:28:31.460Z
-description: "在交易前驗證公司。對照 VIES 驗證歐盟增值稅號，在 GLEIF 查詢 LEI 紀錄，或依公司名稱搜尋。每次呼叫最多批次檢查 50 筆，每列都有狀態欄位。"
+description: "Verify companies before doing business. Validate EU VAT numbers against VIES, look up LEI records in GLEIF, or search companies by name. Batch up to 50 checks per call, with a status field on every row."
 slug: "vat-lei-company-verification"
 keywords: ["vat","lei","company","verification"]
 ---
 
-在交易前驗證公司。對照 VIES 驗證歐盟增值稅號，在 GLEIF 查詢 LEI 紀錄，或依公司名稱搜尋。每次呼叫最多批次檢查 50 筆，每列都有狀態欄位。
+Verify companies before doing business. Validate EU VAT numbers against VIES, look up LEI records in GLEIF, or search companies by name. Batch up to 50 checks per call, with a status field on every row.
 
 [在 Apify 上使用](https://apify.com/chun_yung_lo/vat-lei-company-verification) · [GitHub 原始碼](https://github.com/chunyunglo/vat-lei-company-verification)
 
@@ -16,7 +16,7 @@ US$0.002 每次 entity checked. 透過你的 Apify 帳號按次計費，新帳�
 
 ## 範例
 
-輸入：
+輸入:
 
 ```json
 {
@@ -27,7 +27,7 @@ US$0.002 每次 entity checked. 透過你的 Apify 帳號按次計費，新帳�
 }
 ```
 
-輸出：
+輸出:
 
 ```json
 {

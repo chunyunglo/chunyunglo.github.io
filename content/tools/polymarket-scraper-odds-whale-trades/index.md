@@ -1,12 +1,12 @@
 ---
-title: "Polymarket 爬蟲：賠率、大戶交易與排行榜（Polymarket Scraper）"
+title: "Polymarket Scraper: Odds, Whale Trades & Leaderboard"
 date: 2026-12-13T01:32:00.864Z
-description: "從 Polymarket 免費的公開 API 取得即時市場賠率、大額交易與交易者排行榜，輸出乾淨的 JSON。不需寫程式，為 AI 代理設計。"
+description: "Get live Polymarket market odds, large whale trades and trader leaderboards as clean JSON from Polymarket's free public APIs. No code needed, built for AI agents."
 slug: "polymarket-scraper-odds-whale-trades"
 keywords: ["polymarket","scraper","odds","whale"]
 ---
 
-從 Polymarket 免費的公開 API 取得即時市場賠率、大額交易與交易者排行榜，輸出乾淨的 JSON。不需寫程式，為 AI 代理設計。
+Get live Polymarket market odds, large whale trades and trader leaderboards as clean JSON from Polymarket's free public APIs. No code needed, built for AI agents.
 
 [在 Apify 上使用](https://apify.com/chun_yung_lo/polymarket-scraper-odds-whale-trades) · [GitHub 原始碼](https://github.com/chunyunglo/polymarket-scraper-odds-whale-trades)
 
@@ -16,7 +16,7 @@ US$0.005 每次 polymarket query. 透過你的 Apify 帳號按次計費，新帳
 
 ## 範例
 
-輸入：
+輸入:
 
 ```json
 {
@@ -49,7 +49,7 @@ US$0.005 每次 polymarket query. 透過你的 Apify 帳號按次計費，新帳
 }
 ```
 
-輸出：
+輸出:
 
 ```json
 {

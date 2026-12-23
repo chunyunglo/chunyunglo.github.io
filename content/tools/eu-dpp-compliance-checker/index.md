@@ -1,12 +1,12 @@
 ---
-title: "數位產品護照檢查：歐盟電池（Digital Product Passport Checker）"
+title: "Digital Product Passport (DPP) Checker: EU Battery"
 date: 2026-12-09T01:33:43.653Z
-description: "依歐盟電池法規與 ESPR 的欄位檢查表，檢查電池與電子產品的數位產品護照資料。逐欄輸出狀態、GTIN 檢查碼與 GS1 Digital Link 檢查結果。"
+description: "Check battery and electronics Digital Product Passport data against a field-level checklist inspired by the EU Battery Regulation and ESPR. Get a per-field report with status, GTIN check digits and GS1 Digital Link checks."
 slug: "eu-dpp-compliance-checker"
 keywords: ["dpp","compliance","checker"]
 ---
 
-依歐盟電池法規與 ESPR 的欄位檢查表，檢查電池與電子產品的數位產品護照資料。逐欄輸出狀態、GTIN 檢查碼與 GS1 Digital Link 檢查結果。
+Check battery and electronics Digital Product Passport data against a field-level checklist inspired by the EU Battery Regulation and ESPR. Get a per-field report with status, GTIN check digits and GS1 Digital Link checks.
 
 [在 Apify 上使用](https://apify.com/chun_yung_lo/eu-dpp-compliance-checker) · [GitHub 原始碼](https://github.com/chunyunglo/eu-dpp-compliance-checker)
 
@@ -16,7 +16,7 @@ US$0.005 每次 passport checked. 透過你的 Apify 帳號按次計費，新帳
 
 ## 範例
 
-輸入：
+輸入:
 
 ```json
 {
@@ -51,7 +51,7 @@ US$0.005 每次 passport checked. 透過你的 Apify 帳號按次計費，新帳
 }
 ```
 
-輸出：
+輸出:
 
 ```json
 {
