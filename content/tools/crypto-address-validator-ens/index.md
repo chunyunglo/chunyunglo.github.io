@@ -1,12 +1,12 @@
 ---
-title: "Crypto Address Validator: Bitcoin, Ethereum & ENS"
+title: "加密貨幣地址驗證：比特幣、以太坊與 ENS（Crypto Address Validator）"
 date: 2026-11-29T08:57:42.064Z
-description: "Validate Bitcoin and Ethereum addresses offline in bulk. Detects address type and network, fixes EIP-55 checksums and computes ENS namehashes. No API key needed."
+description: "離線批次驗證比特幣與以太坊地址，判斷地址類型與網路，修正 EIP-55 校驗碼，並計算 ENS namehash。不需要 API 金鑰。"
 slug: "crypto-address-validator-ens"
 keywords: ["crypto","address","validator","ens"]
 ---
 
-Validate Bitcoin and Ethereum addresses offline in bulk. Detects address type and network, fixes EIP-55 checksums and computes ENS namehashes. No API key needed.
+離線批次驗證比特幣與以太坊地址，判斷地址類型與網路，修正 EIP-55 校驗碼，並計算 ENS namehash。不需要 API 金鑰。
 
 [在 Apify 上使用](https://apify.com/chun_yung_lo/crypto-address-validator-ens) · [GitHub 原始碼](https://github.com/chunyunglo/crypto-address-validator-ens)
 
@@ -16,7 +16,7 @@ US$0.005 每次 batch of addresses checked. 透過你的 Apify 帳號按次計�
 
 ## 範例
 
-輸入:
+輸入：
 
 ```json
 {
@@ -26,7 +26,7 @@ US$0.005 每次 batch of addresses checked. 透過你的 Apify 帳號按次計�
 }
 ```
 
-輸出:
+輸出：
 
 ```json
 {

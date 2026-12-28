@@ -1,12 +1,12 @@
 ---
-title: "Calorie & Macro Calculator (TDEE, BMR, BMI)"
+title: "熱量與巨量營養素計算機（TDEE、BMR、BMI）（Calorie & Macro Calculator）"
 date: 2026-12-01T09:57:28.165Z
-description: "Calculate BMR, TDEE, a goal-based calorie target and daily and per-meal protein, carb and fat grams from age, sex, weight, height and activity level. Deterministic and instant."
+description: "依年齡、性別、體重、身高與活動量，計算基礎代謝率（BMR）、每日總消耗熱量（TDEE）、依目標設定的熱量目標，以及每日與每餐的蛋白質、碳水化合物與脂肪克數。結果固定、即時計算。"
 slug: "tdee-macro-calculator"
 keywords: ["tdee","macro","calculator"]
 ---
 
-Calculate BMR, TDEE, a goal-based calorie target and daily and per-meal protein, carb and fat grams from age, sex, weight, height and activity level. Deterministic and instant.
+依年齡、性別、體重、身高與活動量，計算基礎代謝率（BMR）、每日總消耗熱量（TDEE）、依目標設定的熱量目標，以及每日與每餐的蛋白質、碳水化合物與脂肪克數。結果固定、即時計算。
 
 [在 Apify 上使用](https://apify.com/chun_yung_lo/tdee-macro-calculator) · [GitHub 原始碼](https://github.com/chunyunglo/tdee-macro-calculator)
 
@@ -16,7 +16,7 @@ US$0.001 每次 calculation completed. 透過你的 Apify 帳號按次計費，�
 
 ## 範例
 
-輸入:
+輸入：
 
 ```json
 {
@@ -28,7 +28,7 @@ US$0.001 每次 calculation completed. 透過你的 Apify 帳號按次計費，�
 }
 ```
 
-輸出:
+輸出：
 
 ```json
 {
