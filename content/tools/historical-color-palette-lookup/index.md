@@ -1,12 +1,12 @@
 ---
-title: "Historical Color Palette Lookup"
+title: "歷史色彩查詢（Historical Color Palette Lookup）"
 date: 2026-12-12T01:29:13.662Z
-description: "Look up historical colour names, hex codes and context for Roman, Japanese, Viking, Regency, Victorian, Islamic and other periods. Search by name, keyword or nearest hex."
+description: "查詢羅馬、日本、維京、攝政時期、維多利亞時期、伊斯蘭等時代的歷史色名、色碼與背景脈絡。可依名稱、關鍵字或最接近的色碼搜尋。"
 slug: "historical-color-palette-lookup"
 keywords: ["historical","color","palette","lookup"]
 ---
 
-Look up historical colour names, hex codes and context for Roman, Japanese, Viking, Regency, Victorian, Islamic and other periods. Search by name, keyword or nearest hex.
+查詢羅馬、日本、維京、攝政時期、維多利亞時期、伊斯蘭等時代的歷史色名、色碼與背景脈絡。可依名稱、關鍵字或最接近的色碼搜尋。
 
 [在 Apify 上使用](https://apify.com/chun_yung_lo/historical-color-palette-lookup) · [GitHub 原始碼](https://github.com/chunyunglo/historical-color-palette-lookup)
 
@@ -16,7 +16,7 @@ US$0.002 每次 colour lookup. 透過你的 Apify 帳號按次計費，新帳號
 
 ## 範例
 
-輸入:
+輸入：
 
 ```json
 {
@@ -25,7 +25,7 @@ US$0.002 每次 colour lookup. 透過你的 Apify 帳號按次計費，新帳號
 }
 ```
 
-輸出:
+輸出：
 
 ```json
 {

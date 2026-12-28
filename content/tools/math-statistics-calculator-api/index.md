@@ -1,12 +1,12 @@
 ---
-title: "Calculator API: Math Expressions & Statistics"
+title: "計算 API：數學運算式與統計（Calculator API）"
 date: 2026-11-30T05:57:18.004Z
-description: "Exact arithmetic and statistics for AI agents and apps. Evaluate math expressions safely and get count, sum, mean, median, mode, variance and standard deviation for a list of numbers, so your LLM stops guessing the numbers."
+description: "為 AI 代理與應用程式提供精確的算術與統計。安全地計算數學運算式，並對一組數字取得計數、總和、平均、中位數、眾數、變異數與標準差，讓你的大型語言模型不必猜數字。"
 slug: "math-statistics-calculator-api"
 keywords: ["math","statistics","calculator","api"]
 ---
 
-Exact arithmetic and statistics for AI agents and apps. Evaluate math expressions safely and get count, sum, mean, median, mode, variance and standard deviation for a list of numbers, so your LLM stops guessing the numbers.
+為 AI 代理與應用程式提供精確的算術與統計。安全地計算數學運算式，並對一組數字取得計數、總和、平均、中位數、眾數、變異數與標準差，讓你的大型語言模型不必猜數字。
 
 [在 Apify 上使用](https://apify.com/chun_yung_lo/math-statistics-calculator-api) · [GitHub 原始碼](https://github.com/chunyunglo/math-statistics-calculator-api)
 
@@ -16,7 +16,7 @@ US$0.002 每次 calculation run. 透過你的 Apify 帳號按次計費，新帳�
 
 ## 範例
 
-輸入:
+輸入：
 
 ```json
 {
@@ -26,7 +26,7 @@ US$0.002 每次 calculation run. 透過你的 Apify 帳號按次計費，新帳�
 }
 ```
 
-輸出:
+輸出：
 
 ```json
 {

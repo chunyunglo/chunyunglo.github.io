@@ -1,22 +1,22 @@
 ---
-title: "SEC 13F Holdings & Insider Trades Scraper (Form 4)"
+title: "SEC 13F 持股與內部人交易爬蟲（SEC 13F Holdings & Insider Trades Scraper）"
 date: 2026-12-10T01:29:13.690Z
-description: "Get SEC EDGAR 13F institutional holdings or Form 4 insider trades as clean JSON rows with links to the original filing. Look up by CIK or paste filing XML."
+description: "取得 SEC EDGAR 的 13F 機構持股或 Form 4 內部人交易，輸出乾淨的 JSON 資料列，並附上原始申報文件連結。可用 CIK 查詢，或貼上申報 XML。"
 slug: "sec-13f-insider-trades"
 keywords: ["sec","13f","insider","trades"]
 ---
 
-Get SEC EDGAR 13F institutional holdings or Form 4 insider trades as clean JSON rows with links to the original filing. Look up by CIK or paste filing XML.
+取得 SEC EDGAR 的 13F 機構持股或 Form 4 內部人交易，輸出乾淨的 JSON 資料列，並附上原始申報文件連結。可用 CIK 查詢，或貼上申報 XML。
 
 [在 Apify 上使用](https://apify.com/chun_yung_lo/sec-13f-insider-trades) · [GitHub 原始碼](https://github.com/chunyunglo/sec-13f-insider-trades)
 
 ## 價格
 
-US$0.03 每次 sec lookup completed. 透過你的 Apify 帳號按次計費，新帳號每月有免費額度。
+每完成一筆 SEC 查詢收費 US$0.03，透過你的 Apify 帳號按次計費，新帳號每月有免費額度。
 
 ## 範例
 
-輸入:
+輸入：
 
 ```json
 {
@@ -26,7 +26,7 @@ US$0.03 每次 sec lookup completed. 透過你的 Apify 帳號按次計費，新
 }
 ```
 
-輸出:
+輸出：
 
 ```json
 {

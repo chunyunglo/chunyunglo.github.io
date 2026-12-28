@@ -1,12 +1,12 @@
 ---
-title: "Survey Generator & Form Builder"
+title: "問卷產生器與表單建立工具（Survey Generator & Form Builder）"
 date: 2026-12-15T01:29:09.287Z
-description: "Turn a plain-text list of questions into a ready-to-use form or survey: JSON Schema, SurveyJS JSON and HTML, with required fields, rating scales and conditional logic."
+description: "把純文字的問題清單轉為可直接使用的表單或問卷：輸出 JSON Schema、SurveyJS JSON 與 HTML，支援必填欄位、評分量表與條件邏輯。"
 slug: "survey-generator-form-builder"
 keywords: ["survey","generator","form","builder"]
 ---
 
-Turn a plain-text list of questions into a ready-to-use form or survey: JSON Schema, SurveyJS JSON and HTML, with required fields, rating scales and conditional logic.
+把純文字的問題清單轉為可直接使用的表單或問卷：輸出 JSON Schema、SurveyJS JSON 與 HTML，支援必填欄位、評分量表與條件邏輯。
 
 [在 Apify 上使用](https://apify.com/chun_yung_lo/survey-generator-form-builder) · [GitHub 原始碼](https://github.com/chunyunglo/survey-generator-form-builder)
 
@@ -16,7 +16,7 @@ US$0.01 每次 form generated. 透過你的 Apify 帳號按次計費，新帳號
 
 ## 範例
 
-輸入:
+輸入：
 
 ```json
 {
@@ -25,7 +25,7 @@ US$0.01 每次 form generated. 透過你的 Apify 帳號按次計費，新帳號
 }
 ```
 
-輸出:
+輸出：
 
 ```json
 {
